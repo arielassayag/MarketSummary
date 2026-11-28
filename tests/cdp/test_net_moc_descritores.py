@@ -138,3 +138,54 @@ def test_contexto_interno_recebe_recibo_proprio_do_corpo_atual(tmp_path):
         if inner is not None:
             inner.close()
         outer.close()
+
+
+def test_acervo_maior_que_limite_revalida_todos_os_recibos(tmp_path):
+    pytest.importorskip("resource")
+    script = r'''
+import os
+import resource
+import sys
+from pathlib import Path
+from cdp.audit import AuditLog
+from cdp.workflow.net_moc import NetUnverifiable, PhysicalSources
+
+root = Path(sys.argv[1]).resolve()
+root.mkdir()
+for i in range(300):
+    (root / f"origem-{i:03d}.txt").write_text("DADOS SIMULADOS\n")
+audit = AuditLog(root / "audit_log.jsonl", somente_leitura=True)
+_, hard = resource.getrlimit(resource.RLIMIT_NOFILE)
+resource.setrlimit(resource.RLIMIT_NOFILE, (96, hard))
+outer = PhysicalSources({"book": root}, audit)
+try:
+    inner = PhysicalSources({"book": root}, audit)
+    try:
+        assert len(outer.manifest()["files"]) == 300
+        assert outer.manifest() == inner.manifest()
+        outer.recheck()
+        inner.recheck()
+        tail = root / "origem-299.txt"
+        assert "book/origem-299.txt" not in outer._fds
+        original = tail.stat()
+        tail.write_text("DADOS SIMULADOS alterados\n")
+        tail.write_text("DADOS SIMULADOS\n")
+        os.utime(tail, ns=(original.st_atime_ns, original.st_mtime_ns))
+        for src in (outer, inner):
+            try:
+                src.recheck()
+            except NetUnverifiable:
+                pass
+            else:
+                raise AssertionError("Alteração da origem reaberta não detectada")
+    finally:
+        inner.close()
+finally:
+    outer.close()
+'''
+    env = dict(os.environ, PYTHONPATH=str(Path(__file__).resolve().parents[2] / "src"))
+    result = subprocess.run(
+        [sys.executable, "-c", script, str(tmp_path / "book")],
+        capture_output=True, text=True, env=env, timeout=45,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr

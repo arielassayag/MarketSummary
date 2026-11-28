@@ -11,6 +11,7 @@ import json
 import os
 import re
 import stat
+from contextlib import contextmanager
 from dataclasses import dataclass
 from decimal import Decimal
 from fractions import Fraction
@@ -31,6 +32,7 @@ SCHEMA = "cdp.net_moc/v1"
 CONFIG_FOLDER = "net_config"
 _SHA = re.compile(r"[0-9a-f]{64}")
 _PHYSICAL_FDS = local()
+_MAX_PINNED_FDS = 64
 
 
 class NetUnverifiable(ValueError):
@@ -164,8 +166,10 @@ class PhysicalSources:
 
     A trilha conserva o prefixo integral recebido; a autoridade dos eventos acrescidos
     pertence às validações nativas de Book e da prova preparatória, nunca a este hash.
-    Contextos sobrepostos da mesma thread e processo compartilham cada FD até
-    o último close; cada contexto conserva seus próprios recibos e rechecagens.
+    Contextos sobrepostos da mesma thread e processo compartilham um conjunto
+    limitado de FDs. Os demais arquivos são reabertos sem seguir links e
+    revalidados por identidade física (inclusive ctime) e SHA, mantendo a
+    cobertura integral e o formato dos recibos publicados.
     """
 
     def __init__(self, roots: dict[str, Path], audit: AuditLog, *,
@@ -174,6 +178,8 @@ class PhysicalSources:
         self.audit = audit
         self.excluded = {p.absolute() for p in (excluded or set())}
         self._fds: dict[str, int] = {}
+        self._identities: dict[str, tuple] = {}
+        self._closed = False
         pid = os.getpid()
         if getattr(_PHYSICAL_FDS, "pid", None) != pid:
             _PHYSICAL_FDS.pool = {}
@@ -193,6 +199,7 @@ class PhysicalSources:
                              "sha256": hashlib.sha256(self.audit_raw).hexdigest(),
                              "head": events[-1].event_hash if events else "0" * 64,
                              "rows": [e.model_dump(mode="json") for e in events]}
+        audit_path = audit.path.absolute()
         try:
             for name, root in self.roots.items():
                 _own_path(root)
@@ -204,18 +211,25 @@ class PhysicalSources:
                         self.directories[f"{name}/{p.relative_to(root)}"] = {
                             "dev": s.st_dev, "ino": s.st_ino, "mode": s.st_mode}
                 for p in paths:
-                    if p.absolute() == audit.path.absolute():
+                    if p == audit_path:
                         continue
                     key = f"{name}/{p.relative_to(root)}"
                     shared = self._pool.get(p)
-                    if shared is None:
-                        fd = os.open(p, os.O_RDONLY | os.O_NOFOLLOW)
-                        self._pool[p] = (fd, 1)
-                    else:
+                    if shared is not None:
                         fd, references = shared
                         self._pool[p] = (fd, references + 1)
-                    self._fds[key] = fd
-                    self.receipts[key] = self._receipt(fd, p)
+                        self._fds[key] = fd
+                        receipt, identity = self._receipt(fd, p)
+                    elif len(self._pool) < _MAX_PINNED_FDS:
+                        fd = os.open(p, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+                        self._pool[p] = (fd, 1)
+                        self._fds[key] = fd
+                        receipt, identity = self._receipt(fd, p)
+                    else:
+                        with self._reopen(p) as (fd, parent):
+                            receipt, identity = self._receipt(fd, p, parent)
+                    self.receipts[key] = receipt
+                    self._identities[key] = identity
         except BaseException:
             self.close()
             raise
@@ -249,21 +263,51 @@ class PhysicalSources:
             path.absolute() in p.parents for p in self.excluded))
 
     @staticmethod
-    def _receipt(fd: int, p: Path) -> dict:
+    @contextmanager
+    def _reopen(p: Path):
+        """Abre o caminho inteiro sem seguir links; nunca retém o FD entre leituras."""
+        flags = os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW
+        directory = os.open("/", flags)
+        try:
+            for component in p.parts[1:-1]:
+                child = os.open(component, flags, dir_fd=directory)
+                os.close(directory)
+                directory = child
+            fd = os.open(p.name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK,
+                         dir_fd=directory)
+            try:
+                yield fd, directory
+            finally:
+                os.close(fd)
+        finally:
+            os.close(directory)
+
+    @staticmethod
+    def _receipt(fd: int, p: Path, parent: int | None = None) -> tuple[dict, tuple]:
+        fields = ("st_dev", "st_ino", "st_mode", "st_nlink", "st_size", "st_mtime_ns")
+        identity_fields = (*fields, "st_ctime_ns", "st_birthtime_ns", "st_gen")
+
+        def identity(s):
+            return tuple(getattr(s, f, None) for f in identity_fields)
+
+        def named():
+            return (p.lstat() if parent is None
+                    else os.stat(p.name, dir_fd=parent, follow_symlinks=False))
+
         before = os.fstat(fd)
-        named = p.lstat()
         if (not stat.S_ISREG(before.st_mode) or before.st_nlink != 1
-                or (before.st_dev, before.st_ino) != (named.st_dev, named.st_ino)):
+                or identity(before) != identity(named())):
             raise NetUnverifiable(f"NET UNVERIFIABLE: origem sem custódia exclusiva {p}")
         os.lseek(fd, 0, os.SEEK_SET)
         h = hashlib.sha256()
         while chunk := os.read(fd, 1024 * 1024):
             h.update(chunk)
         after = os.fstat(fd)
-        fields = ("st_dev", "st_ino", "st_mode", "st_nlink", "st_size", "st_mtime_ns")
-        if any(getattr(before, f) != getattr(after, f) for f in fields):
+        signature = identity(after)
+        if identity(before) != signature or identity(named()) != signature:
             raise NetUnverifiable(f"NET UNVERIFIABLE: origem mudou durante leitura {p}")
-        return {f.removeprefix("st_"): getattr(after, f) for f in fields} | {"sha256": h.hexdigest()}
+        receipt = {f.removeprefix("st_"): getattr(after, f) for f in fields}
+        return receipt | {"sha256": h.hexdigest()}, signature
 
     def manifest(self) -> dict:
         return {"roots": {k: str(v) for k, v in self.roots.items()},
@@ -273,6 +317,8 @@ class PhysicalSources:
                 "audit_prefix": self.audit_prefix}
 
     def recheck(self) -> None:
+        if self._closed:
+            raise NetUnverifiable("NET UNVERIFIABLE: custódia física já encerrada")
         for name, root in self.roots.items():
             now = [str(p.relative_to(root)) for p in self._paths(root)]
             if now != self.namespace[name]:
@@ -286,15 +332,23 @@ class PhysicalSources:
             expected = {k: v for k, v in self.directories.items() if k.startswith(name + "/")}
             if directories != expected:
                 raise NetUnverifiable("NET UNVERIFIABLE: namespace/diretório físico mudou")
-        for key, fd in self._fds.items():
+        for key, expected in self.receipts.items():
             name, rel = key.split("/", 1)
-            if self._receipt(fd, self.roots[name] / rel) != self.receipts[key]:
+            p = self.roots[name] / rel
+            fd = self._fds.get(key)
+            if fd is None:
+                with self._reopen(p) as (opened, parent):
+                    receipt, identity = self._receipt(opened, p, parent)
+            else:
+                receipt, identity = self._receipt(fd, p)
+            if receipt != expected or (fd is None and identity != self._identities[key]):
                 raise NetUnverifiable("NET UNVERIFIABLE: origem física mudou antes da escrita")
         raw = ler_bytes(self.audit.path) if self.audit.path.exists() else b""
         if not raw.startswith(self.audit_raw) or not self.audit.verify_chain()[0]:
             raise NetUnverifiable("NET UNVERIFIABLE: prefixo/trilha mudou antes da escrita")
 
     def close(self) -> None:
+        self._closed = True
         for key, fd in self._fds.items():
             name, rel = key.split("/", 1)
             p = self.roots[name] / rel
@@ -305,6 +359,7 @@ class PhysicalSources:
             else:
                 self._pool[p] = (fd, references - 1)
         self._fds.clear()
+        self._identities.clear()
 
 
 @dataclass

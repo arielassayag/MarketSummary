@@ -3,7 +3,7 @@
   "tipo": "licao",
   "estado": "curada",
   "titulo": "Custódia de arquivos em validações NET simultâneas",
-  "resumo": "PhysicalSources compartilha descritores somente entre leituras sobrepostas da mesma thread e processo, até o último encerramento. Cada leitura preserva recibos, namespace e rechecagens próprios. A mudança de PID reinicia o pool. A autoridade dos eventos novos continua nas validações nativas.",
+  "resumo": "PhysicalSources compartilha um pool limitado de descritores entre leituras sobrepostas da mesma thread e processo. O excedente é reaberto sem seguir links, com revalidação de identidade e SHA. Cada leitura preserva recibos, namespace e rechecagens próprios. A mudança de PID reinicia o pool. A autoridade dos eventos novos continua nas validações nativas.",
   "escopos": [
     "desenvolvimento"
   ],
@@ -17,20 +17,20 @@
     "processo"
   ],
   "registrada_em": "2026-11-07",
-  "revisada_em": "2026-11-07",
+  "revisada_em": "2026-11-28",
   "rever_em": "2027-05-07",
   "destaque": false,
   "substitui": [],
   "evidencias": [
     {
       "caminho": "src/cdp/workflow/net_moc.py",
-      "trecho": "class PhysicalSources:\n    \"\"\"Custódia dos FDs e namespace fechado, sob o escritor único cooperativo.\n\n    A trilha conserva o prefixo integral recebido; a autoridade dos eventos acrescidos\n    pertence às validações nativas de Book e da prova preparatória, nunca a este hash.\n    Contextos sobrepostos da mesma thread e processo compartilham cada FD até\n    o último close; cada contexto conserva seus próprios recibos e rechecagens.\n    \"\"\"",
-      "sha256": "36e247f910afc7da896c070932ff092d77895e3ea74c4bc864f18bb32891d79f"
+      "trecho": "class PhysicalSources:\n    \"\"\"Custódia dos FDs e namespace fechado, sob o escritor único cooperativo.\n\n    A trilha conserva o prefixo integral recebido; a autoridade dos eventos acrescidos\n    pertence às validações nativas de Book e da prova preparatória, nunca a este hash.\n    Contextos sobrepostos da mesma thread e processo compartilham um conjunto\n    limitado de FDs. Os demais arquivos são reabertos sem seguir links e\n    revalidados por identidade física (inclusive ctime) e SHA, mantendo a\n    cobertura integral e o formato dos recibos publicados.\n    \"\"\"",
+      "sha256": "296cf11ec73d70b95734768947e7e37b2aa3ba95f8006072b0d6bf26dfc77aa8"
     },
     {
       "caminho": "src/cdp/workflow/net_moc.py",
-      "trecho": "        self._fds: dict[str, int] = {}\n        pid = os.getpid()\n        if getattr(_PHYSICAL_FDS, \"pid\", None) != pid:\n            _PHYSICAL_FDS.pool = {}\n            _PHYSICAL_FDS.pid = pid\n        self._pool: dict[Path, tuple[int, int]] = _PHYSICAL_FDS.pool\n        self.receipts: dict[str, dict] = {}\n        self.namespace: dict[str, list[str]] = {}\n        self.directories: dict[str, dict] = {}",
-      "sha256": "73e7ff6e30d860525524894ad404da469e7264093c60903ad6d520ff9b3e3680"
+      "trecho": "        self._fds: dict[str, int] = {}\n        self._identities: dict[str, tuple] = {}\n        self._closed = False\n        pid = os.getpid()\n        if getattr(_PHYSICAL_FDS, \"pid\", None) != pid:\n            _PHYSICAL_FDS.pool = {}\n            _PHYSICAL_FDS.pid = pid\n        self._pool: dict[Path, tuple[int, int]] = _PHYSICAL_FDS.pool\n        self.receipts: dict[str, dict] = {}\n        self.namespace: dict[str, list[str]] = {}\n        self.directories: dict[str, dict] = {}",
+      "sha256": "c7bc00ff6e5b21973a2af1079dbf2d51c60685bc4ab97ed8e6fbc330c99d46cc"
     }
   ]
 }

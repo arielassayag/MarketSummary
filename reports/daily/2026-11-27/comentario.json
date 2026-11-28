@@ -1,0 +1,15 @@
+{
+  "mind": "codex",
+  "headline": "Carteira principal do CDP sobe {{fact:day.ret}} com ganhos no lado comprado",
+  "paragraphs": [
+    "A carteira simulada encerrou 27/11/2026 com retorno de {{fact:day.ret}} e resultado de {{fact:day.pnl_usd}}, levando o patrimônio a {{fact:nav}}. O retorno acumulado desde o início ficou em {{fact:itd.ret}}. O lado comprado contribuiu {{fact:attr.long}}, superando a contribuição de {{fact:attr.short}} do vendido. A parcela específica respondeu por {{fact:attr.specific}} e a fatorial, estimada, por {{fact:attr.factor}}.",
+    "No Brasil, o Ibovespa encerrou em {{fact:mkt.BVSP.ret_1d}} em moeda local, depois de devolver os ganhos da abertura, conforme a B3 em 27/11/2026. O real variou {{fact:fx.BRL.ret_1d}} em dólar na série de referência da carteira. No México, o índice local avançou {{fact:mkt.MXX.ret_1d}}. Nos Estados Unidos, o SPY teve retorno de {{fact:mkt.SPY.ret_1d}} em sessão encurtada, conforme os calendários da NYSE e da Nasdaq.",
+    "México e Brasil contribuíram {{fact:attr.country.MX}} e {{fact:attr.country.BR}}, respectivamente. Tenda, PagSeguro e Fortuna Mining foram as maiores contribuições, com {{fact:top.contrib.1.contrib}}, {{fact:top.contrib.2.contrib}} e {{fact:top.contrib.3.contrib}}. Pátria, Smart Fit e Aura Minerals foram os principais detratores, com {{fact:top.detract.1.contrib}}, {{fact:top.detract.2.contrib}} e {{fact:top.detract.3.contrib}}.",
+    "A decisão da semana foi efetivada na carteira principal. A vol ex-ante ficou em {{fact:risk.ex_ante_vol}}, dentro da banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}}, exposição bruta de {{fact:risk.gross}} e líquida de {{fact:risk.net}}. O VaR diário ficou em {{fact:risk.var_1d}}. A proposta de rebalanceamento da sombra só-quant não foi efetivada: a exposição líquida pós-custos excedeu o limite. A marcação das posições preexistentes da sombra foi preservada."
+  ],
+  "risk_flags": [
+    "O rebalanceamento da sombra só-quant não passou no limite de exposição líquida após custos.",
+    "Índice de referência argentino sem barra válida no pregão; a lacuna não foi preenchida.",
+    "A decomposição fatorial foi estimada; suas parcelas não demonstram causalidade."
+  ]
+}

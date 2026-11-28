@@ -1,0 +1,164 @@
+{
+  "autoria": "mente",
+  "data": "2026-11-27",
+  "hashes": {
+    "factbook": "1df0d110e41e8610b8a8798b078913fadab3e4296768deff74ef02954c638b92",
+    "pacote": "9ac6be0d014e9610841d50c5fd9f94b091fef9e13f97c43dbfc0dadb912f158c",
+    "revisao_json": "1135946609618e1c5123f0305ff7e291688b7e43c6b95f8f675b8c1c8235bf86"
+  },
+  "is_synthetic": false,
+  "mind": "codex",
+  "modelo_ia": null,
+  "periodo": {
+    "fim": "2026-11-27",
+    "inicio": "2026-10-31"
+  },
+  "problems": [],
+  "programada": true,
+  "published_at": "2026-11-28T18:43:38.681917+00:00",
+  "rendered": {
+    "ajustes_recomendados": [
+      {
+        "descricao": "A lista de verificação sinaliza insumos vencidos. Conferir as datas de referência, preservar os dados usados no retrato e registrar as propostas de atualização separadamente.",
+        "prioridade": "alta",
+        "referencia": "damodaran_erp",
+        "tipo": "parametro",
+        "titulo": "Conferir o prêmio de risco de mercado e a taxa livre de risco"
+      },
+      {
+        "descricao": "Conferir as versões dos insumos e dos métodos dos emissores com maior variação antes de atribuí-la a estimativas ou a parâmetros.",
+        "prioridade": "alta",
+        "referencia": null,
+        "tipo": "processo",
+        "titulo": "Reconciliar as pontes dos alvos prioritários"
+      },
+      {
+        "descricao": "Organizar a fila de documentos para os casos com lacuna de reinvestimento e as notas vencidas de posições. Separar a atualização de insumos da revisão de pesos metodológicos.",
+        "prioridade": "alta",
+        "referencia": null,
+        "tipo": "insumo",
+        "titulo": "Priorizar dossiês com efeito direto na cobertura"
+      }
+    ],
+    "fontes": [],
+    "modelos_reavaliados": [
+      {
+        "conclusao": "revisar_insumo",
+        "issuer_id": "BR_VIBRA",
+        "leitura": "O alvo de Vibra variou +69,9%, para R$ 63,85. Sem ponte de estimativas, conferir a base operacional e o mix de métodos nos retratos antes de atribuir causa à alta."
+      },
+      {
+        "conclusao": "revisar_insumo",
+        "issuer_id": "BR_CBA",
+        "leitura": "O alvo da CBA variou +69,0%, para R$ 6,42. A mudança do rating para Venda deve ser lida separadamente da alta do alvo. Sem a ponte, conferir preço de referência e insumos antes de atribuir a variação a fundamentos."
+      },
+      {
+        "conclusao": "revisar_insumo",
+        "issuer_id": "MX_SIGMA",
+        "leitura": "O alvo de Sigma Foods variou +58,3%, para MXN 18,98. Conferir comparabilidade do perímetro e da moeda dos retratos; a ponte de câmbio não está disponível e não demonstra que o efeito tenha sido cambial."
+      },
+      {
+        "conclusao": "revisar_insumo",
+        "issuer_id": "BR_CSN",
+        "leitura": "O alvo da CSN variou −56,6%, para R$ 2,43. Conferir participação nas controladas e estrutura de capital nas fontes de cada retrato, pois o efeito da estrutura de capital não foi isolado."
+      },
+      {
+        "conclusao": "revisar_insumo",
+        "issuer_id": "BR_BRAVA",
+        "leitura": "O alvo de Brava Energia variou +55,6%, para R$ 25,35. Conferir as versões dos insumos operacionais e de mercado; o componente de estimativas não está disponível e não permite concluir melhora operacional."
+      }
+    ],
+    "parametros_revisados": [
+      {
+        "comentario": "Idade de 149 dias, dentro da janela da lista de verificação.",
+        "item": "damodaran_crp",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "Idade de 57 dias; parâmetro vencido na data de referência. Conferir a divulgação antes de propor alteração.",
+        "item": "damodaran_erp",
+        "situacao": "atualizar"
+      },
+      {
+        "comentario": "Idade de 324 dias, dentro da janela anual adotada.",
+        "item": "damodaran_betas",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "Idade de 324 dias, dentro da janela anual adotada.",
+        "item": "damodaran_impostos",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "Idade de 324 dias, dentro da janela anual adotada.",
+        "item": "damodaran_ratings",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "Idade de 324 dias. Manter a conferência da moeda de cada premissa.",
+        "item": "damodaran_inflacao",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "Idade de 23 dias; a série é diária, mas a observação usada no retrato está vencida. Conferir fonte e data sem preencher lacunas por hipótese.",
+        "item": "taxa_livre_risco",
+        "situacao": "atualizar"
+      },
+      {
+        "comentario": "A reestimação no retrato completo não substitui a avaliação de estabilidade fora da amostra.",
+        "item": "persistencia_painel",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "A lista de verificação não apontou pendência. Preservar a evidência pública dos prazos de concessão.",
+        "item": "arquetipos",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "Idade de 205 dias; conferir as participações nos documentos dos modelos em revisão.",
+        "item": "sotp_participacoes",
+        "situacao": "em_dia"
+      },
+      {
+        "comentario": "Dispersão mediana de 23,0%. Usar a dispersão como diagnóstico; sem placar maduro, não recalibrar pesos automaticamente.",
+        "item": "pesos_metodos",
+        "situacao": "revisar"
+      },
+      {
+        "comentario": "A cobertura por modelos da casa é de 7,8% no fundo argentino e 21,6% no colombiano. Priorizar o mapeamento dos ativos sem modelo.",
+        "item": "etf_composicao",
+        "situacao": "revisar"
+      },
+      {
+        "comentario": "A lista de verificação registrou correspondência entre a versão do retrato e a metodologia vigente.",
+        "item": "versao_metodologia",
+        "situacao": "em_dia"
+      }
+    ],
+    "resumo": "A revisão de novembro usa o retrato de 27/11/2026. Há 195 emissores com preço-alvo citável entre 233 cobertos. A confiança C representa 44,6% da cobertura, e 14,6% dos emissores estão em revisão. A ausência das pontes de preço-alvo impede atribuir as maiores variações a mudanças nos fundamentos. Os encaminhamentos são propostas para deliberação humana; nenhum parâmetro foi alterado.",
+    "riscos_do_processo": [
+      {
+        "descricao": "A variação absoluta mediana foi 10,99%, mas as pontes dos maiores movimentos estão indisponíveis.",
+        "mitigacao": "Conferir preços, períodos, insumos e método antes de justificar uma mudança de alvo.",
+        "titulo": "Atribuição incompleta dos movimentos de alvo"
+      },
+      {
+        "descricao": "Há 9 emissores com balanço defasado e 123 notas além do prazo.",
+        "mitigacao": "Priorizar as posições e usar a agenda de atualização documental sem preencher ausências.",
+        "titulo": "Defasagem de balanços e notas de pesquisa"
+      },
+      {
+        "descricao": "O placar contém 2.245 previsões e 0 vencidas. O IC médio de −0,009 no período não sustenta, isoladamente, mudança de pesos.",
+        "mitigacao": "Acompanhar maturação e estabilidade fora da amostra antes de revisar os pesos por desempenho.",
+        "titulo": "Evidência preditiva ainda em maturação"
+      }
+    ]
+  },
+  "retrato": {
+    "data": "2026-11-27",
+    "parcial": false,
+    "sintetico": false,
+    "versao_metodologia": "2026-10.8"
+  },
+  "schema": "cdp.cobertura.revisao.publicada/v1"
+}

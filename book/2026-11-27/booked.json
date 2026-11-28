@@ -1,0 +1,838 @@
+{
+  "approval_hash": "4b3be6c30b1f0358384c003614013b6b61af94259937ffeb0e0d7b3d84d90b7c",
+  "booked_at": "2026-11-27T18:00:00-03:00",
+  "nav_usd": 992701.3785036311,
+  "positions": [
+    {
+      "currency": "USD",
+      "entry_price_local": 8.199999809265137,
+      "issuer_id": "AR_ADECOAGRO",
+      "notional_usd": -10446.799757003784,
+      "shares": -1274,
+      "ticker": "AGRO",
+      "weight": -0.010523607585547008
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 10.949999809265137,
+      "issuer_id": "AR_CEPU",
+      "notional_usd": 8343.899854660034,
+      "shares": 762,
+      "ticker": "CEPU",
+      "weight": 0.008405246567943104
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 11.430000305175781,
+      "issuer_id": "AR_IRSA",
+      "notional_usd": 3131.820083618164,
+      "shares": 274,
+      "ticker": "IRS",
+      "weight": 0.003154846111263568
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 3.4800000190734863,
+      "issuer_id": "AR_LAR",
+      "notional_usd": -10332.120056629185,
+      "shares": -2969,
+      "ticker": "LAR",
+      "weight": -0.010408084727557767
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 52.380001068115234,
+      "issuer_id": "AR_MACRO",
+      "notional_usd": -9690.30019760132,
+      "shares": -185,
+      "ticker": "BMA",
+      "weight": -0.009761546027273775
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 63.209999084472656,
+      "issuer_id": "AR_PAMPA",
+      "notional_usd": -2401.9799652099614,
+      "shares": -38,
+      "ticker": "PAM",
+      "weight": -0.002419640001740136
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 10.489999771118164,
+      "issuer_id": "AR_TEO",
+      "notional_usd": 15378.339664459232,
+      "shares": 1466,
+      "ticker": "TEO",
+      "weight": 0.01549140557016259
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 20.420000076293945,
+      "issuer_id": "AR_TGS",
+      "notional_usd": -2082.840007781983,
+      "shares": -102,
+      "ticker": "TGS",
+      "weight": -0.0020981536370198203
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 13.6899995803833,
+      "issuer_id": "BR_ALPARGATAS",
+      "notional_usd": -9448.173779360508,
+      "shares": -3836,
+      "ticker": "ALPA4.SA",
+      "weight": -0.009517639427077665
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 34.540000915527344,
+      "issuer_id": "BR_ALUPAR",
+      "notional_usd": 9837.145587613322,
+      "shares": 1583,
+      "ticker": "ALUP11.SA",
+      "weight": 0.009909471066154403
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 16.260000228881836,
+      "issuer_id": "BR_AMBEV",
+      "notional_usd": 2820.092935119706,
+      "shares": 964,
+      "ticker": "ABEV3.SA",
+      "weight": 0.0028408270565420503
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 68.08999633789062,
+      "issuer_id": "BR_AURA",
+      "notional_usd": -17826.939652708963,
+      "shares": -259,
+      "ticker": "AUGO",
+      "weight": -0.017958008358546624
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 13.15999984741211,
+      "issuer_id": "BR_AUREN",
+      "notional_usd": -24027.14570806227,
+      "shares": -10148,
+      "ticker": "AURE3.SA",
+      "weight": -0.02420380008364659
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 50.66999816894531,
+      "issuer_id": "BR_AXIA",
+      "notional_usd": 25324.971733444057,
+      "shares": 2778,
+      "ticker": "AXIA3.SA",
+      "weight": 0.025511168093287205
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 13.65999984741211,
+      "issuer_id": "BR_BANRISUL",
+      "notional_usd": -3946.9540892163,
+      "shares": -1606,
+      "ticker": "BRSR6.SA",
+      "weight": -0.003975973212776054
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 16.899999618530273,
+      "issuer_id": "BR_BB",
+      "notional_usd": -16908.513523312107,
+      "shares": -5561,
+      "ticker": "BBAS3.SA",
+      "weight": -0.017032829700306756
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 37.34000015258789,
+      "issuer_id": "BR_BBSEG",
+      "notional_usd": 22747.156127754813,
+      "shares": 3386,
+      "ticker": "BBSE3.SA",
+      "weight": 0.022914399657672693
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 16.06999969482422,
+      "issuer_id": "BR_BRADESCO",
+      "notional_usd": -9445.628101324677,
+      "shares": -3267,
+      "ticker": "BBDC4.SA",
+      "weight": -0.009515075032496418
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 16.760000228881836,
+      "issuer_id": "BR_BRADESPAR",
+      "notional_usd": -10546.315397045588,
+      "shares": -3346,
+      "ticker": "BRAP4.SA",
+      "weight": -0.010623854892740044
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 15.569999694824219,
+      "issuer_id": "BR_BRADSAUDE",
+      "notional_usd": 8933.239191893888,
+      "shares": 3189,
+      "ticker": "SAUD3.SA",
+      "weight": 0.008998918894783435
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 13.460000038146973,
+      "issuer_id": "BR_BRAVA",
+      "notional_usd": -13747.692028320957,
+      "shares": -5677,
+      "ticker": "BRAV3.SA",
+      "weight": -0.013848768951085597
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 60.27000045776367,
+      "issuer_id": "BR_BTG",
+      "notional_usd": -11483.20172609187,
+      "shares": -1059,
+      "ticker": "BPAC11.SA",
+      "weight": -0.0115676294752419
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 11.319999694824219,
+      "issuer_id": "BR_CEMIG",
+      "notional_usd": -3517.2609632999593,
+      "shares": -1727,
+      "ticker": "CMIG4.SA",
+      "weight": -0.0035431208613830828
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 23.700000762939453,
+      "issuer_id": "BR_COMPASS",
+      "notional_usd": -7717.786745295927,
+      "shares": -1810,
+      "ticker": "PASS3.SA",
+      "weight": -0.007774530097791838
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 29.540000915527344,
+      "issuer_id": "BR_CURY",
+      "notional_usd": 6265.996512470842,
+      "shares": 1179,
+      "ticker": "CURY3.SA",
+      "weight": 0.006312065892278725
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 20.520000457763672,
+      "issuer_id": "BR_CXSEG",
+      "notional_usd": 9155.770251338536,
+      "shares": 2480,
+      "ticker": "CXSE3.SA",
+      "weight": 0.009223086065559489
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 10.34000015258789,
+      "issuer_id": "BR_DIRECIONAL",
+      "notional_usd": -3955.0287483517623,
+      "shares": -2126,
+      "ticker": "DIRR3.SA",
+      "weight": -0.003984107239090829
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 101.93000030517578,
+      "issuer_id": "BR_EMBRAER",
+      "notional_usd": -11956.813645391068,
+      "shares": -652,
+      "ticker": "EMBJ3.SA",
+      "weight": -0.012044723523416899
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 55.119998931884766,
+      "issuer_id": "BR_ENERGISA",
+      "notional_usd": -9708.62511154825,
+      "shares": -979,
+      "ticker": "ENGI11.SA",
+      "weight": -0.009780005671174494
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 29.3799991607666,
+      "issuer_id": "BR_ENEVA",
+      "notional_usd": -7225.803263960797,
+      "shares": -1367,
+      "ticker": "ENEV3.SA",
+      "weight": -0.007278929414657166
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 38.459999084472656,
+      "issuer_id": "BR_EQUATORIAL",
+      "notional_usd": -8524.831757345117,
+      "shares": -1232,
+      "ticker": "EQTL3.SA",
+      "weight": -0.0085875087331854
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 24.299999237060547,
+      "issuer_id": "BR_FLEURY",
+      "notional_usd": -23787.61085310289,
+      "shares": -5441,
+      "ticker": "FLRY3.SA",
+      "weight": -0.02396250410063864
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 4.78000020980835,
+      "issuer_id": "BR_GERDAU",
+      "notional_usd": 3565.880156517029,
+      "shares": 746,
+      "ticker": "GGB",
+      "weight": 0.003592097516669244
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 24.389999389648438,
+      "issuer_id": "BR_HYPERA",
+      "notional_usd": 11005.382994906671,
+      "shares": 2508,
+      "ticker": "HYPE3.SA",
+      "weight": 0.011086297685509275
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 4.659999847412109,
+      "issuer_id": "BR_INTER",
+      "notional_usd": -10885.759643554688,
+      "shares": -2336,
+      "ticker": "INTR",
+      "weight": -0.010965794829421473
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 26.770000457763672,
+      "issuer_id": "BR_ISAENERGIA",
+      "notional_usd": 10831.81491062944,
+      "shares": 2217,
+      "ticker": "ISAE4.SA",
+      "weight": 0.010911453479551927
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 7.659999847412109,
+      "issuer_id": "BR_ITAU",
+      "notional_usd": 3109.9599380493164,
+      "shares": 406,
+      "ticker": "ITUB",
+      "weight": 0.00313282524371748
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 12.399999618530273,
+      "issuer_id": "BR_JBS",
+      "notional_usd": 9101.59972000122,
+      "shares": 734,
+      "ticker": "JBS",
+      "weight": 0.009168517257144041
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 3.7799999713897705,
+      "issuer_id": "BR_MARCOPOLO",
+      "notional_usd": 6402.9182978177605,
+      "shares": 9415,
+      "ticker": "POMO4.SA",
+      "weight": 0.006449994365344119
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 17.790000915527344,
+      "issuer_id": "BR_MOTIVA",
+      "notional_usd": -6769.431242434407,
+      "shares": -2115,
+      "ticker": "MOTV3.SA",
+      "weight": -0.006819202016862764
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 20.489999771118164,
+      "issuer_id": "BR_MOURADUBEUX",
+      "notional_usd": 6019.965156622251,
+      "shares": 1633,
+      "ticker": "MDNE3.SA",
+      "weight": 0.0060642256442683395
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 7.570000171661377,
+      "issuer_id": "BR_MOVIDA",
+      "notional_usd": 5833.239433735485,
+      "shares": 4283,
+      "ticker": "MOVI3.SA",
+      "weight": 0.005876127061018429
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 30.110000610351562,
+      "issuer_id": "BR_MULTIPLAN",
+      "notional_usd": 7470.3486235446835,
+      "shares": 1379,
+      "ticker": "MULT3.SA",
+      "weight": 0.007525272740937731
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 12.90999984741211,
+      "issuer_id": "BR_NU",
+      "notional_usd": -10947.679870605458,
+      "shares": -848,
+      "ticker": "NU",
+      "weight": -0.011028170311506637
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 8.270000457763672,
+      "issuer_id": "BR_PAGS",
+      "notional_usd": 25868.561431884766,
+      "shares": 3128,
+      "ticker": "PAGS",
+      "weight": 0.026058754417041582
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 9.930000305175781,
+      "issuer_id": "BR_PATRIA",
+      "notional_usd": -23901.510734558105,
+      "shares": -2407,
+      "ticker": "PAX",
+      "weight": -0.02407724140625909
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 16.84000015258789,
+      "issuer_id": "BR_PETROBRAS",
+      "notional_usd": 21302.60019302368,
+      "shares": 1265,
+      "ticker": "PBR",
+      "weight": 0.02145922293886062
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 5.539999961853027,
+      "issuer_id": "BR_PICPAY",
+      "notional_usd": 12254.479915618898,
+      "shares": 2212,
+      "ticker": "PICS",
+      "weight": 0.01234457832031113
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 11.760000228881836,
+      "issuer_id": "BR_PINE",
+      "notional_usd": 14118.686478746851,
+      "shares": 6673,
+      "ticker": "PINE4.SA",
+      "weight": 0.014222491057712587
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 43.650001525878906,
+      "issuer_id": "BR_PORTO",
+      "notional_usd": 19052.01431043402,
+      "shares": 2426,
+      "ticker": "PSSA3.SA",
+      "weight": 0.01919209011188487
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 39.56999969482422,
+      "issuer_id": "BR_REDEDOR",
+      "notional_usd": -7688.748259109383,
+      "shares": -1080,
+      "ticker": "RDOR3.SA",
+      "weight": -0.007745278112436165
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 10.399999618530273,
+      "issuer_id": "BR_RENNER",
+      "notional_usd": -2851.5706080527507,
+      "shares": -1524,
+      "ticker": "LREN3.SA",
+      "weight": -0.00287253616223554
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 6.610000133514404,
+      "issuer_id": "BR_RIACHUELO",
+      "notional_usd": 10167.950476090793,
+      "shares": 8550,
+      "ticker": "RIAA3.SA",
+      "weight": 0.01024270812579878
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 17.799999237060547,
+      "issuer_id": "BR_RUMO",
+      "notional_usd": -3077.57900550685,
+      "shares": -961,
+      "ticker": "RAIL3.SA",
+      "weight": -0.003100206237394273
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 29.950000762939453,
+      "issuer_id": "BR_SABESP",
+      "notional_usd": 4553.227875868942,
+      "shares": 845,
+      "ticker": "SBSP3.SA",
+      "weight": 0.004586704495900211
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 35.83000183105469,
+      "issuer_id": "BR_SANEPAR",
+      "notional_usd": -10082.06326658597,
+      "shares": -1564,
+      "ticker": "SAPR11.SA",
+      "weight": -0.010156189449221252
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 8.100000381469727,
+      "issuer_id": "BR_STONE",
+      "notional_usd": 3385.800159454344,
+      "shares": 418,
+      "ticker": "STNE",
+      "weight": 0.0034106935205005955
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 51.97999954223633,
+      "issuer_id": "BR_SUZANO",
+      "notional_usd": 19489.46085709212,
+      "shares": 2084,
+      "ticker": "SUZB3.SA",
+      "weight": 0.019632752889363326
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 18.65999984741211,
+      "issuer_id": "BR_TENDA",
+      "notional_usd": 19068.907447331465,
+      "shares": 5680,
+      "ticker": "TEND3.SA",
+      "weight": 0.019209107451906005
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 21.959999084472656,
+      "issuer_id": "BR_TIM",
+      "notional_usd": -13081.493740000125,
+      "shares": -3311,
+      "ticker": "TIMS3.SA",
+      "weight": -0.013177672584396715
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 32.470001220703125,
+      "issuer_id": "BR_ULTRAPAR",
+      "notional_usd": -9893.982448279898,
+      "shares": -1640,
+      "ticker": "UGPA3.SA",
+      "weight": -0.009966725807506982
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 4.960000038146973,
+      "issuer_id": "BR_USIMINAS",
+      "notional_usd": 9012.097701432434,
+      "shares": 10099,
+      "ticker": "USIM5.SA",
+      "weight": 0.009078357194403221
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 10.270000457763672,
+      "issuer_id": "BR_VALE",
+      "notional_usd": -8277.62036895752,
+      "shares": -806,
+      "ticker": "VALE",
+      "weight": -0.0083384797767028
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 3.319999933242798,
+      "issuer_id": "BR_VAMOS",
+      "notional_usd": 6838.069885787967,
+      "shares": 11448,
+      "ticker": "VAMO3.SA",
+      "weight": 0.0068883453109488705
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 34.16999816894531,
+      "issuer_id": "BR_VIBRA",
+      "notional_usd": -5385.361992864,
+      "shares": -876,
+      "ticker": "VBBR3.SA",
+      "weight": -0.005424956698440105
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 17.809999465942383,
+      "issuer_id": "BR_VIVARA",
+      "notional_usd": 2746.0634494899373,
+      "shares": 857,
+      "ticker": "VIVA3.SA",
+      "weight": 0.0027662532851815643
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 35.0,
+      "issuer_id": "BR_VIVO",
+      "notional_usd": -5750.360754629175,
+      "shares": -909,
+      "ticker": "VIVT3.SA",
+      "weight": -0.005792639034406399
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 3.5999999046325684,
+      "issuer_id": "BR_VTEX",
+      "notional_usd": 5741.999847888947,
+      "shares": 1595,
+      "ticker": "VTEX",
+      "weight": 0.005784216655913452
+    },
+    {
+      "currency": "BRL",
+      "entry_price_local": 49.869998931884766,
+      "issuer_id": "BR_WEG",
+      "notional_usd": 5446.203805466358,
+      "shares": 607,
+      "ticker": "WEGE3.SA",
+      "weight": 0.005486245837268611
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 37.900001525878906,
+      "issuer_id": "CL_BCHILE",
+      "notional_usd": -6859.90027618408,
+      "shares": -181,
+      "ticker": "BCH",
+      "weight": -0.006910336204553773
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 48.70000076293945,
+      "issuer_id": "CL_SQM",
+      "notional_usd": 6574.500102996826,
+      "shares": 135,
+      "ticker": "SQM",
+      "weight": 0.0066228376885172
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 7.099999904632568,
+      "issuer_id": "LA_ARCOS",
+      "notional_usd": -11345.799847602848,
+      "shares": -1598,
+      "ticker": "ARCO",
+      "weight": -0.011429217379253741
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 153.50999450683594,
+      "issuer_id": "LA_COPA",
+      "notional_usd": 5986.889785766601,
+      "shares": 39,
+      "ticker": "CPA",
+      "weight": 0.0060309070939249245
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 12.850000381469727,
+      "issuer_id": "LA_DLOCAL",
+      "notional_usd": -4715.95013999939,
+      "shares": -367,
+      "ticker": "DLO",
+      "weight": -0.004750623140171392
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 8.470000267028809,
+      "issuer_id": "LA_FORTUNA",
+      "notional_usd": 17922.52056503296,
+      "shares": 2116,
+      "ticker": "FSM",
+      "weight": 0.018054292008790034
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 9.739999771118164,
+      "issuer_id": "LA_LILA",
+      "notional_usd": -25976.579389572154,
+      "shares": -2667,
+      "ticker": "LILAK",
+      "weight": -0.026167566553325923
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 1532.9200439453125,
+      "issuer_id": "LA_MELI",
+      "notional_usd": -9197.520263671875,
+      "shares": -6,
+      "ticker": "MELI",
+      "weight": -0.009265143035799896
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 79.44999694824219,
+      "issuer_id": "LA_MILLICOM",
+      "notional_usd": 17081.74934387207,
+      "shares": 215,
+      "ticker": "TIGO",
+      "weight": 0.017207339199649948
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 17.90999984741211,
+      "issuer_id": "MX_AEROMEXICO",
+      "notional_usd": 17659.25984954834,
+      "shares": 986,
+      "ticker": "AERO",
+      "weight": 0.017789095726015197
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 24.790000915527344,
+      "issuer_id": "MX_AMX",
+      "notional_usd": 10709.280395507816,
+      "shares": 432,
+      "ticker": "AMX",
+      "weight": 0.010788018055994513
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 274.5199890136719,
+      "issuer_id": "MX_ASUR",
+      "notional_usd": -14000.519439697266,
+      "shares": -51,
+      "ticker": "ASR",
+      "weight": -0.014103455221147409
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 10.140000343322754,
+      "issuer_id": "MX_CEMEX",
+      "notional_usd": -17684.160598754883,
+      "shares": -1744,
+      "ticker": "CX",
+      "weight": -0.0178141795525775
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 6.869999885559082,
+      "issuer_id": "MX_ENDEAVOUR",
+      "notional_usd": 5681.489905357364,
+      "shares": 827,
+      "ticker": "EXK",
+      "weight": 0.00572326182715841
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 127.41000366210938,
+      "issuer_id": "MX_FEMSA",
+      "notional_usd": -3440.070098876953,
+      "shares": -27,
+      "ticker": "FMX",
+      "weight": -0.0034653624678777153
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 12.329999923706055,
+      "issuer_id": "MX_FIRSTMAJ",
+      "notional_usd": -3452.399978637695,
+      "shares": -280,
+      "ticker": "AG",
+      "weight": -0.003477783000404151
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 232.16000366210938,
+      "issuer_id": "MX_GAP",
+      "notional_usd": -6806.689337662326,
+      "shares": -28,
+      "ticker": "PAC",
+      "weight": -0.006856734044151857
+    },
+    {
+      "currency": "MXN",
+      "entry_price_local": 15.279999732971191,
+      "issuer_id": "MX_GENOMMA",
+      "notional_usd": 12661.56375988446,
+      "shares": 16530,
+      "ticker": "LABB.MX",
+      "weight": 0.012754655160215582
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 51.75,
+      "issuer_id": "MX_VISTA",
+      "notional_usd": 6882.75,
+      "shares": 133,
+      "ticker": "VIST",
+      "weight": 0.0069333539260062835
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 21.790000915527344,
+      "issuer_id": "PE_BVN",
+      "notional_usd": 9565.810401916504,
+      "shares": 439,
+      "ticker": "BVN",
+      "weight": 0.00963614094737707
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 361.19000244140625,
+      "issuer_id": "PE_CREDICORP",
+      "notional_usd": -7223.800048828126,
+      "shares": -20,
+      "ticker": "BAP",
+      "weight": -0.007276911471319874
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 18.610000610351562,
+      "issuer_id": "PE_HUDBAY",
+      "notional_usd": 3293.9701080322266,
+      "shares": 177,
+      "ticker": "HBM",
+      "weight": 0.0033181883085500095
+    },
+    {
+      "currency": "USD",
+      "entry_price_local": 10.960000038146973,
+      "issuer_id": "PE_NEXA",
+      "notional_usd": -4647.040016174316,
+      "shares": -424,
+      "ticker": "NEXA",
+      "weight": -0.004681206369612509
+    }
+  ],
+  "pricing_note": "Execução hipotética no leilão de fechamento de 2026-11-27 (carteira simulada): ordens em quantidade de ações fixadas na decisão, executadas ao fechamento oficial de cada linha até a capacidade do leilão e da janela pré-fechamento (volume realizado do pregão); 43 linhas negociadas; custos estimados USD 338; NAV após custos USD 992,4 mil.",
+  "proposal_id": "CDP-2026-11-27-cdp-restricoes",
+  "week": "2026-11-27"
+}

@@ -1,0 +1,2838 @@
+{
+  "consenso": {
+    "maiores_divergencias": [
+      {
+        "diff": 0.93369,
+        "fato": "rev.consenso.BR_BANRISUL.diff",
+        "issuer_id": "BR_BANRISUL",
+        "n_analistas": 5.0,
+        "nome": "Banrisul"
+      },
+      {
+        "diff": 0.887079,
+        "fato": "rev.consenso.PE_NEXA.diff",
+        "issuer_id": "PE_NEXA",
+        "n_analistas": 3.0,
+        "nome": "Nexa Resources"
+      },
+      {
+        "diff": 0.873204,
+        "fato": "rev.consenso.MX_FUNO.diff",
+        "issuer_id": "MX_FUNO",
+        "n_analistas": 6.0,
+        "nome": "Fibra Uno"
+      },
+      {
+        "diff": -0.826887,
+        "fato": "rev.consenso.BR_SIMPAR.diff",
+        "issuer_id": "BR_SIMPAR",
+        "n_analistas": 2.0,
+        "nome": "Simpar"
+      },
+      {
+        "diff": -0.714688,
+        "fato": "rev.consenso.MX_FIRSTMAJ.diff",
+        "issuer_id": "MX_FIRSTMAJ",
+        "n_analistas": 3.0,
+        "nome": "First Majestic Silver"
+      },
+      {
+        "diff": -0.702846,
+        "fato": "rev.consenso.BR_TOTVS.diff",
+        "issuer_id": "BR_TOTVS",
+        "n_analistas": 2.0,
+        "nome": "Totvs"
+      },
+      {
+        "diff": 0.694681,
+        "fato": "rev.consenso.BR_MILLS.diff",
+        "issuer_id": "BR_MILLS",
+        "n_analistas": 1.0,
+        "nome": "Mills"
+      },
+      {
+        "diff": 0.693973,
+        "fato": "rev.consenso.CO_ECOPETROL.diff",
+        "issuer_id": "CO_ECOPETROL",
+        "n_analistas": 4.0,
+        "nome": "Ecopetrol"
+      },
+      {
+        "diff": -0.666915,
+        "fato": "rev.consenso.BR_ENEVA.diff",
+        "issuer_id": "BR_ENEVA",
+        "n_analistas": 2.0,
+        "nome": "Eneva"
+      },
+      {
+        "diff": 0.66419,
+        "fato": "rev.consenso.BR_CEMIG.diff",
+        "issuer_id": "BR_CEMIG",
+        "n_analistas": 1.0,
+        "nome": "Cemig"
+      }
+    ],
+    "n": 191
+  },
+  "data": "2026-11-27",
+  "distribuicao": {
+    "alertas": [
+      "Em revisão: 15% acima de 12%",
+      "confiança C: 45% acima de 35%"
+    ],
+    "confianca": [
+      {
+        "confianca": "A",
+        "fatos": [
+          "rev.confianca.a.n",
+          "rev.confianca.a.pct"
+        ],
+        "n": 15
+      },
+      {
+        "confianca": "B",
+        "fatos": [
+          "rev.confianca.b.n",
+          "rev.confianca.b.pct"
+        ],
+        "n": 110
+      },
+      {
+        "confianca": "C",
+        "fatos": [
+          "rev.confianca.c.n",
+          "rev.confianca.c.pct"
+        ],
+        "n": 104
+      }
+    ],
+    "rating": [
+      {
+        "fatos": [
+          "rev.rating.compra.n",
+          "rev.rating.compra.pct"
+        ],
+        "n": 34,
+        "rating": "Compra"
+      },
+      {
+        "fatos": [
+          "rev.rating.neutro.n",
+          "rev.rating.neutro.pct"
+        ],
+        "n": 126,
+        "rating": "Neutro"
+      },
+      {
+        "fatos": [
+          "rev.rating.venda.n",
+          "rev.rating.venda.pct"
+        ],
+        "n": 35,
+        "rating": "Venda"
+      },
+      {
+        "fatos": [
+          "rev.rating.em_revisao.n",
+          "rev.rating.em_revisao.pct"
+        ],
+        "n": 34,
+        "rating": "Em revisão"
+      },
+      {
+        "fatos": [
+          "rev.rating.sem_alvo.n",
+          "rev.rating.sem_alvo.pct"
+        ],
+        "n": 4,
+        "rating": "Sem preço-alvo"
+      }
+    ]
+  },
+  "emissores": [
+    "AR_ADECOAGRO",
+    "AR_BBVA",
+    "AR_CAAP",
+    "AR_CEPU",
+    "AR_CRESUD",
+    "AR_GALICIA",
+    "AR_GLOBANT",
+    "AR_IRSA",
+    "AR_LAR",
+    "AR_LOMA",
+    "AR_MACRO",
+    "AR_PAMPA",
+    "AR_SUPERVIELLE",
+    "AR_TEO",
+    "AR_TGS",
+    "AR_YPF",
+    "BR_3TENTOS",
+    "BR_ABC",
+    "BR_AFYA",
+    "BR_ALLOS",
+    "BR_ALPARGATAS",
+    "BR_ALUPAR",
+    "BR_AMBEV",
+    "BR_ANIMA",
+    "BR_ASSAI",
+    "BR_AURA",
+    "BR_AUREN",
+    "BR_AXIA",
+    "BR_AZZAS",
+    "BR_B3",
+    "BR_BANRISUL",
+    "BR_BB",
+    "BR_BBSEG",
+    "BR_BEMOBI",
+    "BR_BRADESCO",
+    "BR_BRADESPAR",
+    "BR_BRADSAUDE",
+    "BR_BRASKEM",
+    "BR_BRAVA",
+    "BR_BTG",
+    "BR_CBA",
+    "BR_CEA",
+    "BR_CEMIG",
+    "BR_CMIN",
+    "BR_COGNA",
+    "BR_COMPASS",
+    "BR_COPASA",
+    "BR_COPEL",
+    "BR_COSAN",
+    "BR_CPFL",
+    "BR_CSN",
+    "BR_CURY",
+    "BR_CVC",
+    "BR_CXSEG",
+    "BR_CYRELA",
+    "BR_DIRECIONAL",
+    "BR_ECORODOVIAS",
+    "BR_EMBRAER",
+    "BR_ENERGISA",
+    "BR_ENEVA",
+    "BR_ENGIE",
+    "BR_EQUATORIAL",
+    "BR_ERO",
+    "BR_EZTEC",
+    "BR_FLEURY",
+    "BR_GERDAU",
+    "BR_GOAU",
+    "BR_GPA",
+    "BR_GPS",
+    "BR_GRENDENE",
+    "BR_HAPVIDA",
+    "BR_HYPERA",
+    "BR_IGUATEMI",
+    "BR_INTELBRAS",
+    "BR_INTER",
+    "BR_IRB",
+    "BR_ISAENERGIA",
+    "BR_ITAU",
+    "BR_ITAUSA",
+    "BR_JBS",
+    "BR_JHSF",
+    "BR_KLABIN",
+    "BR_LOCALIZA",
+    "BR_LOCAWEB",
+    "BR_LOGCP",
+    "BR_MAGALU",
+    "BR_MARCOPOLO",
+    "BR_MATEUS",
+    "BR_MBRF",
+    "BR_MDIAS",
+    "BR_MILLS",
+    "BR_MINERVA",
+    "BR_MOTIVA",
+    "BR_MOURADUBEUX",
+    "BR_MOVIDA",
+    "BR_MRV",
+    "BR_MULTIPLAN",
+    "BR_NATURA",
+    "BR_NU",
+    "BR_ONCOCLINICAS",
+    "BR_ORIZON",
+    "BR_PAGS",
+    "BR_PAGUEMENOS",
+    "BR_PATRIA",
+    "BR_PETROBRAS",
+    "BR_PETZCOBASI",
+    "BR_PICPAY",
+    "BR_PINE",
+    "BR_PLANO",
+    "BR_PORTO",
+    "BR_PRIO",
+    "BR_RAIADROGASIL",
+    "BR_RANDON",
+    "BR_RECV",
+    "BR_REDEDOR",
+    "BR_RENNER",
+    "BR_RIACHUELO",
+    "BR_RUMO",
+    "BR_SABESP",
+    "BR_SANEPAR",
+    "BR_SANTANDER",
+    "BR_SAOMARTINHO",
+    "BR_SBF",
+    "BR_SER",
+    "BR_SIGMALITH",
+    "BR_SIMPAR",
+    "BR_SLC",
+    "BR_SMARTFIT",
+    "BR_STONE",
+    "BR_SUZANO",
+    "BR_TAESA",
+    "BR_TENDA",
+    "BR_TIM",
+    "BR_TOTVS",
+    "BR_TUPY",
+    "BR_ULTRAPAR",
+    "BR_UNIPAR",
+    "BR_USIMINAS",
+    "BR_VALE",
+    "BR_VAMOS",
+    "BR_VIBRA",
+    "BR_VIVARA",
+    "BR_VIVO",
+    "BR_VTEX",
+    "BR_VULCABRAS",
+    "BR_WEG",
+    "BR_XP",
+    "BR_YDUQS",
+    "CL_ANDINA",
+    "CL_BCHILE",
+    "CL_BCI",
+    "CL_BSAC",
+    "CL_CENCOMALLS",
+    "CL_CENCOSUD",
+    "CL_CMPC",
+    "CL_COLBUN",
+    "CL_COPEC",
+    "CL_ECL",
+    "CL_EISA",
+    "CL_ENELAM",
+    "CL_ENELCHILE",
+    "CL_FALABELLA",
+    "CL_ITAU",
+    "CL_LATAM",
+    "CL_MALLPLAZA",
+    "CL_PARAUCO",
+    "CL_SQM",
+    "CO_CEMARGOS",
+    "CO_CIBEST",
+    "CO_ECOPETROL",
+    "CO_GEOPARK",
+    "CO_GRANTIERRA",
+    "CO_GRUPOARGOS",
+    "CO_ISA",
+    "CO_SURA",
+    "CO_TECNOGLASS",
+    "LA_ARCOS",
+    "LA_BLADEX",
+    "LA_COPA",
+    "LA_DLOCAL",
+    "LA_FORTUNA",
+    "LA_LILA",
+    "LA_MELI",
+    "LA_MILLICOM",
+    "LA_PAAS",
+    "MX_AC",
+    "MX_AEROMEXICO",
+    "MX_ALPEK",
+    "MX_ALSEA",
+    "MX_AMX",
+    "MX_ASUR",
+    "MX_BAJIO",
+    "MX_BANORTE",
+    "MX_BIMBO",
+    "MX_BMV",
+    "MX_CARSO",
+    "MX_CEMEX",
+    "MX_CHEDRAUI",
+    "MX_ENDEAVOUR",
+    "MX_FEMSA",
+    "MX_FIBRAPL",
+    "MX_FIRSTMAJ",
+    "MX_FMTY",
+    "MX_FUNO",
+    "MX_GAP",
+    "MX_GCC",
+    "MX_GENOMMA",
+    "MX_GENTERA",
+    "MX_GMEXICO",
+    "MX_GRUMA",
+    "MX_INBURSA",
+    "MX_KIMBER",
+    "MX_KOF",
+    "MX_MEGACABLE",
+    "MX_OMA",
+    "MX_ORBIA",
+    "MX_PENOLES",
+    "MX_PINFRA",
+    "MX_QUALITAS",
+    "MX_REGIONAL",
+    "MX_SIGMA",
+    "MX_TELEVISA",
+    "MX_TERNIUM",
+    "MX_VESTA",
+    "MX_VISTA",
+    "MX_VOLARIS",
+    "MX_WALMEX",
+    "PE_BVN",
+    "PE_CREDICORP",
+    "PE_HUDBAY",
+    "PE_IFS",
+    "PE_NEXA",
+    "PE_SCCO"
+  ],
+  "etfs": [
+    {
+      "cobertura": 0.0782,
+      "fato": "rev.etf.ETF_ARGT.cobertura",
+      "iid": "ETF_ARGT",
+      "tem_alvo": true,
+      "ticker": "ARGT"
+    },
+    {
+      "cobertura": 0.215851,
+      "fato": "rev.etf.ETF_COLO.cobertura",
+      "iid": "ETF_COLO",
+      "tem_alvo": true,
+      "ticker": "COLO"
+    },
+    {
+      "cobertura": 0.569243,
+      "fato": "rev.etf.ETF_EWW.cobertura",
+      "iid": "ETF_EWW",
+      "tem_alvo": true,
+      "ticker": "EWW"
+    },
+    {
+      "cobertura": 0.5872,
+      "fato": "rev.etf.ETF_ECH.cobertura",
+      "iid": "ETF_ECH",
+      "tem_alvo": true,
+      "ticker": "ECH"
+    },
+    {
+      "cobertura": 0.613261,
+      "fato": "rev.etf.ETF_ILF.cobertura",
+      "iid": "ETF_ILF",
+      "tem_alvo": true,
+      "ticker": "ILF"
+    },
+    {
+      "cobertura": 0.624825,
+      "fato": "rev.etf.ETF_EPU.cobertura",
+      "iid": "ETF_EPU",
+      "tem_alvo": true,
+      "ticker": "EPU"
+    },
+    {
+      "cobertura": 0.62852,
+      "fato": "rev.etf.ETF_BOVA11.cobertura",
+      "iid": "ETF_BOVA11",
+      "tem_alvo": true,
+      "ticker": "BOVA11.SA"
+    },
+    {
+      "cobertura": 0.658566,
+      "fato": "rev.etf.ETF_EWZ.cobertura",
+      "iid": "ETF_EWZ",
+      "tem_alvo": true,
+      "ticker": "EWZ"
+    }
+  ],
+  "eventos_do_periodo": {
+    "MUDANCA_RATING": 112,
+    "REITERACAO": 439,
+    "RETOMADA": 29,
+    "REVISAO": 654,
+    "SUSPENSAO": 24
+  },
+  "insumos": {
+    "balanco_defasado": [
+      "AR_BBVA",
+      "AR_CEPU",
+      "AR_GALICIA",
+      "AR_LOMA",
+      "AR_MACRO",
+      "AR_SUPERVIELLE",
+      "AR_TEO",
+      "AR_TGS",
+      "AR_YPF"
+    ],
+    "em_revisao": [
+      "AR_GALICIA",
+      "BR_ANIMA",
+      "BR_AURA",
+      "BR_BRASKEM",
+      "BR_CVC",
+      "BR_ECORODOVIAS",
+      "BR_HAPVIDA",
+      "BR_IRB",
+      "BR_JBS",
+      "BR_JHSF",
+      "BR_KLABIN",
+      "BR_LOGCP",
+      "BR_MINERVA",
+      "BR_MOTIVA",
+      "BR_MOVIDA",
+      "BR_ORIZON",
+      "BR_PETROBRAS",
+      "BR_PICPAY",
+      "BR_RIACHUELO",
+      "BR_SAOMARTINHO",
+      "BR_SER",
+      "BR_SIGMALITH",
+      "BR_TUPY",
+      "BR_VAMOS",
+      "CL_CMPC",
+      "CL_ENELAM",
+      "CL_LATAM",
+      "CO_GRANTIERRA",
+      "LA_LILA",
+      "LA_MELI",
+      "MX_CARSO",
+      "MX_FMTY",
+      "MX_GAP",
+      "MX_VESTA"
+    ],
+    "lacunas": [
+      {
+        "fato": "rev.lacuna.reinvestimento.n",
+        "insumo": "reinvestimento",
+        "n": 191
+      },
+      {
+        "fato": "rev.lacuna.margem_historica.n",
+        "insumo": "margem_historica",
+        "n": 49
+      },
+      {
+        "fato": "rev.lacuna.g_receita_historico.n",
+        "insumo": "g_receita_historico",
+        "n": 42
+      },
+      {
+        "fato": "rev.lacuna.margem.n",
+        "insumo": "margem",
+        "n": 38
+      },
+      {
+        "fato": "rev.lacuna.provisao_credito.n",
+        "insumo": "provisao_credito",
+        "n": 28
+      },
+      {
+        "fato": "rev.lacuna.recompras.n",
+        "insumo": "recompras",
+        "n": 28
+      },
+      {
+        "fato": "rev.lacuna.metodo_fcff.n",
+        "insumo": "metodo.fcff",
+        "n": 18
+      },
+      {
+        "fato": "rev.lacuna.adicoes_direito_uso.n",
+        "insumo": "adicoes_direito_uso",
+        "n": 15
+      },
+      {
+        "fato": "rev.lacuna.g_receita_fy1.n",
+        "insumo": "g_receita_fy1",
+        "n": 13
+      },
+      {
+        "fato": "rev.lacuna.d_a_dfc.n",
+        "insumo": "d_a_dfc",
+        "n": 10
+      }
+    ],
+    "sem_preco_alvo": [
+      "BR_GPA",
+      "BR_ONCOCLINICAS",
+      "MX_AEROMEXICO",
+      "MX_VOLARIS"
+    ]
+  },
+  "mudancas_alvo": [
+    {
+      "alvo_fim": 63.8457,
+      "alvo_inicio": 37.5722,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_VIBRA.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_VIBRA.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_VIBRA.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_VIBRA.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_VIBRA.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_VIBRA.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_VIBRA.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_VIBRA.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_VIBRA.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_VIBRA.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_VIBRA.var_alvo"
+      },
+      "issuer_id": "BR_VIBRA",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 6,
+      "nome": "Vibra Energia",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Compra",
+      "rating_inicio": "Neutro",
+      "setor": "Energy",
+      "var_alvo": 0.6992803189592305,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 6.41854,
+      "alvo_inicio": 3.797,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_CBA.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_CBA.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_CBA.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_CBA.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_CBA.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_CBA.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_CBA.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_CBA.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_CBA.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_CBA.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_CBA.var_alvo"
+      },
+      "issuer_id": "BR_CBA",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 6,
+      "nome": "Companhia Brasileira de Alumínio",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Venda",
+      "rating_inicio": "Neutro",
+      "setor": "Materials",
+      "var_alvo": 0.6904240189623387,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 18.9768,
+      "alvo_inicio": 11.9887,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.MX_SIGMA.alvo_fim",
+        "alvo_inicio": "rev.mov.MX_SIGMA.alvo_inicio",
+        "ponte.cambio": "rev.mov.MX_SIGMA.ponte.cambio",
+        "ponte.estimativas": "rev.mov.MX_SIGMA.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.MX_SIGMA.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.MX_SIGMA.ponte.metodos",
+        "ponte.parametros": "rev.mov.MX_SIGMA.ponte.parametros",
+        "ponte.preco": "rev.mov.MX_SIGMA.ponte.preco",
+        "ponte.residuo": "rev.mov.MX_SIGMA.ponte.residuo",
+        "ponte.rolagem": "rev.mov.MX_SIGMA.ponte.rolagem",
+        "var_alvo": "rev.mov.MX_SIGMA.var_alvo"
+      },
+      "issuer_id": "MX_SIGMA",
+      "moeda": "MXN",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 5,
+      "nome": "Sigma Foods (ex-Alfa)",
+      "pais": "MX",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Neutro",
+      "setor": "Consumer Staples",
+      "var_alvo": 0.582890555272882,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 2.43226,
+      "alvo_inicio": 5.59863,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_CSN.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_CSN.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_CSN.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_CSN.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_CSN.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_CSN.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_CSN.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_CSN.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_CSN.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_CSN.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_CSN.var_alvo"
+      },
+      "issuer_id": "BR_CSN",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 7,
+      "nome": "CSN Siderúrgica Nacional",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Neutro",
+      "setor": "Materials",
+      "var_alvo": -0.5655615748852845,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 25.3528,
+      "alvo_inicio": 16.2934,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_BRAVA.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_BRAVA.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_BRAVA.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_BRAVA.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_BRAVA.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_BRAVA.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_BRAVA.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_BRAVA.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_BRAVA.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_BRAVA.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_BRAVA.var_alvo"
+      },
+      "issuer_id": "BR_BRAVA",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 5,
+      "nome": "Brava Energia",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Neutro",
+      "setor": "Energy",
+      "var_alvo": 0.5560165465771418,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 3.12651,
+      "alvo_inicio": 7.00829,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_NATURA.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_NATURA.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_NATURA.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_NATURA.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_NATURA.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_NATURA.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_NATURA.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_NATURA.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_NATURA.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_NATURA.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_NATURA.var_alvo"
+      },
+      "issuer_id": "BR_NATURA",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 6,
+      "nome": "Natura Cosméticos",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Neutro",
+      "setor": "Consumer Staples",
+      "var_alvo": -0.5538840430404564,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 102.468,
+      "alvo_inicio": 66.1861,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_PRIO.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_PRIO.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_PRIO.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_PRIO.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_PRIO.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_PRIO.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_PRIO.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_PRIO.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_PRIO.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_PRIO.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_PRIO.var_alvo"
+      },
+      "issuer_id": "BR_PRIO",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 6,
+      "nome": "PRIO",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Venda",
+      "setor": "Energy",
+      "var_alvo": 0.5481800559331946,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 21.0044,
+      "alvo_inicio": 13.6674,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_CEMIG.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_CEMIG.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_CEMIG.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_CEMIG.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_CEMIG.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_CEMIG.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_CEMIG.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_CEMIG.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_CEMIG.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_CEMIG.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_CEMIG.var_alvo"
+      },
+      "issuer_id": "BR_CEMIG",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 6,
+      "nome": "Cemig",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Compra",
+      "rating_inicio": "Compra",
+      "setor": "Utilities",
+      "var_alvo": 0.5368248533005546,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 5.78072,
+      "alvo_inicio": 12.3245,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.AR_CRESUD.alvo_fim",
+        "alvo_inicio": "rev.mov.AR_CRESUD.alvo_inicio",
+        "ponte.cambio": "rev.mov.AR_CRESUD.ponte.cambio",
+        "ponte.estimativas": "rev.mov.AR_CRESUD.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.AR_CRESUD.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.AR_CRESUD.ponte.metodos",
+        "ponte.parametros": "rev.mov.AR_CRESUD.ponte.parametros",
+        "ponte.preco": "rev.mov.AR_CRESUD.ponte.preco",
+        "ponte.residuo": "rev.mov.AR_CRESUD.ponte.residuo",
+        "ponte.rolagem": "rev.mov.AR_CRESUD.ponte.rolagem",
+        "var_alvo": "rev.mov.AR_CRESUD.var_alvo"
+      },
+      "issuer_id": "AR_CRESUD",
+      "moeda": "USD",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 5,
+      "nome": "Cresud",
+      "pais": "AR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Neutro",
+      "setor": "Real Estate",
+      "var_alvo": -0.5309570367966246,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 2.9137,
+      "alvo_inicio": 1.94165,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_PETZCOBASI.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_PETZCOBASI.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_PETZCOBASI.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_PETZCOBASI.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_PETZCOBASI.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_PETZCOBASI.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_PETZCOBASI.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_PETZCOBASI.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_PETZCOBASI.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_PETZCOBASI.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_PETZCOBASI.var_alvo"
+      },
+      "issuer_id": "BR_PETZCOBASI",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 6,
+      "nome": "Petz-Cobasi",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Venda",
+      "rating_inicio": "Venda",
+      "setor": "Consumer Discretionary",
+      "var_alvo": 0.5006309067030617,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 49.5105,
+      "alvo_inicio": 33.4948,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.BR_ULTRAPAR.alvo_fim",
+        "alvo_inicio": "rev.mov.BR_ULTRAPAR.alvo_inicio",
+        "ponte.cambio": "rev.mov.BR_ULTRAPAR.ponte.cambio",
+        "ponte.estimativas": "rev.mov.BR_ULTRAPAR.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.BR_ULTRAPAR.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.BR_ULTRAPAR.ponte.metodos",
+        "ponte.parametros": "rev.mov.BR_ULTRAPAR.ponte.parametros",
+        "ponte.preco": "rev.mov.BR_ULTRAPAR.ponte.preco",
+        "ponte.residuo": "rev.mov.BR_ULTRAPAR.ponte.residuo",
+        "ponte.rolagem": "rev.mov.BR_ULTRAPAR.ponte.rolagem",
+        "var_alvo": "rev.mov.BR_ULTRAPAR.var_alvo"
+      },
+      "issuer_id": "BR_ULTRAPAR",
+      "moeda": "BRL",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 6,
+      "nome": "Ultrapar",
+      "pais": "BR",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Venda",
+      "setor": "Energy",
+      "var_alvo": 0.4781548180613111,
+      "vetor_dominante": null
+    },
+    {
+      "alvo_fim": 12352.9,
+      "alvo_inicio": 8415.98,
+      "data_fim": "2026-11-27",
+      "data_inicio": "2026-10-28",
+      "desde_iniciacao": false,
+      "fatos": {
+        "alvo_fim": "rev.mov.CO_GRUPOARGOS.alvo_fim",
+        "alvo_inicio": "rev.mov.CO_GRUPOARGOS.alvo_inicio",
+        "ponte.cambio": "rev.mov.CO_GRUPOARGOS.ponte.cambio",
+        "ponte.estimativas": "rev.mov.CO_GRUPOARGOS.ponte.estimativas",
+        "ponte.estrutura_capital": "rev.mov.CO_GRUPOARGOS.ponte.estrutura_capital",
+        "ponte.metodos": "rev.mov.CO_GRUPOARGOS.ponte.metodos",
+        "ponte.parametros": "rev.mov.CO_GRUPOARGOS.ponte.parametros",
+        "ponte.preco": "rev.mov.CO_GRUPOARGOS.ponte.preco",
+        "ponte.residuo": "rev.mov.CO_GRUPOARGOS.ponte.residuo",
+        "ponte.rolagem": "rev.mov.CO_GRUPOARGOS.ponte.rolagem",
+        "var_alvo": "rev.mov.CO_GRUPOARGOS.var_alvo"
+      },
+      "issuer_id": "CO_GRUPOARGOS",
+      "moeda": "COP",
+      "motivos": [
+        "None"
+      ],
+      "n_eventos": 5,
+      "nome": "Grupo Argos",
+      "pais": "CO",
+      "ponte": {
+        "cambio": null,
+        "estimativas": null,
+        "estrutura_capital": null,
+        "metodos": null,
+        "parametros": null,
+        "preco": null,
+        "residuo": null,
+        "rolagem": null
+      },
+      "rating_fim": "Neutro",
+      "rating_inicio": "Neutro",
+      "setor": "Materials",
+      "var_alvo": 0.46779103562508473,
+      "vetor_dominante": null
+    }
+  ],
+  "mudancas_rating": [
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "AR_BBVA",
+      "nome": "BBVA Argentina",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "AR_CEPU",
+      "nome": "Central Puerto",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "AR_LAR",
+      "nome": "Lithium Argentina",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "AR_LOMA",
+      "nome": "Loma Negra",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "AR_MACRO",
+      "nome": "Banco Macro",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "AR_SUPERVIELLE",
+      "nome": "Grupo Supervielle",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Sem preço-alvo",
+      "issuer_id": "AR_TEO",
+      "nome": "Telecom Argentina",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "AR_TGS",
+      "nome": "Transportadora de Gas del Sur",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_ALPARGATAS",
+      "nome": "Alpargatas",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_AMBEV",
+      "nome": "Ambev",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_ASSAI",
+      "nome": "Assaí Atacadista",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_BRADESCO",
+      "nome": "Banco Bradesco",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Sem preço-alvo",
+      "issuer_id": "BR_BRASKEM",
+      "nome": "Braskem",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_CBA",
+      "nome": "Companhia Brasileira de Alumínio",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "BR_CMIN",
+      "nome": "CSN Mineração",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_EMBRAER",
+      "nome": "Embraer",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_ENERGISA",
+      "nome": "Energisa",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "BR_ENEVA",
+      "nome": "Eneva",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_ERO",
+      "nome": "Ero Copper",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_HYPERA",
+      "nome": "Hypera",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_IGUATEMI",
+      "nome": "Iguatemi",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_INTER",
+      "nome": "Inter&Co",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_IRB",
+      "nome": "IRB Brasil RE",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_ITAUSA",
+      "nome": "Itaúsa",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_JBS",
+      "nome": "JBS N.V.",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "BR_JHSF",
+      "nome": "JHSF",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_LOCAWEB",
+      "nome": "Locaweb (LWSA)",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "BR_MARCOPOLO",
+      "nome": "Marcopolo",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "BR_MBRF",
+      "nome": "MBRF (Marfrig+BRF)",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_MILLS",
+      "nome": "Mills",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_MOTIVA",
+      "nome": "Motiva (ex-CCR)",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "BR_PETROBRAS",
+      "nome": "Petrobras",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_PICPAY",
+      "nome": "PicPay (PicS N.V.)",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_PORTO",
+      "nome": "Porto Seguro",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_PRIO",
+      "nome": "PRIO",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_RAIADROGASIL",
+      "nome": "Raia Drogasil",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_SAOMARTINHO",
+      "nome": "São Martinho",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "BR_SER",
+      "nome": "Ser Educacional",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "BR_SIMPAR",
+      "nome": "Simpar",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "BR_SLC",
+      "nome": "SLC Agrícola",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "BR_STONE",
+      "nome": "StoneCo",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_TIM",
+      "nome": "TIM Brasil",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_TUPY",
+      "nome": "Tupy",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_ULTRAPAR",
+      "nome": "Ultrapar",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "BR_UNIPAR",
+      "nome": "Unipar",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_VIBRA",
+      "nome": "Vibra Energia",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "BR_VTEX",
+      "nome": "VTEX",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "CL_ENELAM",
+      "nome": "Enel Américas",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "CL_ENELCHILE",
+      "nome": "Enel Chile",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "CL_ITAU",
+      "nome": "Banco Itaú Chile",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "CO_CEMARGOS",
+      "nome": "Cementos Argos",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "CO_CIBEST",
+      "nome": "Grupo Cibest (ex-Bancolombia)",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "CO_GEOPARK",
+      "nome": "GeoPark",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "CO_GRANTIERRA",
+      "nome": "Gran Tierra Energy",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "CO_ISA",
+      "nome": "Interconexión Eléctrica (ISA)",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "CO_TECNOGLASS",
+      "nome": "Tecnoglass",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "LA_ARCOS",
+      "nome": "Arcos Dorados",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "LA_BLADEX",
+      "nome": "Bladex",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "LA_FORTUNA",
+      "nome": "Fortuna Mining",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_ASUR",
+      "nome": "Grupo Aeroportuario del Sureste",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Compra",
+      "issuer_id": "MX_FIBRAPL",
+      "nome": "Fibra Prologis",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_FIRSTMAJ",
+      "nome": "First Majestic Silver",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "MX_FUNO",
+      "nome": "Fibra Uno",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_GCC",
+      "nome": "GCC",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_KOF",
+      "nome": "Coca-Cola FEMSA",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_PENOLES",
+      "nome": "Industrias Peñoles",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_TERNIUM",
+      "nome": "Ternium",
+      "para": "Compra"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_VESTA",
+      "nome": "Corporación Inmobiliaria Vesta",
+      "para": "Em revisão"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Neutro",
+      "issuer_id": "MX_WALMEX",
+      "nome": "Walmart de México",
+      "para": "Venda"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "PE_BVN",
+      "nome": "Buenaventura",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "PE_CREDICORP",
+      "nome": "Credicorp",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Venda",
+      "issuer_id": "PE_HUDBAY",
+      "nome": "Hudbay Minerals",
+      "para": "Neutro"
+    },
+    {
+      "data": "2026-11-27",
+      "de": "Em revisão",
+      "issuer_id": "PE_NEXA",
+      "nome": "Nexa Resources",
+      "para": "Neutro"
+    }
+  ],
+  "notas": {
+    "sem_nota": [],
+    "sla_dias": {
+      "candidato": 14,
+      "demais": 90,
+      "posicao": 7
+    },
+    "vencidas": [
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "AR_ADECOAGRO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "AR_CEPU",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "AR_IRSA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "AR_LAR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "AR_MACRO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_ALPARGATAS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_ALUPAR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_AURA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_BANRISUL",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_BTG",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_CEMIG",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_COMPASS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_CURY",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_CXSEG",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_DIRECIONAL",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_ENERGISA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_ENEVA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_FLEURY",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_MOURADUBEUX",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_PAGS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_PICPAY",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_PINE",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_PORTO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_REDEDOR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_RENNER",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_RIACHUELO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_RUMO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_SANEPAR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_STONE",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_SUZANO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_TENDA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_TIM",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_VAMOS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_VIVO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "BR_VTEX",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "CL_SQM",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "LA_DLOCAL",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "LA_FORTUNA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "LA_LILA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "LA_MILLICOM",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "MX_ENDEAVOUR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 47,
+        "issuer_id": "PE_CREDICORP",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 46,
+        "issuer_id": "AR_TEO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 46,
+        "issuer_id": "BR_AUREN",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 46,
+        "issuer_id": "BR_BRADESPAR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 46,
+        "issuer_id": "BR_MOVIDA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 46,
+        "issuer_id": "BR_VIVARA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 39,
+        "issuer_id": "BR_EQUATORIAL",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-19"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 39,
+        "issuer_id": "MX_AEROMEXICO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-19"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 38,
+        "issuer_id": "BR_INTER",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-20"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 38,
+        "issuer_id": "BR_JBS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-20"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 38,
+        "issuer_id": "BR_ULTRAPAR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-20"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 38,
+        "issuer_id": "MX_AMX",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-20"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 38,
+        "issuer_id": "MX_GAP",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-20"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 37,
+        "issuer_id": "BR_BRADSAUDE",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-21"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 37,
+        "issuer_id": "BR_WEG",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-21"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 37,
+        "issuer_id": "MX_GENOMMA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-21"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 36,
+        "issuer_id": "MX_ASUR",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-22"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 32,
+        "issuer_id": "BR_GERDAU",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-26"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 32,
+        "issuer_id": "MX_CEMEX",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-26"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 31,
+        "issuer_id": "BR_HYPERA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-27"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 30,
+        "issuer_id": "BR_MOTIVA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-28"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 30,
+        "issuer_id": "MX_FEMSA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-28"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 30,
+        "issuer_id": "MX_VISTA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-28"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 29,
+        "issuer_id": "AR_TGS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-29"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 29,
+        "issuer_id": "BR_AMBEV",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-29"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 29,
+        "issuer_id": "BR_MULTIPLAN",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-29"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 29,
+        "issuer_id": "PE_HUDBAY",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-29"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 29,
+        "issuer_id": "PE_NEXA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-10-29"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 24,
+        "issuer_id": "AR_PAMPA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 24,
+        "issuer_id": "BR_BBSEG",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 24,
+        "issuer_id": "BR_USIMINAS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 24,
+        "issuer_id": "CL_BCHILE",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 24,
+        "issuer_id": "PE_BVN",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 23,
+        "issuer_id": "BR_AXIA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-04"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 23,
+        "issuer_id": "BR_ISAENERGIA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-04"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 23,
+        "issuer_id": "BR_MARCOPOLO",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-04"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 23,
+        "issuer_id": "BR_PATRIA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-04"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 23,
+        "issuer_id": "BR_VIBRA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-04"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 15,
+        "issuer_id": "BR_BRAVA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-12"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 9,
+        "issuer_id": "LA_ARCOS",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-18"
+      },
+      {
+        "classe": "posicao",
+        "idade_dias": 9,
+        "issuer_id": "LA_COPA",
+        "prazo_dias": 7,
+        "ultima_nota": "2026-11-18"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_ABC",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_ASSAI",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_B3",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_CBA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_COPASA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_CPFL",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_GPS",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_GRENDENE",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_ITAUSA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_MATEUS",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_MILLS",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_MRV",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_PETZCOBASI",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_TAESA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "BR_VULCABRAS",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "CL_ECL",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "CL_FALABELLA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "CO_SURA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "LA_PAAS",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 47,
+        "issuer_id": "PE_IFS",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-11"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 46,
+        "issuer_id": "BR_IGUATEMI",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 46,
+        "issuer_id": "BR_LOCAWEB",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 46,
+        "issuer_id": "CO_ISA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-12"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 38,
+        "issuer_id": "MX_KIMBER",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-20"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 38,
+        "issuer_id": "MX_QUALITAS",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-20"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 37,
+        "issuer_id": "MX_GENTERA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-21"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 37,
+        "issuer_id": "MX_GRUMA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-21"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 32,
+        "issuer_id": "MX_PENOLES",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-26"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 31,
+        "issuer_id": "CL_ANDINA",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-27"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 31,
+        "issuer_id": "LA_BLADEX",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-27"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 31,
+        "issuer_id": "MX_BAJIO",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-27"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 31,
+        "issuer_id": "MX_KOF",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-27"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 31,
+        "issuer_id": "MX_WALMEX",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-27"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 30,
+        "issuer_id": "CL_ENELCHILE",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-28"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 30,
+        "issuer_id": "MX_GCC",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-28"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 30,
+        "issuer_id": "MX_REGIONAL",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-10-28"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 24,
+        "issuer_id": "BR_ERO",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 24,
+        "issuer_id": "CL_BSAC",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 24,
+        "issuer_id": "CL_PARAUCO",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 24,
+        "issuer_id": "MX_AC",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-11-03"
+      },
+      {
+        "classe": "candidato",
+        "idade_dias": 23,
+        "issuer_id": "MX_TERNIUM",
+        "prazo_dias": 14,
+        "ultima_nota": "2026-11-04"
+      }
+    ]
+  },
+  "parametros": [
+    {
+      "data_referencia": "2026-07-01",
+      "documento": "Damodaran, Country Default Spreads and Risk Premiums (julho de 2026; spreads corrigidos em 2026-07-09)",
+      "fato": "rev.param.damodaran_crp.idade_dias",
+      "fonte": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/ctrypremJuly26.xlsx",
+      "id": "damodaran_crp",
+      "idade_dias": 149,
+      "regra": "Damodaran publica em janeiro e em julho; atenção depois de 184 dias, vencido depois de 214",
+      "situacao_codigo": "em_dia",
+      "titulo": "Prêmio de risco-país e prêmio maduro (Damodaran, semestral)"
+    },
+    {
+      "data_referencia": "2026-10-01",
+      "documento": "Damodaran, Implied ERP by month (linha de 2026-10-01)",
+      "fato": "rev.param.damodaran_erp.idade_dias",
+      "fonte": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx",
+      "id": "damodaran_erp",
+      "idade_dias": 57,
+      "regra": "atenção depois de 31 dias, vencido depois de 45",
+      "situacao_codigo": "vencido",
+      "titulo": "Prêmio de risco de mercado contemporâneo (Damodaran, mensal)"
+    },
+    {
+      "data_referencia": "2026-01-07",
+      "documento": "Damodaran, Betas by sector (Global), janeiro de 2026 — beta desalavancado corrigido por caixa",
+      "fato": "rev.param.damodaran_betas.idade_dias",
+      "fonte": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/betaGlobal.xls",
+      "id": "damodaran_betas",
+      "idade_dias": 324,
+      "regra": "atenção depois de 365 dias, vencido depois de 400",
+      "situacao_codigo": "em_dia",
+      "titulo": "Betas setoriais desalavancados (Damodaran, anual)"
+    },
+    {
+      "data_referencia": "2026-01-07",
+      "documento": "Damodaran, Corporate marginal tax rates by country (2025/26)",
+      "fato": "rev.param.damodaran_impostos.idade_dias",
+      "fonte": "https://pages.stern.nyu.edu/~adamodar/pc/datasets/countrytaxrates.xls",
+      "id": "damodaran_impostos",
+      "idade_dias": 324,
+      "regra": "atenção depois de 365 dias, vencido depois de 400",
+      "situacao_codigo": "em_dia",
+      "titulo": "Alíquotas marginais por país (Damodaran, anual)"
+    },
+    {
+      "data_referencia": "2026-01-07",
+      "documento": "Damodaran, Ratings, Interest Coverage Ratios and Default Spread (empresas não financeiras de grande porte), janeiro de 2026",
+      "fato": "rev.param.damodaran_ratings.idade_dias",
+      "fonte": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ratings.html",
+      "id": "damodaran_ratings",
+      "idade_dias": 324,
+      "regra": "atenção depois de 365 dias, vencido depois de 400",
+      "situacao_codigo": "em_dia",
+      "titulo": "Spreads por cobertura de juros (Damodaran, anual)"
+    },
+    {
+      "data_referencia": "2026-01-07",
+      "documento": "Damodaran, Inflation differential risk-free rates 2026 (inflação esperada 2026-31)",
+      "fato": "rev.param.damodaran_inflacao.idade_dias",
+      "fonte": "https://pages.stern.nyu.edu/~adamodar/pc/blog/DiffInflationRiskfree26.xlsx",
+      "id": "damodaran_inflacao",
+      "idade_dias": 324,
+      "regra": "atenção depois de 365 dias, vencido depois de 400",
+      "situacao_codigo": "em_dia",
+      "titulo": "Inflação esperada por moeda (Damodaran, anual)"
+    },
+    {
+      "data_referencia": "2026-11-04",
+      "documento": null,
+      "fato": "rev.param.taxa_livre_risco.idade_dias",
+      "fonte": "https://fred.stlouisfed.org/series/DGS10",
+      "id": "taxa_livre_risco",
+      "idade_dias": 23,
+      "regra": "série diária; atenção depois de 3 dias, vencido depois de 7",
+      "situacao_codigo": "vencido",
+      "titulo": "Taxa livre de risco em dólar (FRED DGS10)"
+    },
+    {
+      "data_referencia": "2026-11-27",
+      "documento": "Painel de ROE dos emissores cobertos (histórico anual público arquivado em cada snapshot: CVM DFP, SEC companyfacts, Yahoo Finance), com a persistência do desvio ao setor estimada em código a cada execução (cdp.cobertura.contexto.persistencia_painel; contexto.json, persistencia_roe_painel)",
+      "fonte": null,
+      "id": "persistencia_painel",
+      "idade_dias": null,
+      "regra": "reestimado em código a cada retrato completo; ausente no retrato ⇒ sem data",
+      "situacao_codigo": "em_dia",
+      "titulo": "Painel de persistência do ROE (reestimado a cada retrato completo)"
+    },
+    {
+      "data_referencia": null,
+      "documento": null,
+      "fonte": null,
+      "id": "arquetipos",
+      "idade_dias": null,
+      "pendencias": [],
+      "regra": "toda concessão com prazo precisa citar o documento público",
+      "situacao_codigo": "em_dia",
+      "titulo": "Arquétipos e prazos de concessão com fonte"
+    },
+    {
+      "data_referencia": "2026-05-06",
+      "documento": null,
+      "fato": "rev.param.sotp_participacoes.idade_dias",
+      "fonte": null,
+      "id": "sotp_participacoes",
+      "idade_dias": 205,
+      "pendencias": [],
+      "regra": "participação não conferida ou documento com mais de 365 dias ⇒ atenção",
+      "situacao_codigo": "em_dia",
+      "titulo": "Participações das holdings (soma das partes) com documento público"
+    },
+    {
+      "arquetipos": [
+        "banco",
+        "commodity",
+        "concessao",
+        "corporativo",
+        "holding",
+        "imobiliario",
+        "seguradora",
+        "utilidade_regulada"
+      ],
+      "data_referencia": null,
+      "documento": null,
+      "fonte": null,
+      "id": "pesos_metodos",
+      "idade_dias": null,
+      "regra": "política da casa; revisar com a dispersão entre métodos e o placar",
+      "situacao_codigo": "em_dia",
+      "titulo": "Pesos dos métodos por arquétipo (política)"
+    },
+    {
+      "data_referencia": "2026-11-27",
+      "documento": null,
+      "fonte": null,
+      "id": "etf_composicao",
+      "idade_dias": null,
+      "pendencias": [
+        "ETF_ARGT",
+        "ETF_BOVA11",
+        "ETF_COLO",
+        "ETF_ECH",
+        "ETF_EPU",
+        "ETF_EWW",
+        "ETF_EWZ",
+        "ETF_ILF"
+      ],
+      "regra": "peso coberto por modelos da casa abaixo da cobertura plena ⇒ atenção",
+      "situacao_codigo": "atencao",
+      "titulo": "Cobertura da composição dos ETFs pelos modelos"
+    },
+    {
+      "data_referencia": null,
+      "documento": null,
+      "fonte": null,
+      "id": "versao_metodologia",
+      "idade_dias": null,
+      "regra": "retrato gravado com versão diferente da do repositório ⇒ atenção (o próximo retrato completo usa a versão nova)",
+      "situacao_codigo": "em_dia",
+      "titulo": "Versão da metodologia do retrato × do repositório",
+      "versao_repositorio": "2026-10.8",
+      "versao_retrato": "2026-10.8"
+    }
+  ],
+  "periodo": {
+    "fim": "2026-11-27",
+    "inicio": "2026-10-31"
+  },
+  "placar": {
+    "acerto_vencimento": {
+      "ic90": null,
+      "n": 0,
+      "taxa": null
+    },
+    "em_maturacao": true,
+    "exibir_taxas": false,
+    "ic": {
+      "icir_anual": -1.25546,
+      "media": -0.00906241,
+      "semanas": 10,
+      "t_newey_west": -0.580337
+    },
+    "n_previsoes": 2245,
+    "n_vencidas": 0,
+    "primeiro_vencimento": "2027-10-07"
+  },
+  "portoes": [
+    {
+      "aviso": 20,
+      "bloqueio": 27,
+      "codigo": "G11",
+      "fatos": [
+        "rev.portao.G11.bloqueio",
+        "rev.portao.G11.aviso"
+      ]
+    },
+    {
+      "aviso": 37,
+      "bloqueio": 0,
+      "codigo": "G20",
+      "fatos": [
+        "rev.portao.G20.bloqueio",
+        "rev.portao.G20.aviso"
+      ]
+    },
+    {
+      "aviso": 25,
+      "bloqueio": 0,
+      "codigo": "G18",
+      "fatos": [
+        "rev.portao.G18.bloqueio",
+        "rev.portao.G18.aviso"
+      ]
+    },
+    {
+      "aviso": 0,
+      "bloqueio": 17,
+      "codigo": "G9",
+      "fatos": [
+        "rev.portao.G9.bloqueio",
+        "rev.portao.G9.aviso"
+      ]
+    },
+    {
+      "aviso": 10,
+      "bloqueio": 0,
+      "codigo": "G16",
+      "fatos": [
+        "rev.portao.G16.bloqueio",
+        "rev.portao.G16.aviso"
+      ]
+    },
+    {
+      "aviso": 10,
+      "bloqueio": 0,
+      "codigo": "G17",
+      "fatos": [
+        "rev.portao.G17.bloqueio",
+        "rev.portao.G17.aviso"
+      ]
+    },
+    {
+      "aviso": 10,
+      "bloqueio": 0,
+      "codigo": "G5",
+      "fatos": [
+        "rev.portao.G5.bloqueio",
+        "rev.portao.G5.aviso"
+      ]
+    },
+    {
+      "aviso": 9,
+      "bloqueio": 0,
+      "codigo": "G19",
+      "fatos": [
+        "rev.portao.G19.bloqueio",
+        "rev.portao.G19.aviso"
+      ]
+    },
+    {
+      "aviso": 8,
+      "bloqueio": 0,
+      "codigo": "G13c",
+      "fatos": [
+        "rev.portao.G13c.bloqueio",
+        "rev.portao.G13c.aviso"
+      ]
+    },
+    {
+      "aviso": 0,
+      "bloqueio": 5,
+      "codigo": "G13",
+      "fatos": [
+        "rev.portao.G13.bloqueio",
+        "rev.portao.G13.aviso"
+      ]
+    },
+    {
+      "aviso": 0,
+      "bloqueio": 2,
+      "codigo": "G13b",
+      "fatos": [
+        "rev.portao.G13b.bloqueio",
+        "rev.portao.G13b.aviso"
+      ]
+    },
+    {
+      "aviso": 1,
+      "bloqueio": 0,
+      "codigo": "G1",
+      "fatos": [
+        "rev.portao.G1.bloqueio",
+        "rev.portao.G1.aviso"
+      ]
+    },
+    {
+      "aviso": 1,
+      "bloqueio": 0,
+      "codigo": "G15",
+      "fatos": [
+        "rev.portao.G15.bloqueio",
+        "rev.portao.G15.aviso"
+      ]
+    }
+  ],
+  "programada": true,
+  "reavaliacao_obrigatoria": [
+    "BR_VIBRA",
+    "BR_CBA",
+    "MX_SIGMA",
+    "BR_CSN",
+    "BR_BRAVA"
+  ],
+  "retrato": {
+    "data": "2026-11-27",
+    "parcial": false,
+    "sintetico": false,
+    "versao_metodologia": "2026-10.8"
+  },
+  "retratos_do_periodo": [
+    {
+      "data": "2026-11-02",
+      "n_emissores": 233,
+      "parcial": false
+    },
+    {
+      "data": "2026-11-03",
+      "n_emissores": 11,
+      "parcial": true
+    },
+    {
+      "data": "2026-11-04",
+      "n_emissores": 26,
+      "parcial": true
+    },
+    {
+      "data": "2026-11-06",
+      "n_emissores": 233,
+      "parcial": false
+    },
+    {
+      "data": "2026-11-12",
+      "n_emissores": 233,
+      "parcial": false
+    },
+    {
+      "data": "2026-11-13",
+      "n_emissores": 39,
+      "parcial": true
+    },
+    {
+      "data": "2026-11-16",
+      "n_emissores": 11,
+      "parcial": true
+    },
+    {
+      "data": "2026-11-20",
+      "n_emissores": 233,
+      "parcial": false
+    },
+    {
+      "data": "2026-11-24",
+      "n_emissores": 2,
+      "parcial": true
+    },
+    {
+      "data": "2026-11-25",
+      "n_emissores": 4,
+      "parcial": true
+    },
+    {
+      "data": "2026-11-27",
+      "n_emissores": 233,
+      "parcial": false
+    }
+  ],
+  "schema": "cdp.cobertura.revisao.pacote/v1"
+}

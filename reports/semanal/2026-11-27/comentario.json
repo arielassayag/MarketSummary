@@ -1,0 +1,35 @@
+{
+  "mind": "codex",
+  "resumo": "DADOS SIMULADOS. A carteira principal registrou {{fact:semana.ret}} na semana e {{fact:itd.ret}} desde o início, com NAV de {{fact:nav}}. A decisão semanal foi efetivada no fechamento.",
+  "desempenho_semana": [
+    "O P&L semanal foi {{fact:semana.pnl_usd}}. A parcela específica contribuiu {{fact:semana.attr.specific}} e a fatorial, estimada, {{fact:semana.attr.factor}}. A B3 registrou recuperação do Ibovespa na semana, apesar do recuo na sexta-feira. Nos Estados Unidos, a última sessão teve horário reduzido após o feriado, conforme o calendário da NYSE."
+  ],
+  "desempenho_desde_inicio": [
+    "Desde o início, a carteira acumulou {{fact:itd.ret}}, com P&L de {{fact:itd.pnl_usd}}. A contribuição específica foi de {{fact:itd.attr.specific}} e a fatorial de {{fact:itd.attr.factor}}."
+  ],
+  "atribuicao": [
+    "A ponta comprada respondeu por {{fact:semana.attr.lado.long}} e a vendida por {{fact:semana.attr.lado.short}}. O Brasil foi o principal detrator por país, com {{fact:semana.attr.pais.BR}}, enquanto o México contribuiu {{fact:semana.attr.pais.MX}}.",
+    "Industriais contribuíram {{fact:semana.attr.setor.Industrials}}; utilidades públicas e saúde responderam por {{fact:semana.attr.setor.Utilities}} e {{fact:semana.attr.setor.Health_Care}}.",
+    "Tenda, PagSeguro e Axia foram as maiores contribuições, com {{fact:semana.top.contrib.1.contrib}}, {{fact:semana.top.contrib.2.contrib}} e {{fact:semana.top.contrib.3.contrib}}. Smart Fit, Fleury e Auren foram os maiores detratores, com {{fact:semana.top.detrator.1.contrib}}, {{fact:semana.top.detrator.2.contrib}} e {{fact:semana.top.detrator.3.contrib}}."
+  ],
+  "mudancas_carteira": [
+    {"emissor":"BR_BTG","tipo":"entrada","lado_depois":"vendida","racional":"A entrada teve peso final de {{fact:mud.BR_BTG.depois}} e contribuição de {{fact:mud.BR_BTG.risco}} ao risco ex-ante. O lado decorre da carteira construída sob restrições, não apenas do alpha isolado."},
+    {"emissor":"BR_COMPASS","tipo":"entrada","lado_depois":"vendida","racional":"A entrada levou o peso a {{fact:mud.BR_COMPASS.depois}}, com alpha composto de {{fact:mud.BR_COMPASS.alpha_z}}."},
+    {"emissor":"CL_SQM","tipo":"entrada","lado_depois":"comprada","racional":"A entrada levou o peso a {{fact:mud.CL_SQM.depois}}, com alpha composto de {{fact:mud.CL_SQM.alpha_z}}."},
+    {"emissor":"BR_PETROBRAS","tipo":"aumento","lado_depois":"comprada","racional":"O peso subiu de {{fact:mud.BR_PETROBRAS.antes}} para {{fact:mud.BR_PETROBRAS.depois}}, com alpha composto de {{fact:mud.BR_PETROBRAS.alpha_z}}."},
+    {"emissor":"BR_PAGS","tipo":"reducao","lado_depois":"comprada","racional":"O peso caiu de {{fact:mud.BR_PAGS.antes}} para {{fact:mud.BR_PAGS.depois}}. O nome permaneceu com contribuição de {{fact:mud.BR_PAGS.risco}} ao risco ex-ante."},
+    {"emissor":"MX_CEMEX","tipo":"reducao","lado_depois":"vendida","racional":"A posição foi reduzida de {{fact:mud.MX_CEMEX.antes}} para {{fact:mud.MX_CEMEX.depois}}, sem inverter o lado."},
+    {"emissor":"BR_SMARTFIT","tipo":"saida","lado_depois":"zerada","racional":"A carteira encerrou a exposição de {{fact:mud.BR_SMARTFIT.antes}} no leilão; execução de {{fact:mud.BR_SMARTFIT.execucao}} da ordem."},
+    {"emissor":"BR_MINERVA","tipo":"saida","lado_depois":"zerada","racional":"A posição vendida de {{fact:mud.BR_MINERVA.antes}} foi encerrada, retirando essa exposição da carteira principal."}
+  ],
+  "risco_nova_carteira": [
+    "A carteira efetivada apresentou vol ex-ante de {{fact:risco.efetiva.vol}}, beta de {{fact:risco.efetiva.beta}}, exposição bruta de {{fact:risco.efetiva.gross}} e líquida de {{fact:risco.efetiva.net}}. A fatia idiossincrática na base do limite do mandato ficou em {{fact:risco.efetiva.idio_kf}}."
+  ],
+  "execucao": [
+    "O giro foi de {{fact:exec.giro}}, com custos de {{fact:exec.custos_usd}} e taxa de execução nocional de {{fact:exec.taxa_execucao}}.",
+    "Na sombra só-quant, o rebalanceamento foi recusado pelo limite de exposição líquida após custos. A marcação das posições preexistentes foi preservada."
+  ],
+  "perspectivas": [
+    "A leitura seguirá separando atribuição estimada e resultado observado, com atenção à liquidez da carteira efetiva e às lacunas de fontes de mercado."
+  ]
+}

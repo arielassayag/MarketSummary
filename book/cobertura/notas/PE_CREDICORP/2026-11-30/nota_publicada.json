@@ -1,0 +1,352 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-11-27",
+    "manifest_sha256": "959491dc25a2a8123a17ee1088b37939cb34e6bfbe2dd60bd96718b885112c9f",
+    "modelo_as_of": "2026-11-27"
+  },
+  "conviccao": 1,
+  "data": "2026-11-30",
+  "hashes": {
+    "contexto": "dc821c4477b2a7e0ef89110798dfe981661377b36c4b373a91b85555f0638130",
+    "factbook": "d07b78ee1ec558702bd592c6a0497149607ff965637a8cd520bbec6a5084435f",
+    "nota_json": "0effb4c386988bd71aa7de8dde301846c87f77dc4d72a62203e6c5792c661226"
+  },
+  "is_synthetic": false,
+  "issuer_id": "PE_CREDICORP",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-11",
+  "published_at": "2026-12-01T01:44:55.282788+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A estratégia propõe alocação seletiva e monetização. Sua validação exige retorno incremental atribuível depois de investimento, perdas e capital necessário.",
+        "titulo": "Inovação com disciplina"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próximos resultados: testar provisões climáticas e monetização. Calendário de divulgação e teleconferência exige confirmação por evento.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Caso-base de US$ 353,67, condicionado à rentabilidade depois de capital e perdas.",
+      "otimista": "Monetização e perdas disciplinadas sustentam o cenário de US$ 405,13.",
+      "pessimista": "Clima, reservas e maturação de crédito pressionam o retorno, compatível com US$ 306,55."
+    },
+    "comentario_valuation": "Retorno esperado +5,70% e ke 10,78% dependem de premissas sustentáveis por negócio. O consenso de US$ 441,00 difere do alvo próprio em -19,80%; isso não comprova percepção de mercado. O P/L à frente é 10,5x e o preço sobre patrimônio 2,9x. Diferenças geográficas, seguros e microfinanças restringem comparação direta com os pares. WACC ausente permanece indisponível.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A hipótese falha se perdas e investimento absorverem a monetização, ou se capital adicional não receber remuneração suficiente. Ambições não substituem observação das safras.",
+        "titulo": "Crescimento sem retorno residual"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-11-27",
+    "dados_simulados": false,
+    "data": "2026-11-30",
+    "ficha": [
+      {
+        "fato": "val.PE_CREDICORP.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 351,13"
+      },
+      {
+        "fato": "val.PE_CREDICORP.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 353,67"
+      },
+      {
+        "fato": "val.PE_CREDICORP.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+0,72%"
+      },
+      {
+        "fato": "val.PE_CREDICORP.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.PE_CREDICORP.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.PE_CREDICORP.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 405,13"
+      },
+      {
+        "fato": "val.PE_CREDICORP.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "33,82%"
+      },
+      {
+        "fato": "val.PE_CREDICORP.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 306,55"
+      },
+      {
+        "fato": "val.PE_CREDICORP.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "35,47%"
+      },
+      {
+        "fato": "val.PE_CREDICORP.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "10,78%"
+      },
+      {
+        "fato": "val.PE_CREDICORP.wacc",
+        "rotulo": "WACC",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.PE_CREDICORP.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.PE_CREDICORP.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+5,70%"
+      },
+      {
+        "fato": "val.PE_CREDICORP.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-19,06%"
+      },
+      {
+        "fato": "val.PE_CREDICORP.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "10,5x"
+      },
+      {
+        "fato": "val.PE_CREDICORP.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "2,9x"
+      },
+      {
+        "fato": "val.PE_CREDICORP.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 441,00"
+      },
+      {
+        "fato": "val.PE_CREDICORP.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-19,80%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-11-30",
+        "id": "F1",
+        "instituicao": "SEC — Credicorp",
+        "publicado_em": "2026-11-09",
+        "tipo": "Regulador",
+        "titulo": "Resultado trimestral consolidado",
+        "url": "https://www.sec.gov/Archives/edgar/data/1001290/000100129026000011/credicorpltdex-9913q26ingls.htm"
+      },
+      {
+        "consultado_em": "2026-11-30",
+        "id": "F2",
+        "instituicao": "Credicorp",
+        "publicado_em": "2026-11-18",
+        "tipo": "Relações com investidores",
+        "titulo": "Atualização estratégica e ambições de rentabilidade",
+        "url": "https://credicorp.gcs-web.com/news-releases/news-release-details/credicorp-ltd-credicorp-outlines-ecosystem-advantage-expand"
+      },
+      {
+        "consultado_em": "2026-11-30",
+        "id": "F3",
+        "instituicao": "Credicorp",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Transcrição da teleconferência de resultados",
+        "url": "https://credicorp.gcs-web.com/static-files/60a282a8-95c3-4da1-b451-b67b56bfbac5"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Perdas climáticas e maturação do crédito superam a capacidade de absorção.",
+      "Monetização exige capital sem retorno compensatório.",
+      "Mudança de orientação ou de direitos de transferência à holding."
+    ],
+    "governanca": "Avaliar retorno e financiamento das iniciativas por subsidiária. Capital regulatório e lucro contábil não equivalem a recursos irrestritos da holding; controle e transferências exigem conciliação documental.",
+    "guidance": "mantido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar safras, margem após perdas, reservas, custo de atendimento e lucro atribuível por negócio. Rever a visão se receita crescer sem retorno econômico persistente.",
+        "titulo": "Retorno ajustado ao risco"
+      }
+    ],
+    "issuer_id": "PE_CREDICORP",
+    "lacunas_de_dados": [
+      "WACC ausente no modelo.",
+      "Capital e transferências por subsidiária não integralmente reconciliados.",
+      "Retorno digital e perdas por safra exigem acompanhamento longitudinal.",
+      "Calendário futuro distingue divulgação e teleconferência; não foi reconciliado ao modelo.",
+      "Consenso qualitativo e posicionamento de mercado sem comprovação."
+    ],
+    "modelo_de_cobertura": "2026-11-27",
+    "negocio": "Holding financeira com banco universal, microfinanças, seguros, previdência e gestão. A análise deve distinguir lucro atribuível, capital por subsidiária e recursos efetivamente transferíveis à holding.",
+    "nome": "Credicorp",
+    "o_que_mudou": "Incorpora o resultado de 3T26, a teleconferência de 2026-11-10 e a atualização estratégica de novembro. Preserva a separação entre orientação anual, ambições de médio prazo e objetivo de inovação em 2031.",
+    "pais": "Peru",
+    "pares": [
+      {
+        "issuer_id": "BR_ABC",
+        "nome": "Banco ABC Brasil"
+      },
+      {
+        "issuer_id": "BR_B3",
+        "nome": "B3"
+      },
+      {
+        "issuer_id": "BR_BBSEG",
+        "nome": "BB Seguridade"
+      },
+      {
+        "issuer_id": "BR_BRADESCO",
+        "nome": "Banco Bradesco"
+      },
+      {
+        "issuer_id": "BR_BTG",
+        "nome": "BTG Pactual"
+      },
+      {
+        "issuer_id": "BR_CXSEG",
+        "nome": "Caixa Seguridade"
+      },
+      {
+        "issuer_id": "BR_INTER",
+        "nome": "Inter&Co"
+      },
+      {
+        "issuer_id": "BR_ITAU",
+        "nome": "Itaú Unibanco"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O resultado de 3T26 combina crescimento de crédito e receita com provisões adicionais para El Niño. Expansão deve remunerar o capital após perdas, sem confundir maior margem bruta com menor risco.",
+        "titulo": "Retorno depois do risco"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A atualização estratégica reafirma ambições de médio prazo e amplia o horizonte de inovação. São objetivos condicionais, não lucro realizado nem garantia de retorno por ação.",
+        "titulo": "Monetização condicionada"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Depósitos transacionais e distribuição integrada podem sustentar retenção. A hipótese requer contribuição econômica depois de custo de atendimento e risco, além de uso digital.",
+        "titulo": "Relacionamentos e distribuição"
+      }
+    ],
+    "publicada_em": "2026-12-01T01:44:55.282788+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A teleconferência distingue estoque de provisões e impacto no resultado e admite novas constituições. Provisão reconhecida não encerra a incerteza climática.",
+        "titulo": "Provisões prospectivas"
+      }
+    ],
+    "resumo": "Relacionamentos transacionais e monetização digital precisam sustentar retorno depois de perdas e capital. O alvo de US$ 353,67 compara-se a US$ 351,13, potencial +0,72%. Visão neutra de baixa convicção; clima e maturação do crédito limitam a extrapolação.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "El Niño e maior exposição a crédito de varejo podem pressionar perdas, seguros e capital; iniciativas digitais podem crescer sem retorno econômico suficiente."
+      }
+    ],
+    "setor": "Financeiro",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "pos_resultado",
+    "tipo_pt": "Pós-resultado",
+    "titulo": "Credicorp — monetização depende de perdas e capital por negócio",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O release de 2026-11-09 mostra lucro atribuível maior anualmente e menor sequencialmente. A orientação de ROE anual foi reafirmada, assim como a expectativa de médio prazo. A atualização estratégica de 2026-11-18 reafirma as ambições; o objetivo de contribuição de inovação em 2031 tem horizonte distinto.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Monitorar margem após perdas, retenção de depósitos e contribuição digital depois de custos e capital. Revisar a visão se crescimento exigir risco persistentemente maior.",
+        "vetor": "Crédito e monetização"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

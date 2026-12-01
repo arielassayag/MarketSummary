@@ -1,0 +1,311 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-11-27",
+    "manifest_sha256": "959491dc25a2a8123a17ee1088b37939cb34e6bfbe2dd60bd96718b885112c9f",
+    "modelo_as_of": "2026-11-27"
+  },
+  "conviccao": 1,
+  "data": "2026-11-30",
+  "hashes": {
+    "contexto": "28a62a96c13f48e02cddfb80ce2359684151580aea0ae9fa196de883a0fb1b14",
+    "factbook": "5c6e6ee36d08953ada392cc84041186f7eeccc20cd6c39ca9bf15b43f3712c40",
+    "nota_json": "c1f77b05d253e8001c8e404b081726f153004e995388b2220669ed167557ac19"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_JBS",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": null,
+  "published_at": "2026-12-01T01:43:04.137220+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O caixa após investimento e encargos precisa sustentar o capital empregado antes de ampliar distribuição ou expansão. Liquidez disponível e geração recorrente têm significados distintos.",
+        "titulo": "Retorno antes de expansão"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próximo resultado: verificar persistência da recuperação operacional e conversão em caixa; data ainda sem confirmação primária nesta pesquisa.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Retorno depende de caixa após obrigações e direitos conciliados; alvo próprio permanece Em revisão.",
+      "otimista": "Recuperação das margens e disciplina de reinvestimento ampliam caixa; cenário quantitativo permanece Em revisão.",
+      "pessimista": "Pressões de custo e financiamento consomem os benefícios de diversificação; preço e probabilidade permanecem indisponíveis."
+    },
+    "comentario_valuation": "O preço de referência é R$ 70,91 e o consenso público R$ 94,43. Essa comparação não substitui alvo próprio, cenários e retorno esperado Em revisão. O P/L à frente de 9,5x e EV/EBITDA de 7,4x exigem lucros normalizados, direitos e unidade conciliados. O ke de 11,58% não resolve sozinho essas lacunas. Pares de consumo têm exposições distintas ao ciclo animal.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A hipótese enfraquece se melhorias regionais não compensarem perdas e necessidades de capital no conjunto. Receita crescente pode coexistir com menor caixa do acionista.",
+        "titulo": "Diversificação insuficiente"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-11-27",
+    "dados_simulados": false,
+    "data": "2026-11-30",
+    "ficha": [
+      {
+        "fato": "val.BR_JBS.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 70,91"
+      },
+      {
+        "fato": "val.BR_JBS.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_JBS.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "11,58%"
+      },
+      {
+        "fato": "val.BR_JBS.wacc",
+        "rotulo": "WACC",
+        "valor": "9,00%"
+      },
+      {
+        "fato": "val.BR_JBS.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_JBS.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_JBS.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "9,5x"
+      },
+      {
+        "fato": "val.BR_JBS.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,6x"
+      },
+      {
+        "fato": "val.BR_JBS.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 94,43"
+      },
+      {
+        "fato": "val.BR_JBS.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "Em revisão"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-11-30",
+        "id": "F1",
+        "instituicao": "SEC — JBS N.V.",
+        "publicado_em": "2026-11-09",
+        "tipo": "Regulador",
+        "titulo": "Resultado trimestral e reconciliações financeiras",
+        "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000009/a991earningsrelease3q26.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Caixa após obrigações deixa de confirmar recuperação operacional.",
+      "Ciclo animal e restrições comerciais alteram margens normalizadas.",
+      "Reconciliação de capital e direitos permite reavaliar o instrumento."
+    ],
+    "governanca": "Preservar a distinção entre JBS N.V., participações minoritárias e recibo brasileiro. Controle, classes de capital e direitos não foram integralmente conciliados; ajustes contábeis não tornam obrigações econômicas inexistentes.",
+    "guidance": "sem guidance formal",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar margens por proteína, giro, juros, capex e arrendamentos. Confirmar a atribuição de recursos ao instrumento avaliado antes de concluir retorno potencial.",
+        "titulo": "Conversão e direitos"
+      }
+    ],
+    "issuer_id": "BR_JBS",
+    "lacunas_de_dados": [
+      "Alvo, rating, cenários, probabilidades e retorno esperado Em revisão.",
+      "Direitos e unidade do recibo sem conciliação documental integral.",
+      "Demonstrações completas e financiamento comercial não foram integralmente revisados.",
+      "Guidance externo ao release e transcrição não foram conciliados.",
+      "Procedimentos legais posteriores e governança exigem diligência específica."
+    ],
+    "modelo_de_cobertura": "2026-11-27",
+    "negocio": "JBS reúne proteínas e preparados em diferentes geografias. Diversificação exige avaliar retorno após capital e obrigações, respeitando diferenças entre segmentos e minoritários. A ação americana e o recibo brasileiro exigem conciliação de moeda e unidade.",
+    "nome": "JBS N.V.",
+    "o_que_mudou": "A leitura anterior se apoiava no 2T26. O 3T26 mostra recuperação parcial do bovino norte-americano, pressão consolidada e fluxo livre negativo. Alvo e cenários continuam Em revisão, sem substituição pelo consenso.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_AMBEV",
+        "nome": "Ambev"
+      },
+      {
+        "issuer_id": "BR_ASSAI",
+        "nome": "Assaí Atacadista"
+      },
+      {
+        "issuer_id": "BR_MATEUS",
+        "nome": "Grupo Mateus"
+      },
+      {
+        "issuer_id": "BR_MBRF",
+        "nome": "MBRF (Marfrig+BRF)"
+      },
+      {
+        "issuer_id": "BR_MDIAS",
+        "nome": "M. Dias Branco"
+      },
+      {
+        "issuer_id": "BR_RAIADROGASIL",
+        "nome": "Raia Drogasil"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release de 3T26 mostra recuperação do EBITDA ajustado em USGAAP do bovino norte-americano, mas queda anual do EBITDA consolidado e do lucro atribuível. Melhor desempenho de uma divisão não encerra o ciclo do conjunto.",
+        "titulo": "Recuperação desigual"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O fluxo livre divulgado é negativo após juros, investimento e arrendamentos. A hipótese de valor exige geração persistente após esses compromissos.",
+        "titulo": "Caixa depois das obrigações"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A exposição a proteínas e geografias pode amortecer choques específicos. Confirmar essa hipótese exige caixa e retorno sobre capital, além da diversidade de receitas.",
+        "titulo": "Diversificação condicionada"
+      }
+    ],
+    "publicada_em": "2026-12-01T01:43:04.137220+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release separa IFRS e medidas USGAAP não auditadas. Não misturar essas margens nem tratar ajustes como eliminação do custo econômico.",
+        "titulo": "Bases contábeis próprias"
+      }
+    ],
+    "resumo": "A melhora no bovino norte-americano precisa converter-se em caixa atribuível. O resultado consolidado mantém pressão sobre rentabilidade e financiamento. Alvo, rating e cenários permanecem Em revisão; a visão relativa é neutra e de baixa convicção.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Custos de animais, restrições comerciais e juros podem absorver a recuperação operacional e ampliar a dependência de financiamento."
+      }
+    ],
+    "setor": "Consumo básico",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "pos_resultado",
+    "tipo_pt": "Pós-resultado",
+    "titulo": "JBS — recuperação parcial exige caixa e disciplina financeira",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "O release de 2026-11-09 registra receita maior, EBITDA ajustado e lucro atribuível menores anualmente, alavancagem maior e fluxo livre negativo no 3T26. A recuperação norte-americana não se confunde com resultado consolidado. Não foi identificado guidance agregado formal no release; comentários favoráveis ao início de 4T26 não são meta financeira.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Acompanhar disponibilidade de animais, margem por proteína e restrições comerciais. Avaliar retorno incremental depois do capital empregado.",
+        "vetor": "Margem e ciclo animal"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

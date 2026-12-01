@@ -1,0 +1,330 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-11-27",
+    "manifest_sha256": "959491dc25a2a8123a17ee1088b37939cb34e6bfbe2dd60bd96718b885112c9f",
+    "modelo_as_of": "2026-11-27"
+  },
+  "conviccao": 1,
+  "data": "2026-11-30",
+  "hashes": {
+    "contexto": "1b8e5a14dbddfa8ee06efb09033a18b01fe5d746184cb6bb27fdd1048626b8b7",
+    "factbook": "1f93edf0d108348a12949b844ee0338871628563fa81523abaf351018bae4293",
+    "nota_json": "56668b8862319e25ea714e7f312efbf7ce254bea7f4be310c0f0fe336000ed5d"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_BTG",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": null,
+  "published_at": "2026-12-01T01:41:35.306824+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release relata ampliação do funding e emissão de instrumentos subordinados. Maior liquidez não elimina obrigações nem assegura retorno residual.",
+        "titulo": "Financiamento e absorção de risco"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próxima divulgação: confrontar crescimento da franquia com risco e capital, sem data confirmada nesta pesquisa.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Caso-base em R$ 48,79, condicionado ao retorno após capital requerido.",
+      "otimista": "Retenção, receita recorrente e perdas disciplinadas sustentam o cenário de R$ 56,89.",
+      "pessimista": "Perdas, ciclo de mercado e integração pressionam retorno, coerentemente com o cenário de R$ 42,14."
+    },
+    "comentario_valuation": "O alvo de R$ 48,79 compara-se ao consenso público de R$ 67,77, diferença -28,01%. Isso não demonstra percepção do mercado. O P/L à frente é 9,9x e o preço sobre patrimônio 2,7x; a dispersão 15,18% e confiança A não substituem a análise de perdas e capital. Comparações com bancos, infraestrutura e seguradoras exigem respeitar o mix de negócios. Probabilidades de cenários e WACC ausentes permanecem indisponíveis.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A hipótese enfraquece se expansão de crédito e aquisições exigir capital sem remuneração suficiente, mesmo com lucro ajustado crescente.",
+        "titulo": "Crescimento sem retorno residual"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-11-27",
+    "dados_simulados": false,
+    "data": "2026-11-30",
+    "ficha": [
+      {
+        "fato": "val.BR_BTG.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 59,04"
+      },
+      {
+        "fato": "val.BR_BTG.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 48,79"
+      },
+      {
+        "fato": "val.BR_BTG.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-17,37%"
+      },
+      {
+        "fato": "val.BR_BTG.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.BR_BTG.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "A"
+      },
+      {
+        "fato": "val.BR_BTG.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 56,89"
+      },
+      {
+        "fato": "val.BR_BTG.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BTG.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 42,14"
+      },
+      {
+        "fato": "val.BR_BTG.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BTG.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,87%"
+      },
+      {
+        "fato": "val.BR_BTG.wacc",
+        "rotulo": "WACC",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BTG.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_BTG.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-14,25%"
+      },
+      {
+        "fato": "val.BR_BTG.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-42,76%"
+      },
+      {
+        "fato": "val.BR_BTG.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "9,9x"
+      },
+      {
+        "fato": "val.BR_BTG.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "2,7x"
+      },
+      {
+        "fato": "val.BR_BTG.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 67,77"
+      },
+      {
+        "fato": "val.BR_BTG.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-28,01%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-11-30",
+        "id": "F1",
+        "instituicao": "CVM — BTG Pactual",
+        "publicado_em": "2026-11-12",
+        "tipo": "Regulador",
+        "titulo": "Divulgação de resultados trimestrais",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1588087&numSequencia=1112793&numVersao=1"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Perdas de crédito ou consumo de capital crescem sem retorno compensatório.",
+      "Integração altera persistentemente custos e retorno.",
+      "Novas informações modificam comparabilidade por unit e direitos econômicos."
+    ],
+    "governanca": "Comparar base contábil e gerencial, remuneração, aquisições e capital regulatório antes de atribuir crescimento ao acionista. Classes de ações e direitos das units exigem revisão específica.",
+    "guidance": "sem guidance formal",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar perdas, composição das receitas, funding e capital por segmento. Rever a visão se o crescimento depender de maior risco sem retorno persistente.",
+        "titulo": "Rentabilidade após risco"
+      }
+    ],
+    "issuer_id": "BR_BTG",
+    "lacunas_de_dados": [
+      "Probabilidades de cenários e WACC ausentes no modelo.",
+      "ITR completo, transcrição e conciliação integral de ajustes não foram revisados.",
+      "Controle, direitos das units e eventos posteriores exigem revisão específica.",
+      "Orientações externas ao release e consenso qualitativo não foram reconciliados."
+    ],
+    "modelo_de_cobertura": "2026-11-27",
+    "negocio": "Banco de investimento com atividades de crédito, negociação, gestão e patrimônio. Esses negócios têm riscos, ciclos e necessidades de capital distintos. Ativos administrados não equivalem a recursos próprios disponíveis para distribuição.",
+    "nome": "BTG Pactual",
+    "o_que_mudou": "A atualização incorpora o release de 3T26, a integração do HSBC Uruguai e a contribuição de Special Situations. Mantém a necessidade de conciliar bases ajustadas e capital; o resultado não encerra a avaliação econômica das aquisições.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ABC",
+        "nome": "Banco ABC Brasil"
+      },
+      {
+        "issuer_id": "BR_B3",
+        "nome": "B3"
+      },
+      {
+        "issuer_id": "BR_BBSEG",
+        "nome": "BB Seguridade"
+      },
+      {
+        "issuer_id": "BR_BRADESCO",
+        "nome": "Banco Bradesco"
+      },
+      {
+        "issuer_id": "BR_CXSEG",
+        "nome": "Caixa Seguridade"
+      },
+      {
+        "issuer_id": "BR_INTER",
+        "nome": "Inter&Co"
+      },
+      {
+        "issuer_id": "BR_ITAU",
+        "nome": "Itaú Unibanco"
+      },
+      {
+        "issuer_id": "BR_ITAUSA",
+        "nome": "Itaúsa"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release de 3T26 registra expansão de crédito e patrimônio, mas menor receita de negociação. A hipótese exige retorno recorrente após perdas e capital, sem extrapolar desempenho pontual.",
+        "titulo": "Franquia e retorno"
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.BR_BTG.rating_codigo",
+            "nome": "Rating da cobertura (12 meses)",
+            "valor": "Venda"
+          },
+          {
+            "fato": "val.BR_BTG.etr",
+            "nome": "Retorno total esperado em 12 meses",
+            "valor": "-14,25%"
+          },
+          {
+            "fato": "val.BR_BTG.ke",
+            "nome": "Custo de capital próprio",
+            "valor": "13,87%"
+          }
+        ],
+        "texto": "O modelo classifica a cobertura como Venda, com retorno esperado -14,25% e ke 13,87%. A visão qualitativa não substitui essas premissas.",
+        "titulo": "Preço e retorno exigido"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A distribuição integrada pode apoiar retenção e originação. A hipótese exige receita persistente por cliente e retorno econômico, além do crescimento de ativos sob gestão.",
+        "titulo": "Retenção e monetização"
+      }
+    ],
+    "publicada_em": "2026-12-01T01:41:35.306824+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A contribuição de Special Situations e os ajustes de perímetro requerem separar crescimento recorrente e efeito transacional. Não anualizar o trimestre sem testar persistência.",
+        "titulo": "Recorrência e ajustes"
+      }
+    ],
+    "resumo": "A expansão de clientes precisa converter-se em retorno após perdas, remuneração e capital requerido. O alvo é R$ 48,79, frente a R$ 59,04, com potencial -17,37%. Mantemos visão neutra de baixa convicção; risco de crédito e integração limitam uma conclusão mais forte.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Crédito, mercado e integração podem consumir capital antes dos benefícios comerciais; lucro ajustado exige conciliação com resultado contábil."
+      }
+    ],
+    "setor": "Financeiro",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "pos_resultado",
+    "tipo_pt": "Pós-resultado",
+    "titulo": "BTG Pactual — expansão da franquia e disciplina de capital",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "No 3T26, receita e lucro ajustado avançam, com ROAE ajustado menor sequencialmente. Corporate Lending teve contribuição acima da média de Special Situations. O comparativo incorpora integralmente o Pan, e custos refletem a consolidação do HSBC Uruguai. Não foi identificado guidance agregado formal no release; isso não significa retirada de orientação anterior.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Monitorar receita recorrente, perdas e capital por segmento. Captação de clientes precisa sustentar taxas sem aquisição dispendiosa de crescimento.",
+        "vetor": "Conversão da franquia em retorno"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

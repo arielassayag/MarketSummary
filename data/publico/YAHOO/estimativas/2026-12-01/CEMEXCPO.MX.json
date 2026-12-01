@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 20.47,
+  "high": 30.486944,
+  "low": 24.420963,
+  "mean": 27.018736,
+  "median": 26.59019
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.03,
+   "currency": "USD",
+   "growth": 0.7647,
+   "high": 0.03,
+   "low": 0.03,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.017
+  },
+  "+1y": {
+   "avg": 0.1,
+   "currency": "USD",
+   "growth": 0.0,
+   "high": 0.1,
+   "low": 0.1,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.1
+  },
+  "0q": {
+   "avg": 0.03,
+   "currency": "USD",
+   "growth": 2.25,
+   "high": 0.03,
+   "low": 0.03,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": -0.024
+  },
+  "0y": {
+   "avg": 0.1,
+   "currency": "USD",
+   "growth": 0.5385,
+   "high": 0.1,
+   "low": 0.1,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.065
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 4248460000,
+   "currency": "USD",
+   "growth": 0.0571,
+   "high": 4440320000,
+   "low": 4056600000,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 4019094000
+  },
+  "+1y": {
+   "avg": 17928605570,
+   "currency": "USD",
+   "growth": 0.0252,
+   "high": 18505000000,
+   "low": 17430222130,
+   "numberOfAnalysts": 15,
+   "yearAgoRevenue": 17488699740
+  },
+  "0q": {
+   "avg": 4196708630,
+   "currency": "USD",
+   "growth": 0.0041,
+   "high": 4293200890,
+   "low": 4127425000,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 4179704000
+  },
+  "0y": {
+   "avg": 17488699740,
+   "currency": "USD",
+   "growth": 0.0841,
+   "high": 17741000000,
+   "low": 17284000000,
+   "numberOfAnalysts": 14,
+   "yearAgoRevenue": 16131879000
+  }
+ },
+ "ticker": "CEMEXCPO.MX",
+ "url": "https://finance.yahoo.com/quote/CEMEXCPO.MX"
+}

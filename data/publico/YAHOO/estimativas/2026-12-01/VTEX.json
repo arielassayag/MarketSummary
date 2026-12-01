@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 3.31,
+  "high": 12.0,
+  "low": 3.9,
+  "mean": 5.49,
+  "median": 4.75
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.03736,
+   "currency": "USD",
+   "growth": -0.1861,
+   "high": 0.05,
+   "low": 0.02472,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.0459
+  },
+  "+1y": {
+   "avg": 0.27247,
+   "currency": "USD",
+   "growth": 0.2446,
+   "high": 0.32,
+   "low": 0.21339,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 0.21892
+  },
+  "0q": {
+   "avg": 0.05339,
+   "currency": "USD",
+   "growth": -0.3021,
+   "high": 0.05339,
+   "low": 0.05339,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.0765
+  },
+  "0y": {
+   "avg": 0.21892,
+   "currency": "USD",
+   "growth": 0.079,
+   "high": 0.26,
+   "low": 0.18677,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 0.2029
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 59523110,
+   "currency": "USD",
+   "growth": -0.019299999,
+   "high": 59523110,
+   "low": 59523110,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 60696000
+  },
+  "+1y": {
+   "avg": 277562980,
+   "currency": "USD",
+   "growth": 0.0573,
+   "high": 335000000,
+   "low": 249100000,
+   "numberOfAnalysts": 10,
+   "yearAgoRevenue": 262530160
+  },
+  "0q": {
+   "avg": 69975800,
+   "currency": "USD",
+   "growth": 0.0298,
+   "high": 72628260,
+   "low": 67683710,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 67954000
+  },
+  "0y": {
+   "avg": 262530160,
+   "currency": "USD",
+   "growth": 0.0915,
+   "high": 285000000,
+   "low": 254500000,
+   "numberOfAnalysts": 10,
+   "yearAgoRevenue": 240517000
+  }
+ },
+ "ticker": "VTEX",
+ "url": "https://finance.yahoo.com/quote/VTEX"
+}

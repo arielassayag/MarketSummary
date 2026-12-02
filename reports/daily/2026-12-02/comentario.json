@@ -1,0 +1,18 @@
+{
+  "mind": "codex",
+  "headline": "CDP recua {{fact:day.ret}}; perdas nas compras superam ganhos nas vendas",
+  "paragraphs": [
+    "No pregão de 02/12/2026, a carteira simulada registrou retorno de {{fact:day.ret}} e resultado de {{fact:day.pnl_usd}}, com patrimônio de {{fact:nav}}. O retorno no mês ficou em {{fact:mtd.ret}} e o acumulado desde o início em {{fact:itd.ret}}.",
+    "O lado comprado contribuiu {{fact:attr.long}}, enquanto o vendido compensou parcialmente a perda, com {{fact:attr.short}}. A atribuição específica respondeu por {{fact:attr.specific}} e a fatorial por {{fact:attr.factor}}. O Brasil contribuiu {{fact:attr.country.BR}}; materiais e industriais responderam por {{fact:attr.sector.Materials}} e {{fact:attr.sector.Industrials}}, respectivamente. Essa decomposição descreve o resultado observado, sem estabelecer causalidade para os movimentos individuais.",
+    "Auren, Banco do Brasil e Inter contribuíram {{fact:top.contrib.1.contrib}}, {{fact:top.contrib.2.contrib}} e {{fact:top.contrib.3.contrib}}, respectivamente. Tenda, PagBank e Aura foram os principais detratores, com {{fact:top.detract.1.contrib}}, {{fact:top.detract.2.contrib}} e {{fact:top.detract.3.contrib}}.",
+    "As referências regionais mostraram dispersão: o Ibovespa registrou {{fact:mkt.BVSP.ret_1d}} em reais, enquanto o índice mexicano apresentou {{fact:mkt.MXX.ret_1d}} em pesos mexicanos. A ausência de barra do Merval limita a leitura comparativa do mercado argentino. Não atribuímos o resultado da carteira a notícias cuja leitura integral não foi confirmada.",
+    "A vol ex-ante ficou em {{fact:risk.ex_ante_vol}}, dentro da banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}}, exposição bruta de {{fact:risk.gross}} e líquida de {{fact:risk.net}}. O VaR de um dia foi de {{fact:risk.var_1d}} e o drawdown corrente de {{fact:dd.current}}. O risco de squeeze da posição vendida em Compass permanece como ponto de reavaliação."
+  ],
+  "risk_flags": [
+    "Compass: risco de squeeze alto na posição vendida; reavaliar ou reduzir conforme os controles do mandato.",
+    "Merval sem barra no pregão; comparação regional incompleta.",
+    "Divergência de paridade entre o ADR da CSN e a ação local sinalizada no controle de qualidade.",
+    "Retornos fatoriais estimados por regressão transversal; atribuição específica não comprova geração de alpha.",
+    "Carteira simulada com preços reais e execução hipotética. DADOS SIMULADOS."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "kind": "daily_increment",
+  "session_date": "2026-12-04",
+  "created_at": "2026-12-04T22:29:38.297101Z",
+  "base_as_of": "2026-10-02",
+  "base_content_hash": "ec1e53241d99de22f2f6deb06749e9d80b3d43864de3a1d931eb3e94c8d40455",
+  "base_manifest_sha256": "6bf7cc5b57e0a1eb5bd73080fb213eab399c7b04359ae68b2f75dc93a185d263",
+  "prev_manifest_hash": "45199d6e33ce874e7695da6e39f593bcbc68b910c123aa997c640dcba9f6e216",
+  "universe_sha256": "a8f28ee5d20395a6e245c50ebb635eb56ada88922c01876351278cb99f5a29db",
+  "files": [
+    {
+      "path": "benchmarks.parquet",
+      "sha256": "16683d28d52a46556b6df397c09ec26cdb0a0c8e3095d1987c0f559c07142e72",
+      "rows": 19,
+      "description": "Benchmarks do pregão"
+    },
+    {
+      "path": "fx.parquet",
+      "sha256": "5935cd3ee75c524b18476783b58d79243f72343f23dd03956f95b1af4e225577",
+      "rows": 8,
+      "description": "Câmbio do pregão (USD por unidade)"
+    },
+    {
+      "path": "lending.parquet",
+      "sha256": "7419959a19f068c34344de8024d1c88acd1b9617878911b18e24141e78ffa129",
+      "rows": 0,
+      "description": "Aluguel B3/BTC (longo) dos pregões ainda não gravados"
+    },
+    {
+      "path": "prices.parquet",
+      "sha256": "ca972125c53589ca04602e4f859e97280f222b481d3a10616758b0fc556d0798",
+      "rows": 279,
+      "description": "Preços do pregão (+ barra anterior da mesma coleta para encadear retorno total)"
+    },
+    {
+      "path": "qa.json",
+      "sha256": "f79326dfb2220fa3ba33c6b592a54acb28487d37d10ca2b5b06fd66a7446bfbb",
+      "rows": null,
+      "description": "QA do incremento: revisões, paridade ADR, mercados fechados"
+    },
+    {
+      "path": "rates.parquet",
+      "sha256": "562afac1d59407a530a289a6b4576b549a184df0898dc34a2898ba988f8a2d39",
+      "rows": 2,
+      "description": "Taxas do pregão (decimal anual)"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "yahoo_prices",
+      "name": "Yahoo Finance — barras diárias (janela)",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-04T22:27:38.251131Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_fx",
+      "name": "Yahoo Finance — câmbio",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-04T22:27:39.281220Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_benchmarks",
+      "name": "Yahoo Finance — benchmarks",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-04T22:27:48.489280Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "rates",
+      "name": "BCB SGS 432 + Yahoo ^IRX",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-04T22:27:49.054556Z",
+      "point_in_time": true,
+      "notes": ""
+    }
+  ],
+  "limitations": [
+    "Revisões de fechamento do Yahoo em datas anteriores NÃO aplicadas (338): AC.MX@2026-11-24 (0.9968), ALPEKA.MX@2026-11-24 (1.0014), ALSEA.MX@2026-11-24 (1.0027), AMXB.MX@2026-11-24 (0.9992), ASURB.MX@2026-11-24 (1.0005), BAK@2026-11-24 (0.9996), BBAJIOO.MX@2026-11-24 (0.9998), BIMBOA.MX@2026-11-24 (1.0030), BOLSAA.MX@2026-11-24 (0.9987), CEMEXCPO.MX@2026-11-24 (0.9989), CHDRAUIB.MX@2026-11-24 (1.0011), FEMSAUBD.MX@2026-11-24 (1.0031), FIBRAPL14.MX@2026-11-24 (0.9991), FUNO11.MX@2026-11-24 (0.9989), GAPB.MX@2026-11-24 (1.0015), GCARSOA1.MX@2026-11-24 (1.0024), GCC.MX@2026-11-24 (1.0042), GENTERA.MX@2026-11-24 (1.0017), GFINBURO.MX@2026-11-24 (1.0027), GFNORTEO.MX@202.",
+    "Revisões de volume em datas anteriores NÃO aplicadas: 1019.",
+    "Barras tardias (datas anteriores não gravadas) NÃO aplicadas: 4.",
+    "Benchmarks sem barra no pregão: ^MERV.",
+    "Aluguel B3 indisponível: RuntimeError('Fonte de aluguel B3 (BDI) indisponível: 2026-12-03: Falha de rede em POST https://arquivos.b3.com.br/bdi/table/BTBLoanBalance/2026-12-03/2026-12-03/4/1000: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host=\\'arquivos.b3.com.br\\', port=443): Read timed out. (read timeout=20.0)\"))').",
+    "Aluguel B3 (BDI) ausente para pregões já fechados: 2026-12-03 (nova tentativa nos próximos incrementos enquanto estiverem na janela D-21).",
+    "QA paridade ADR: SID vs CSNA3.SA desvio -5.4% no pregão (mediana -4.8%; tolerância 3%)."
+  ],
+  "notes": [],
+  "markets_traded": [
+    "AR",
+    "BR",
+    "CL",
+    "CO",
+    "MX",
+    "US"
+  ],
+  "markets_closed": [],
+  "slow_refreshed": [],
+  "lending_dates": [],
+  "is_synthetic": false,
+  "data_notice": "Dados reais de fontes públicas gratuitas (Yahoo, FINRA, B3/BDI, BCB, Google News); uso de pesquisa — não é feed licenciado.",
+  "manifest_hash": "ed41e9287d03364eb6a4a025de1a01188d2e1dd579c6c9f285c851c9bbf8caf3"
+}

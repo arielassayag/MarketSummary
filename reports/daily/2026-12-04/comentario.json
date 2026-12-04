@@ -1,0 +1,15 @@
+{
+  "mind": "codex",
+  "headline": "CDP avança {{fact:day.ret}}; carteira vigente mantida após recusa de efetivação",
+  "paragraphs": [
+    "O CDP encerrou 04/12/2026 com retorno de {{fact:day.ret}}, resultado de {{fact:day.pnl_usd}} e NAV de {{fact:nav}}. O acumulado no mês ficou em {{fact:mtd.ret}} e, desde o início, em {{fact:itd.ret}}. A decisão semanal não foi efetivada no leilão de fechamento porque a exposição líquida resultante excederia o limite após custos. A decisão caducou; permanece a carteira vigente até nova decisão na próxima data de montagem.",
+    "O lado vendido contribuiu {{fact:attr.short}}, compensando o lado comprado em {{fact:attr.long}}. A parcela específica respondeu por {{fact:attr.specific}} e a fatorial por {{fact:attr.factor}}. LAR, Auren e Brava contribuíram, respectivamente, {{fact:top.contrib.1.contrib}}, {{fact:top.contrib.2.contrib}} e {{fact:top.contrib.3.contrib}}. Genomma, Axia e Banco Pine foram os principais detratores, com {{fact:top.detract.1.contrib}}, {{fact:top.detract.2.contrib}} e {{fact:top.detract.3.contrib}}.",
+    "O ambiente externo foi de aversão a risco: SPY registrou {{fact:mkt.SPY.ret_1d}} em dólares e o índice VIX variou {{fact:mkt.VIX.ret_1d}}. O Ibovespa recuou {{fact:mkt.BVSP.ret_1d}} em reais. A B3, em sua publicação de 04/12/2026, destacou o adiamento do anúncio fiscal e a atenção às próximas decisões de juros no Brasil e nos Estados Unidos. Esse contexto não estabelece causalidade para as contribuições individuais da carteira.",
+    "A vol ex-ante encerrou em {{fact:risk.ex_ante_vol}}, dentro da banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta {{fact:risk.beta}}. As exposições bruta e líquida foram {{fact:risk.gross}} e {{fact:risk.net}}; o VaR diário ficou em {{fact:risk.var_1d}} e o drawdown em {{fact:dd.current}}. A carteira manteve {{fact:risk.n_long}} posições compradas e {{fact:risk.n_short}} vendidas."
+  ],
+  "risk_flags": [
+    "Efetivação semanal recusada por limite de exposição líquida após custos; decisão caducada, sem execução retroativa.",
+    "Merval sem barra no pregão e saldo de aluguel B3 indisponível na consulta; limitações de dados preservadas.",
+    "Divergência de paridade entre o ADR da CSN e a ação local requer acompanhamento."
+  ]
+}

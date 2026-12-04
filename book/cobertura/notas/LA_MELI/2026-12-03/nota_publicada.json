@@ -1,0 +1,380 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-02",
+    "manifest_sha256": "f50141c79dbea5a9fe837f8ff82a4634654c7d9a743a30a1ba7bac2eedadae85",
+    "modelo_as_of": "2026-11-27"
+  },
+  "conviccao": 1,
+  "data": "2026-12-03",
+  "hashes": {
+    "contexto": "3cfc81a54fd82be5f649c92150c3a23b348085f894a8883ea2e01a356dbc08ca",
+    "factbook": "fc0165c4cd8d4838bf55bf867a19d649df232b7ec29e4f288e6ebed8cfc6d402",
+    "nota_json": "16d902284677e9f691805c4c8bfd61de3bc903fd960bc8680a7bb91b53f0da43"
+  },
+  "is_synthetic": false,
+  "issuer_id": "LA_MELI",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-25",
+  "published_at": "2026-12-04T01:45:08.964596+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O fluxo ajustado é medida complementar. Exigiremos leitura conjunta da conciliação, capex, crédito e dívida corporativa antes de concluir autofinanciamento ou capacidade de distribuição.",
+        "titulo": "Funding e geração própria"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Implementação dos novos serviços bancários argentinos, sem data firme recebida.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "tipo": "regulatorio"
+      }
+    ],
+    "cenarios": {
+      "base": "Investimentos antecedem retorno e a visibilidade permanece limitada. Alvo Em revisão.",
+      "otimista": "Novos serviços retêm clientes e safras maduras remuneram perdas e funding. Alvo otimista Em revisão.",
+      "pessimista": "Subsídios e exigências de capital absorvem monetização. Alvo pessimista Em revisão."
+    },
+    "comentario_valuation": "O P/L à frente 29,1x e o consenso público US$ 2.152,76 não substituem avaliação própria: retorno esperado Em revisão e alpha relativo Em revisão permanecem em revisão. Nossa leitura exige consistência entre WACC 11,13%, ke 12,34% e financiamento do crédito. Pares setoriais heterogêneos limitam comparações operacionais. A licença não autoriza acrescentar prêmio ao alvo.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A tese favorável perde força se o relacionamento exigir incentivos contínuos e o retorno não cobrir capital e risco. Sua confirmação exige retenção e margem líquida após implantação.",
+        "titulo": "Expansão sem retorno incremental"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-03",
+    "dados_simulados": false,
+    "data": "2026-12-03",
+    "ficha": [
+      {
+        "fato": "val.LA_MELI.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 1.467,30"
+      },
+      {
+        "fato": "val.LA_MELI.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.LA_MELI.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,34%"
+      },
+      {
+        "fato": "val.LA_MELI.wacc",
+        "rotulo": "WACC",
+        "valor": "11,13%"
+      },
+      {
+        "fato": "val.LA_MELI.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.LA_MELI.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "29,1x"
+      },
+      {
+        "fato": "val.LA_MELI.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "9,1x"
+      },
+      {
+        "fato": "val.LA_MELI.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 2.152,76"
+      },
+      {
+        "fato": "val.LA_MELI.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "Em revisão"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-03",
+        "id": "F1",
+        "instituicao": "SEC / MercadoLibre",
+        "publicado_em": "2026-11-04",
+        "tipo": "Regulador",
+        "titulo": "Carta aos acionistas e métricas operacionais",
+        "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000027/meli-20260930xex991.htm"
+      },
+      {
+        "consultado_em": "2026-12-03",
+        "id": "F2",
+        "instituicao": "SEC / MercadoLibre",
+        "publicado_em": "2026-11-05",
+        "tipo": "Regulador",
+        "titulo": "Demonstrações trimestrais e conciliação de liquidez",
+        "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm"
+      },
+      {
+        "consultado_em": "2026-12-03",
+        "id": "F3",
+        "instituicao": "MercadoLibre",
+        "publicado_em": "2026-12-02",
+        "tipo": "Relações com investidores",
+        "titulo": "Avanço da operação bancária argentina",
+        "url": "https://http2.mlstatic.com/storage/ml-cms-backend/cms-documents-prod/5dbba919-721c-4916-bb91-c76a8713f7f0/58da3fea-8abf-4e79-aa63-317eff48cb88/MERCADO_PAGO_ADVANCES_TOWARD_OPERATING_AS_A_DIGITAL_BANK_IN_ARGENTINA_PR_ENG.pdf"
+      },
+      {
+        "consultado_em": "2026-12-03",
+        "id": "F4",
+        "instituicao": "MercadoLibre",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Calendário de eventos e documentos",
+        "url": "https://investor.mercadolibre.com/news-and-events"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Novos serviços não geram retenção e contribuição após custos de implantação.",
+      "Safras comparáveis deixam de remunerar perdas e funding.",
+      "Liquidez disponível passa a depender de dívida corporativa recorrente."
+    ],
+    "governanca": "O 10-Q distingue subsidiárias garantidoras e não garantidoras. Para nossa análise, a transferibilidade de recursos e as exigências de capital da nova atividade devem ser acompanhadas separadamente do caixa consolidado; a licença argentina não comprova liberação de recursos (SEC, 05/11/2026; RI, 02/12/2026).",
+    "guidance": "sem guidance formal",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar lançamento bancário, retenção, perdas por safra e contribuição após funding. A hipótese de autofinanciamento enfraquece se liquidez depender de expansão recorrente da dívida corporativa.",
+        "titulo": "Execução, safras e liquidez"
+      }
+    ],
+    "issuer_id": "LA_MELI",
+    "lacunas_de_dados": [
+      "Sem cronograma firme ou orçamento de implantação bancária recebido.",
+      "Sem série integral de perdas realizadas e cobrança por safra e produto.",
+      "Alvos, cenários, retorno esperado e alpha relativo em revisão.",
+      "RI indica resultado provisório em 24/02/2027; cobertura informa 25/02/2027. Data firme não conciliada.",
+      "Sem evidência suficiente para atribuir uma percepção de mercado ao preço.",
+      "Termos integrais da autorização do BCRA não confrontados com o comunicado da companhia."
+    ],
+    "modelo_de_cobertura": "2026-12-02",
+    "negocio": "Ecossistema de comércio eletrônico, logística, publicidade e serviços financeiros na América Latina. A integração pode reduzir aquisição de clientes; a persistência da vantagem exige contribuição econômica após incentivos, uma hipótese que acompanhamos sem presumir exclusividade (carta aos acionistas, SEC, 04/11/2026).",
+    "nome": "MercadoLibre",
+    "o_que_mudou": "Desde 24/11/2026, acrescentamos o comunicado de licença argentina de 02/12/2026 e explicitamos o teste de implementação. Reavaliamos a ponte de liquidez, sem tratar o mesmo resultado como nova divulgação. Mantemos neutralidade, baixa convicção e alvos em revisão. O calendário de RI é provisório e diverge da data do próximo resultado na cobertura.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_AFYA",
+        "nome": "Afya"
+      },
+      {
+        "issuer_id": "BR_ALPARGATAS",
+        "nome": "Alpargatas"
+      },
+      {
+        "issuer_id": "BR_AZZAS",
+        "nome": "Azzas 2154"
+      },
+      {
+        "issuer_id": "BR_COGNA",
+        "nome": "Cogna"
+      },
+      {
+        "issuer_id": "BR_CURY",
+        "nome": "Cury"
+      },
+      {
+        "issuer_id": "BR_DIRECIONAL",
+        "nome": "Direcional"
+      },
+      {
+        "issuer_id": "BR_GRENDENE",
+        "nome": "Grendene"
+      },
+      {
+        "issuer_id": "BR_MRV",
+        "nome": "MRV Engenharia"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O RI informou em 02/12/2026 a aprovação da licença bancária argentina, sem mudanças imediatas nos produtos. Nossa hipótese é que pagamentos de salários e aposentadorias ampliem relacionamento; sua validade exige lançamento, adesão e remuneração do capital, ainda não demonstrados.",
+        "titulo": "Licença e monetização têm etapas distintas"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A conciliação do 10-Q incorpora crédito e funding da fintech no fluxo ajustado, e movimentos corporativos na variação de liquidez disponível. Para nossa avaliação, crescimento de recursos de clientes não comprova geração discricionária (SEC, 05/11/2026).",
+        "titulo": "Caixa exige disciplina de perímetro"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Pagamentos de salários e aposentadorias podem aprofundar uso da conta. Nossa hipótese será fortalecida por retenção e contribuição líquida após implantação, sem presumir liderança futura a partir da ambição da gestão.",
+        "titulo": "Distribuição como hipótese"
+      }
+    ],
+    "publicada_em": "2026-12-04T01:45:08.964596+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A carta atribui parte da pressão inicial dos cartões à provisão antecipada. Nossa avaliação exige safras comparáveis, perdas realizadas e cobrança; melhora de indicador agregado não encerra o teste.",
+        "titulo": "Maturação verificável"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e baixa convicção. A licença bancária argentina amplia o conjunto de serviços possíveis, mas não comprova receita ou retorno incremental. Alvo Em revisão e referência US$ 1.467,30. A tese depende de retenção sem subsídios persistentes e retorno do crédito após perdas e funding.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Implementação bancária exige capital e despesas antes da monetização; aprovação não assegura adesão ou retorno."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Incentivos persistentes e perdas de crédito podem absorver ganhos de escala e ampliar necessidade de funding."
+      }
+    ],
+    "setor": "Consumo discricionário",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "MercadoLibre: licença argentina amplia opções, com execução e capital ainda por demonstrar",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 divulgado em 04/11/2026 continua a referência: crescimento de receita convive com pressão operacional de frete e marketing. A gestão descreve maturação das safras e permanece otimista, sem comprovar realização futura. O 10-Q explicita a política de não fornecer guidance tradicional de lucros; sem_guidance não significa retirada de projeção. A conciliação de caixa acumulada não deve ser confundida com fluxo exclusivo do trimestre (SEC, 04/11/2026 e 05/11/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A possibilidade de novos serviços favorece distribuição, mas custos regulatórios e comerciais podem anteceder receitas. Avaliaremos retorno líquido, sem antecipar contribuição ao lucro.",
+        "vetor": "Relacionamento bancário argentino"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A carta relata menor custo por envio com pressão na margem de frete. Nosso teste exige monetização que cubra subsídios e safras comparáveis que remunerem perdas e funding.",
+        "vetor": "Economia de frete e crédito"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

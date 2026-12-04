@@ -1,0 +1,59 @@
+{
+  "acknowledged_soft_checks": [],
+  "approval_hash": "6ccffc729d9a67a7fa61062c63721461df73c6d127b11ec3ea5a74c23c41d7cd",
+  "approver": "CDP — Cabra da Peste (PM autônomo)",
+  "audit_head_hash": "19a10e978a0750c7e9fc0f44ced2f1f71d133946bc0f8847b8be09a60964c2de",
+  "co_sign_reasons": [],
+  "co_signed_at": null,
+  "co_signer": null,
+  "config_hash": "2ddf7d89ac769dea9781ac51fb825fa55931bf19250fa64e2f7447aa91f34ff0",
+  "conviction": null,
+  "decided_at": "2026-12-04T14:46:01.385699Z",
+  "decision": "APPROVE",
+  "journal": {
+    "ai_vs_quant_vs_pm": "Abstenção do agente PM: carteira só-quant com as restrições vigentes.",
+    "alternatives_considered": "O que mudou na visão: Modelos atualizados com base em 2026-12-03 e barra intradiária provisória disponível. A revisão dos indicadores atuais mantém vetos por squeeze e acrescenta cautela com o aluguel de Movida e Vivara e a taxa ausente de Genomma. Inter mantém sinais mistos de crédito; MercadoLibre conserva alvo em revisão. A notícia anterior de paralisação da Ero Copper ainda não foi reconciliada com fonte primária nesta revisão; preservamos veto a novas compras.",
+    "bias_checklist": {},
+    "catalysts": [],
+    "horizon_weeks": 8,
+    "key_variables": [
+      "Regime: neutro",
+      "Postura: defensiva → defensiva",
+      "Escada de drawdown: normal"
+    ],
+    "mental_state": "Mente: codex",
+    "positions": [
+      {
+        "ai_vs_pm_divergence": "",
+        "invalidation_criteria": "Deterioração do atraso longo ou exigência adicional de capital absorve o ganho de relacionamento.",
+        "issuer_id": "BR_INTER",
+        "premortem": "O crescimento aparente de rentabilidade antecipa perdas que surgem nas safras maduras.",
+        "probability_correct": null,
+        "thesis": "Inter exige monetização persistente após perdas e capital; a melhora inicial do crédito não encerra o teste das safras maduras.",
+        "variant_perception": ""
+      },
+      {
+        "ai_vs_pm_divergence": "",
+        "invalidation_criteria": "Retenção e contribuição atribuível após implantação confirmam melhora econômica sustentada.",
+        "issuer_id": "LA_MELI",
+        "premortem": "O modelo subestima a monetização e a posição vendida sofre reprecificação antes da comprovação integral do caixa.",
+        "probability_correct": null,
+        "thesis": "MercadoLibre exige retorno líquido de implantação, incentivos, perdas e financiamento; a licença não comprova monetização.",
+        "variant_perception": ""
+      }
+    ],
+    "premortem": "BR_INTER: O crescimento aparente de rentabilidade antecipa perdas que surgem nas safras maduras. | LA_MELI: O modelo subestima a monetização e a posição vendida sofre reprecificação antes da comprovação integral do caixa.",
+    "situation": "Leitura neutra, convicção baixa e postura defensiva, com drawdown em -2,15% e volatilidade realizada em 3,87%. A revisão documental integral dos candidatos e posições permanece incompleta; adotamos abstenção direcional. A seleção quantitativa permanece submetida aos portões do mandato e vetos prudenciais. A coleta parcial de aluguel exige cautela adicional.",
+    "sizing_rationale": "Postura solicitada defensiva; efetiva defensiva (escada de drawdown: normal); vol-alvo 4,00% e gross máximo 2,00x (calculados por código). "
+  },
+  "mind": "codex",
+  "mode": "AUTONOMOUS",
+  "pm_decision_hash": "71107850acf5b350f2f2f9214f2d9275512854d27817b79feafecf37257c4123",
+  "proposal_hash": "3f1198e31367c342f7fc99f529a68318486508749c8195ad227d9b81416dc494",
+  "proposal_id": "CDP-2026-12-04-cdp-restricoes",
+  "rationale": "Postura defensiva; regime neutro. Leitura neutra, convicção baixa e postura defensiva, com drawdown em -2,15% e volatilidade realizada em 3,87%. A revisão documental integral dos candidatos e posições permanece incompleta; adotamos abstenção direcional. A seleção quantitativa permanece submetida aos portões do mandato e vetos prudenciais. A coleta parcial de aluguel exige cautela adicional. Caminho: cdp-restricoes.",
+  "research_hash": "26699b702d4d1c638a8b2171c88fca68630766952a1e0e5077dbb3618f2754f8",
+  "risk_gate_hash": "3b9dbbf90d374f4b29ebfba6142f741d6499a34040500b9a08b35fbf3a1e82ea",
+  "snapshot_hash": "90f8c379070066fe1f4083ddde7242e59379024b18388914d713f2ba0d76fb3d",
+  "week": "2026-12-04"
+}

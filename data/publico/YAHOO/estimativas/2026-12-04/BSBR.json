@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 4.88,
+  "high": 6.0,
+  "low": 5.3,
+  "mean": 5.65,
+  "median": 5.65
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.21,
+   "currency": "USD",
+   "growth": 0.0377,
+   "high": 0.21,
+   "low": 0.21,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.20237
+  },
+  "+1y": {
+   "avg": 0.86692,
+   "currency": "USD",
+   "growth": 0.22850001,
+   "high": 0.92,
+   "low": 0.81384,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.70568
+  },
+  "0q": {
+   "avg": 0.2,
+   "currency": "USD",
+   "growth": -0.040799998,
+   "high": 0.2,
+   "low": 0.2,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.2085
+  },
+  "0y": {
+   "avg": 0.70568,
+   "currency": "USD",
+   "growth": -0.113400005,
+   "high": 0.73,
+   "low": 0.68135,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.7959
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 23070494620,
+   "currency": "BRL",
+   "growth": 0.0858,
+   "high": 23070494620,
+   "low": 23070494620,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 21248000000
+  },
+  "+1y": {
+   "avg": 94126109940,
+   "currency": "BRL",
+   "growth": 0.073,
+   "high": 108435353770,
+   "low": 87609000000,
+   "numberOfAnalysts": 7,
+   "yearAgoRevenue": 87726447520
+  },
+  "0q": {
+   "avg": 22061000000,
+   "currency": "BRL",
+   "growth": 0.0462,
+   "high": 22061000000,
+   "low": 22061000000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 21086000000
+  },
+  "0y": {
+   "avg": 87726447520,
+   "currency": "BRL",
+   "growth": 0.0506,
+   "high": 98834269010,
+   "low": 83466073070,
+   "numberOfAnalysts": 6,
+   "yearAgoRevenue": 83505000000
+  }
+ },
+ "ticker": "BSBR",
+ "url": "https://finance.yahoo.com/quote/BSBR"
+}

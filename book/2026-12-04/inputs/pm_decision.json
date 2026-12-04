@@ -1,0 +1,71 @@
+{
+  "mind": "codex",
+  "market_view": "Leitura neutra, convicção baixa e postura defensiva, com drawdown em {{fact:cdp.drawdown}} e volatilidade realizada em {{fact:cdp.realized_vol_21d}}. A revisão documental integral dos candidatos e posições permanece incompleta; adotamos abstenção direcional. A seleção quantitativa permanece submetida aos portões do mandato e vetos prudenciais. A coleta parcial de aluguel exige cautela adicional.",
+  "what_changed": "Modelos atualizados com base em 2026-12-03 e barra intradiária provisória disponível. A revisão dos indicadores atuais mantém vetos por squeeze e acrescenta cautela com o aluguel de Movida e Vivara e a taxa ausente de Genomma. Inter mantém sinais mistos de crédito; MercadoLibre conserva alvo em revisão. A notícia anterior de paralisação da Ero Copper ainda não foi reconciliada com fonte primária nesta revisão; preservamos veto a novas compras.",
+  "evaluation_last_week": "A decisão anterior adotou abstenção e postura defensiva. As restrições prudenciais aparecem na avaliação como sem inclinação; não se atribui acerto direcional a esses retornos residuais. A pesquisa atual não sustenta nova inclinação discricionária.",
+  "regime": "neutral",
+  "risk_posture": "defensiva",
+  "abstain": true,
+  "views": [],
+  "exclusions": [
+    {
+      "issuer_id": "AR_GALICIA",
+      "no_short": true,
+      "reason": "Grupo Financiero Galicia: veto prudencial com squeeze em {{fact:AR_GALICIA.squeeze_score}} e aluguel em {{fact:AR_GALICIA.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "AR_GLOBANT",
+      "no_short": true,
+      "reason": "Globant: veto prudencial com squeeze em {{fact:AR_GLOBANT.squeeze_score}} e aluguel em {{fact:AR_GLOBANT.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "BR_COSAN",
+      "no_short": true,
+      "reason": "Cosan: veto prudencial com squeeze em {{fact:BR_COSAN.squeeze_score}} e aluguel em {{fact:BR_COSAN.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "BR_ITAU",
+      "no_short": true,
+      "reason": "Itaú Unibanco: veto prudencial com squeeze em {{fact:BR_ITAU.squeeze_score}} e aluguel em {{fact:BR_ITAU.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "BR_MOVIDA",
+      "no_short": true,
+      "reason": "Movida: veto prudencial com squeeze em {{fact:BR_MOVIDA.squeeze_score}} e aluguel em {{fact:BR_MOVIDA.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "BR_MRV",
+      "no_short": true,
+      "reason": "MRV Engenharia: veto prudencial com squeeze em {{fact:BR_MRV.squeeze_score}} e aluguel em {{fact:BR_MRV.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "BR_VIVARA",
+      "no_short": true,
+      "reason": "Vivara: veto prudencial com squeeze em {{fact:BR_VIVARA.squeeze_score}} e aluguel em {{fact:BR_VIVARA.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "MX_GENOMMA",
+      "no_short": true,
+      "reason": "Genomma Lab: veto prudencial com squeeze em {{fact:MX_GENOMMA.squeeze_score}} e aluguel em {{fact:MX_GENOMMA.borrow_fee}}; disponibilidade executável não certificada."
+    },
+    {
+      "issuer_id": "BR_ERO",
+      "no_long": true,
+      "reason": "Ero Copper: preservar veto a novas compras até reconciliar em fonte primária a situação operacional e o alcance da paralisação relatada anteriormente."
+    }
+  ],
+  "position_journal": [
+    {
+      "issuer_id": "BR_INTER",
+      "thesis": "Inter exige monetização persistente após perdas e capital; a melhora inicial do crédito não encerra o teste das safras maduras.",
+      "invalidation_criteria": "Deterioração do atraso longo ou exigência adicional de capital absorve o ganho de relacionamento.",
+      "premortem": "O crescimento aparente de rentabilidade antecipa perdas que surgem nas safras maduras."
+    },
+    {
+      "issuer_id": "LA_MELI",
+      "thesis": "MercadoLibre exige retorno líquido de implantação, incentivos, perdas e financiamento; a licença não comprova monetização.",
+      "invalidation_criteria": "Retenção e contribuição atribuível após implantação confirmam melhora econômica sustentada.",
+      "premortem": "O modelo subestima a monetização e a posição vendida sofre reprecificação antes da comprovação integral do caixa."
+    }
+  ]
+}

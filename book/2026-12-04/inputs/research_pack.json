@@ -1,0 +1,2796 @@
+{
+  "mind": "codex",
+  "notes": [
+    {
+      "note_id": "2026-12-04-AR_ADECOAGRO-risco",
+      "issuer_id": "AR_ADECOAGRO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Adecoagro: abstenção fundamental. Escore de squeeze em {{fact:AR_ADECOAGRO.squeeze_score}} e aluguel em {{fact:AR_ADECOAGRO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_ADECOAGRO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_ADECOAGRO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_CAAP-risco",
+      "issuer_id": "AR_CAAP",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Corporación América Airports: abstenção fundamental. Escore de squeeze em {{fact:AR_CAAP.squeeze_score}} e aluguel em {{fact:AR_CAAP.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_CAAP.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_CAAP.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_CEPU-risco",
+      "issuer_id": "AR_CEPU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Central Puerto: abstenção fundamental. Escore de squeeze em {{fact:AR_CEPU.squeeze_score}} e aluguel em {{fact:AR_CEPU.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_CEPU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_CEPU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_CRESUD-risco",
+      "issuer_id": "AR_CRESUD",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Cresud: abstenção fundamental. Escore de squeeze em {{fact:AR_CRESUD.squeeze_score}} e aluguel em {{fact:AR_CRESUD.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_CRESUD.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_CRESUD.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_GALICIA-risco",
+      "issuer_id": "AR_GALICIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "Grupo Financiero Galicia: abstenção fundamental. Escore de squeeze em {{fact:AR_GALICIA.squeeze_score}} e aluguel em {{fact:AR_GALICIA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_GALICIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_GALICIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_GLOBANT-risco",
+      "issuer_id": "AR_GLOBANT",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "Globant: abstenção fundamental. Escore de squeeze em {{fact:AR_GLOBANT.squeeze_score}} e aluguel em {{fact:AR_GLOBANT.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_GLOBANT.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_GLOBANT.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_IRSA-risco",
+      "issuer_id": "AR_IRSA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "IRSA: abstenção fundamental. Escore de squeeze em {{fact:AR_IRSA.squeeze_score}} e aluguel em {{fact:AR_IRSA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_IRSA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_IRSA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_LAR-risco",
+      "issuer_id": "AR_LAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Lithium Argentina: abstenção fundamental. Escore de squeeze em {{fact:AR_LAR.squeeze_score}} e aluguel em {{fact:AR_LAR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_LAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_LAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_MACRO-risco",
+      "issuer_id": "AR_MACRO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banco Macro: abstenção fundamental. Escore de squeeze em {{fact:AR_MACRO.squeeze_score}} e aluguel em {{fact:AR_MACRO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_MACRO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_MACRO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_PAMPA-risco",
+      "issuer_id": "AR_PAMPA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Pampa Energía: abstenção fundamental. Escore de squeeze em {{fact:AR_PAMPA.squeeze_score}} e aluguel em {{fact:AR_PAMPA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_PAMPA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_PAMPA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_TEO-risco",
+      "issuer_id": "AR_TEO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Telecom Argentina: abstenção fundamental. Escore de squeeze em {{fact:AR_TEO.squeeze_score}} e aluguel em {{fact:AR_TEO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_TEO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_TEO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR_TGS-risco",
+      "issuer_id": "AR_TGS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Transportadora de Gas del Sur: abstenção fundamental. Escore de squeeze em {{fact:AR_TGS.squeeze_score}} e aluguel em {{fact:AR_TGS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_TGS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_TGS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_ALPARGATAS-risco",
+      "issuer_id": "BR_ALPARGATAS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Alpargatas: abstenção fundamental. Escore de squeeze em {{fact:BR_ALPARGATAS.squeeze_score}} e aluguel em {{fact:BR_ALPARGATAS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALPARGATAS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALPARGATAS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_ALUPAR-risco",
+      "issuer_id": "BR_ALUPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Alupar: abstenção fundamental. Escore de squeeze em {{fact:BR_ALUPAR.squeeze_score}} e aluguel em {{fact:BR_ALUPAR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALUPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALUPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_AMBEV-risco",
+      "issuer_id": "BR_AMBEV",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Ambev: abstenção fundamental. Escore de squeeze em {{fact:BR_AMBEV.squeeze_score}} e aluguel em {{fact:BR_AMBEV.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AMBEV.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AMBEV.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_AURA-risco",
+      "issuer_id": "BR_AURA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Aura Minerals: abstenção fundamental. Escore de squeeze em {{fact:BR_AURA.squeeze_score}} e aluguel em {{fact:BR_AURA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AURA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AURA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_AUREN-risco",
+      "issuer_id": "BR_AUREN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Auren Energia: abstenção fundamental. Escore de squeeze em {{fact:BR_AUREN.squeeze_score}} e aluguel em {{fact:BR_AUREN.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AUREN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AUREN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_AXIA-risco",
+      "issuer_id": "BR_AXIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Axia Energia (ex-Eletrobras): abstenção fundamental. Escore de squeeze em {{fact:BR_AXIA.squeeze_score}} e aluguel em {{fact:BR_AXIA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AXIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AXIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BANRISUL-risco",
+      "issuer_id": "BR_BANRISUL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banrisul: abstenção fundamental. Escore de squeeze em {{fact:BR_BANRISUL.squeeze_score}} e aluguel em {{fact:BR_BANRISUL.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BANRISUL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BANRISUL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BB-risco",
+      "issuer_id": "BR_BB",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banco do Brasil: abstenção fundamental. Escore de squeeze em {{fact:BR_BB.squeeze_score}} e aluguel em {{fact:BR_BB.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BB.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BB.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BBSEG-risco",
+      "issuer_id": "BR_BBSEG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "BB Seguridade: abstenção fundamental. Escore de squeeze em {{fact:BR_BBSEG.squeeze_score}} e aluguel em {{fact:BR_BBSEG.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BBSEG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BBSEG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BRADESCO-risco",
+      "issuer_id": "BR_BRADESCO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banco Bradesco: abstenção fundamental. Escore de squeeze em {{fact:BR_BRADESCO.squeeze_score}} e aluguel em {{fact:BR_BRADESCO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESCO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESCO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BRADESPAR-risco",
+      "issuer_id": "BR_BRADESPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Bradespar: abstenção fundamental. Escore de squeeze em {{fact:BR_BRADESPAR.squeeze_score}} e aluguel em {{fact:BR_BRADESPAR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BRADSAUDE-risco",
+      "issuer_id": "BR_BRADSAUDE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Bradesco Saúde: abstenção fundamental. Escore de squeeze em {{fact:BR_BRADSAUDE.squeeze_score}} e aluguel em {{fact:BR_BRADSAUDE.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADSAUDE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADSAUDE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BRAVA-risco",
+      "issuer_id": "BR_BRAVA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Brava Energia: abstenção fundamental. Escore de squeeze em {{fact:BR_BRAVA.squeeze_score}} e aluguel em {{fact:BR_BRAVA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRAVA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRAVA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_BTG-risco",
+      "issuer_id": "BR_BTG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "BTG Pactual: abstenção fundamental. Escore de squeeze em {{fact:BR_BTG.squeeze_score}} e aluguel em {{fact:BR_BTG.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BTG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BTG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_CBA-risco",
+      "issuer_id": "BR_CBA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Companhia Brasileira de Alumínio: abstenção fundamental. Escore de squeeze em {{fact:BR_CBA.squeeze_score}} e aluguel em {{fact:BR_CBA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CBA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CBA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_CEMIG-risco",
+      "issuer_id": "BR_CEMIG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Cemig: abstenção fundamental. Escore de squeeze em {{fact:BR_CEMIG.squeeze_score}} e aluguel em {{fact:BR_CEMIG.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CEMIG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CEMIG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_COMPASS-risco",
+      "issuer_id": "BR_COMPASS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Compass Gás e Energia: abstenção fundamental. Escore de squeeze em {{fact:BR_COMPASS.squeeze_score}} e aluguel em {{fact:BR_COMPASS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_COMPASS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_COMPASS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_COSAN-risco",
+      "issuer_id": "BR_COSAN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "Cosan: abstenção fundamental. Escore de squeeze em {{fact:BR_COSAN.squeeze_score}} e aluguel em {{fact:BR_COSAN.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_COSAN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_COSAN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_CURY-risco",
+      "issuer_id": "BR_CURY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Cury: abstenção fundamental. Escore de squeeze em {{fact:BR_CURY.squeeze_score}} e aluguel em {{fact:BR_CURY.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CURY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CURY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_CXSEG-risco",
+      "issuer_id": "BR_CXSEG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Caixa Seguridade: abstenção fundamental. Escore de squeeze em {{fact:BR_CXSEG.squeeze_score}} e aluguel em {{fact:BR_CXSEG.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CXSEG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CXSEG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_DIRECIONAL-risco",
+      "issuer_id": "BR_DIRECIONAL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Direcional: abstenção fundamental. Escore de squeeze em {{fact:BR_DIRECIONAL.squeeze_score}} e aluguel em {{fact:BR_DIRECIONAL.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_DIRECIONAL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_DIRECIONAL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_EMBRAER-risco",
+      "issuer_id": "BR_EMBRAER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Embraer: abstenção fundamental. Escore de squeeze em {{fact:BR_EMBRAER.squeeze_score}} e aluguel em {{fact:BR_EMBRAER.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_EMBRAER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_EMBRAER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_ENERGISA-risco",
+      "issuer_id": "BR_ENERGISA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Energisa: abstenção fundamental. Escore de squeeze em {{fact:BR_ENERGISA.squeeze_score}} e aluguel em {{fact:BR_ENERGISA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENERGISA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENERGISA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_ENEVA-risco",
+      "issuer_id": "BR_ENEVA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Eneva: abstenção fundamental. Escore de squeeze em {{fact:BR_ENEVA.squeeze_score}} e aluguel em {{fact:BR_ENEVA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENEVA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENEVA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_EQUATORIAL-risco",
+      "issuer_id": "BR_EQUATORIAL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Equatorial: abstenção fundamental. Escore de squeeze em {{fact:BR_EQUATORIAL.squeeze_score}} e aluguel em {{fact:BR_EQUATORIAL.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_EQUATORIAL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_EQUATORIAL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_FLEURY-risco",
+      "issuer_id": "BR_FLEURY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Fleury: abstenção fundamental. Escore de squeeze em {{fact:BR_FLEURY.squeeze_score}} e aluguel em {{fact:BR_FLEURY.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_FLEURY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_FLEURY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_GERDAU-risco",
+      "issuer_id": "BR_GERDAU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Gerdau: abstenção fundamental. Escore de squeeze em {{fact:BR_GERDAU.squeeze_score}} e aluguel em {{fact:BR_GERDAU.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_GERDAU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_GERDAU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_HYPERA-risco",
+      "issuer_id": "BR_HYPERA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Hypera: abstenção fundamental. Escore de squeeze em {{fact:BR_HYPERA.squeeze_score}} e aluguel em {{fact:BR_HYPERA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_HYPERA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_HYPERA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_INTER-risco",
+      "issuer_id": "BR_INTER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Inter&Co: abstenção fundamental. Escore de squeeze em {{fact:BR_INTER.squeeze_score}} e aluguel em {{fact:BR_INTER.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_INTER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_INTER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_ISAENERGIA-risco",
+      "issuer_id": "BR_ISAENERGIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "ISA Energia Brasil: abstenção fundamental. Escore de squeeze em {{fact:BR_ISAENERGIA.squeeze_score}} e aluguel em {{fact:BR_ISAENERGIA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ISAENERGIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ISAENERGIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_ITAU-risco",
+      "issuer_id": "BR_ITAU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "Itaú Unibanco: abstenção fundamental. Escore de squeeze em {{fact:BR_ITAU.squeeze_score}} e aluguel em {{fact:BR_ITAU.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ITAU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ITAU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_JBS-risco",
+      "issuer_id": "BR_JBS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "JBS N.V.: abstenção fundamental. Escore de squeeze em {{fact:BR_JBS.squeeze_score}} e aluguel em {{fact:BR_JBS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_JBS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_JBS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_MARCOPOLO-risco",
+      "issuer_id": "BR_MARCOPOLO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Marcopolo: abstenção fundamental. Escore de squeeze em {{fact:BR_MARCOPOLO.squeeze_score}} e aluguel em {{fact:BR_MARCOPOLO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MARCOPOLO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MARCOPOLO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_MOTIVA-risco",
+      "issuer_id": "BR_MOTIVA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Motiva (ex-CCR): abstenção fundamental. Escore de squeeze em {{fact:BR_MOTIVA.squeeze_score}} e aluguel em {{fact:BR_MOTIVA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOTIVA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOTIVA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_MOURADUBEUX-risco",
+      "issuer_id": "BR_MOURADUBEUX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Moura Dubeux: abstenção fundamental. Escore de squeeze em {{fact:BR_MOURADUBEUX.squeeze_score}} e aluguel em {{fact:BR_MOURADUBEUX.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOURADUBEUX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOURADUBEUX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_MOVIDA-risco",
+      "issuer_id": "BR_MOVIDA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "Movida: abstenção fundamental. Escore de squeeze em {{fact:BR_MOVIDA.squeeze_score}} e aluguel em {{fact:BR_MOVIDA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOVIDA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOVIDA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_MRV-risco",
+      "issuer_id": "BR_MRV",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "MRV Engenharia: abstenção fundamental. Escore de squeeze em {{fact:BR_MRV.squeeze_score}} e aluguel em {{fact:BR_MRV.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MRV.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MRV.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_MULTIPLAN-risco",
+      "issuer_id": "BR_MULTIPLAN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Multiplan: abstenção fundamental. Escore de squeeze em {{fact:BR_MULTIPLAN.squeeze_score}} e aluguel em {{fact:BR_MULTIPLAN.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MULTIPLAN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MULTIPLAN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_NU-risco",
+      "issuer_id": "BR_NU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Nu Holdings: abstenção fundamental. Escore de squeeze em {{fact:BR_NU.squeeze_score}} e aluguel em {{fact:BR_NU.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_NU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_NU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_PAGS-risco",
+      "issuer_id": "BR_PAGS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "PagSeguro Digital: abstenção fundamental. Escore de squeeze em {{fact:BR_PAGS.squeeze_score}} e aluguel em {{fact:BR_PAGS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PAGS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PAGS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_PATRIA-risco",
+      "issuer_id": "BR_PATRIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Patria Investments: abstenção fundamental. Escore de squeeze em {{fact:BR_PATRIA.squeeze_score}} e aluguel em {{fact:BR_PATRIA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PATRIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PATRIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_PETROBRAS-risco",
+      "issuer_id": "BR_PETROBRAS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Petrobras: abstenção fundamental. Escore de squeeze em {{fact:BR_PETROBRAS.squeeze_score}} e aluguel em {{fact:BR_PETROBRAS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETROBRAS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETROBRAS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_PETZCOBASI-risco",
+      "issuer_id": "BR_PETZCOBASI",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Petz-Cobasi: abstenção fundamental. Escore de squeeze em {{fact:BR_PETZCOBASI.squeeze_score}} e aluguel em {{fact:BR_PETZCOBASI.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETZCOBASI.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETZCOBASI.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_PICPAY-risco",
+      "issuer_id": "BR_PICPAY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "PicPay (PicS N.V.): abstenção fundamental. Escore de squeeze em {{fact:BR_PICPAY.squeeze_score}} e aluguel em {{fact:BR_PICPAY.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PICPAY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PICPAY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_PINE-risco",
+      "issuer_id": "BR_PINE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banco Pine: abstenção fundamental. Escore de squeeze em {{fact:BR_PINE.squeeze_score}} e aluguel em {{fact:BR_PINE.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PINE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PINE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_PORTO-risco",
+      "issuer_id": "BR_PORTO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Porto Seguro: abstenção fundamental. Escore de squeeze em {{fact:BR_PORTO.squeeze_score}} e aluguel em {{fact:BR_PORTO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PORTO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PORTO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_RECV-risco",
+      "issuer_id": "BR_RECV",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "PetroRecôncavo: abstenção fundamental. Escore de squeeze em {{fact:BR_RECV.squeeze_score}} e aluguel em {{fact:BR_RECV.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_RECV.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RECV.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_REDEDOR-risco",
+      "issuer_id": "BR_REDEDOR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Rede D'Or São Luiz: abstenção fundamental. Escore de squeeze em {{fact:BR_REDEDOR.squeeze_score}} e aluguel em {{fact:BR_REDEDOR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_REDEDOR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_REDEDOR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_RENNER-risco",
+      "issuer_id": "BR_RENNER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Lojas Renner: abstenção fundamental. Escore de squeeze em {{fact:BR_RENNER.squeeze_score}} e aluguel em {{fact:BR_RENNER.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_RENNER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RENNER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_RIACHUELO-risco",
+      "issuer_id": "BR_RIACHUELO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Riachuelo (ex-Guararapes): abstenção fundamental. Escore de squeeze em {{fact:BR_RIACHUELO.squeeze_score}} e aluguel em {{fact:BR_RIACHUELO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_RIACHUELO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RIACHUELO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_RUMO-risco",
+      "issuer_id": "BR_RUMO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Rumo: abstenção fundamental. Escore de squeeze em {{fact:BR_RUMO.squeeze_score}} e aluguel em {{fact:BR_RUMO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_RUMO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RUMO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_SABESP-risco",
+      "issuer_id": "BR_SABESP",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Sabesp: abstenção fundamental. Escore de squeeze em {{fact:BR_SABESP.squeeze_score}} e aluguel em {{fact:BR_SABESP.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SABESP.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SABESP.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_SANEPAR-risco",
+      "issuer_id": "BR_SANEPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Sanepar: abstenção fundamental. Escore de squeeze em {{fact:BR_SANEPAR.squeeze_score}} e aluguel em {{fact:BR_SANEPAR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANEPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANEPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_SANTANDER-risco",
+      "issuer_id": "BR_SANTANDER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banco Santander Brasil: abstenção fundamental. Escore de squeeze em {{fact:BR_SANTANDER.squeeze_score}} e aluguel em {{fact:BR_SANTANDER.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANTANDER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANTANDER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_SIGMALITH-risco",
+      "issuer_id": "BR_SIGMALITH",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Sigma Lithium: abstenção fundamental. Escore de squeeze em {{fact:BR_SIGMALITH.squeeze_score}} e aluguel em {{fact:BR_SIGMALITH.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SIGMALITH.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SIGMALITH.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_STONE-risco",
+      "issuer_id": "BR_STONE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "StoneCo: abstenção fundamental. Escore de squeeze em {{fact:BR_STONE.squeeze_score}} e aluguel em {{fact:BR_STONE.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_STONE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_STONE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_SUZANO-risco",
+      "issuer_id": "BR_SUZANO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Suzano: abstenção fundamental. Escore de squeeze em {{fact:BR_SUZANO.squeeze_score}} e aluguel em {{fact:BR_SUZANO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SUZANO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SUZANO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_TENDA-risco",
+      "issuer_id": "BR_TENDA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Tenda: abstenção fundamental. Escore de squeeze em {{fact:BR_TENDA.squeeze_score}} e aluguel em {{fact:BR_TENDA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_TENDA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_TENDA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_TIM-risco",
+      "issuer_id": "BR_TIM",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "TIM Brasil: abstenção fundamental. Escore de squeeze em {{fact:BR_TIM.squeeze_score}} e aluguel em {{fact:BR_TIM.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_TIM.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_TIM.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_ULTRAPAR-risco",
+      "issuer_id": "BR_ULTRAPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Ultrapar: abstenção fundamental. Escore de squeeze em {{fact:BR_ULTRAPAR.squeeze_score}} e aluguel em {{fact:BR_ULTRAPAR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ULTRAPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ULTRAPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_UNIPAR-risco",
+      "issuer_id": "BR_UNIPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Unipar: abstenção fundamental. Escore de squeeze em {{fact:BR_UNIPAR.squeeze_score}} e aluguel em {{fact:BR_UNIPAR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_UNIPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_UNIPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_USIMINAS-risco",
+      "issuer_id": "BR_USIMINAS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Usiminas: abstenção fundamental. Escore de squeeze em {{fact:BR_USIMINAS.squeeze_score}} e aluguel em {{fact:BR_USIMINAS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_USIMINAS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_USIMINAS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_VALE-risco",
+      "issuer_id": "BR_VALE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Vale: abstenção fundamental. Escore de squeeze em {{fact:BR_VALE.squeeze_score}} e aluguel em {{fact:BR_VALE.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VALE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VALE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_VAMOS-risco",
+      "issuer_id": "BR_VAMOS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Vamos: abstenção fundamental. Escore de squeeze em {{fact:BR_VAMOS.squeeze_score}} e aluguel em {{fact:BR_VAMOS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VAMOS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VAMOS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_VIBRA-risco",
+      "issuer_id": "BR_VIBRA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Vibra Energia: abstenção fundamental. Escore de squeeze em {{fact:BR_VIBRA.squeeze_score}} e aluguel em {{fact:BR_VIBRA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIBRA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIBRA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_VIVARA-risco",
+      "issuer_id": "BR_VIVARA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "Vivara: abstenção fundamental. Escore de squeeze em {{fact:BR_VIVARA.squeeze_score}} e aluguel em {{fact:BR_VIVARA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVARA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVARA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_VIVO-risco",
+      "issuer_id": "BR_VIVO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Telefônica Brasil (Vivo): abstenção fundamental. Escore de squeeze em {{fact:BR_VIVO.squeeze_score}} e aluguel em {{fact:BR_VIVO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_VTEX-risco",
+      "issuer_id": "BR_VTEX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "VTEX: abstenção fundamental. Escore de squeeze em {{fact:BR_VTEX.squeeze_score}} e aluguel em {{fact:BR_VTEX.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VTEX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VTEX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-BR_WEG-risco",
+      "issuer_id": "BR_WEG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "WEG: abstenção fundamental. Escore de squeeze em {{fact:BR_WEG.squeeze_score}} e aluguel em {{fact:BR_WEG.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_WEG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_WEG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-CL_BCHILE-risco",
+      "issuer_id": "CL_BCHILE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banco de Chile: abstenção fundamental. Escore de squeeze em {{fact:CL_BCHILE.squeeze_score}} e aluguel em {{fact:CL_BCHILE.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CL_BCHILE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_BCHILE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-CL_BSAC-risco",
+      "issuer_id": "CL_BSAC",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Banco Santander-Chile: abstenção fundamental. Escore de squeeze em {{fact:CL_BSAC.squeeze_score}} e aluguel em {{fact:CL_BSAC.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CL_BSAC.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_BSAC.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-CL_ENELCHILE-risco",
+      "issuer_id": "CL_ENELCHILE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Enel Chile: abstenção fundamental. Escore de squeeze em {{fact:CL_ENELCHILE.squeeze_score}} e aluguel em {{fact:CL_ENELCHILE.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CL_ENELCHILE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_ENELCHILE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-CL_SQM-risco",
+      "issuer_id": "CL_SQM",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "SQM: abstenção fundamental. Escore de squeeze em {{fact:CL_SQM.squeeze_score}} e aluguel em {{fact:CL_SQM.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CL_SQM.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_SQM.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-CO_GEOPARK-risco",
+      "issuer_id": "CO_GEOPARK",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "GeoPark: abstenção fundamental. Escore de squeeze em {{fact:CO_GEOPARK.squeeze_score}} e aluguel em {{fact:CO_GEOPARK.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CO_GEOPARK.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CO_GEOPARK.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-LA_ARCOS-risco",
+      "issuer_id": "LA_ARCOS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Arcos Dorados: abstenção fundamental. Escore de squeeze em {{fact:LA_ARCOS.squeeze_score}} e aluguel em {{fact:LA_ARCOS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_ARCOS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_ARCOS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-LA_COPA-risco",
+      "issuer_id": "LA_COPA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Copa Holdings: abstenção fundamental. Escore de squeeze em {{fact:LA_COPA.squeeze_score}} e aluguel em {{fact:LA_COPA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_COPA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_COPA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-LA_DLOCAL-risco",
+      "issuer_id": "LA_DLOCAL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "dLocal: abstenção fundamental. Escore de squeeze em {{fact:LA_DLOCAL.squeeze_score}} e aluguel em {{fact:LA_DLOCAL.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_DLOCAL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_DLOCAL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-LA_FORTUNA-risco",
+      "issuer_id": "LA_FORTUNA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Fortuna Mining: abstenção fundamental. Escore de squeeze em {{fact:LA_FORTUNA.squeeze_score}} e aluguel em {{fact:LA_FORTUNA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_FORTUNA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_FORTUNA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-LA_LILA-risco",
+      "issuer_id": "LA_LILA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Liberty Latin America: abstenção fundamental. Escore de squeeze em {{fact:LA_LILA.squeeze_score}} e aluguel em {{fact:LA_LILA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_LILA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_LILA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-LA_MELI-risco",
+      "issuer_id": "LA_MELI",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "MercadoLibre: abstenção fundamental. Escore de squeeze em {{fact:LA_MELI.squeeze_score}} e aluguel em {{fact:LA_MELI.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_MELI.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_MELI.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-LA_MILLICOM-risco",
+      "issuer_id": "LA_MILLICOM",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Millicom (Tigo): abstenção fundamental. Escore de squeeze em {{fact:LA_MILLICOM.squeeze_score}} e aluguel em {{fact:LA_MILLICOM.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_MILLICOM.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_MILLICOM.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_AEROMEXICO-risco",
+      "issuer_id": "MX_AEROMEXICO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Grupo Aeroméxico: abstenção fundamental. Escore de squeeze em {{fact:MX_AEROMEXICO.squeeze_score}} e aluguel em {{fact:MX_AEROMEXICO.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_AEROMEXICO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_AEROMEXICO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_AMX-risco",
+      "issuer_id": "MX_AMX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "América Móvil: abstenção fundamental. Escore de squeeze em {{fact:MX_AMX.squeeze_score}} e aluguel em {{fact:MX_AMX.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_AMX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_AMX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_ASUR-risco",
+      "issuer_id": "MX_ASUR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Grupo Aeroportuario del Sureste: abstenção fundamental. Escore de squeeze em {{fact:MX_ASUR.squeeze_score}} e aluguel em {{fact:MX_ASUR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_ASUR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_ASUR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_CEMEX-risco",
+      "issuer_id": "MX_CEMEX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Cemex: abstenção fundamental. Escore de squeeze em {{fact:MX_CEMEX.squeeze_score}} e aluguel em {{fact:MX_CEMEX.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_CEMEX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_CEMEX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_ENDEAVOUR-risco",
+      "issuer_id": "MX_ENDEAVOUR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Endeavour Silver: abstenção fundamental. Escore de squeeze em {{fact:MX_ENDEAVOUR.squeeze_score}} e aluguel em {{fact:MX_ENDEAVOUR.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_ENDEAVOUR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_ENDEAVOUR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_FEMSA-risco",
+      "issuer_id": "MX_FEMSA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "FEMSA: abstenção fundamental. Escore de squeeze em {{fact:MX_FEMSA.squeeze_score}} e aluguel em {{fact:MX_FEMSA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_FEMSA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_FEMSA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_FIRSTMAJ-risco",
+      "issuer_id": "MX_FIRSTMAJ",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "First Majestic Silver: abstenção fundamental. Escore de squeeze em {{fact:MX_FIRSTMAJ.squeeze_score}} e aluguel em {{fact:MX_FIRSTMAJ.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_FIRSTMAJ.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_FIRSTMAJ.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_GAP-risco",
+      "issuer_id": "MX_GAP",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Grupo Aeroportuario del Pacífico: abstenção fundamental. Escore de squeeze em {{fact:MX_GAP.squeeze_score}} e aluguel em {{fact:MX_GAP.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_GAP.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_GAP.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_GENOMMA-risco",
+      "issuer_id": "MX_GENOMMA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.8,
+      "thesis": "Genomma Lab: abstenção fundamental. Escore de squeeze em {{fact:MX_GENOMMA.squeeze_score}} e aluguel em {{fact:MX_GENOMMA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial por pressão técnica, custo de aluguel ou ausência de taxa válida."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_GENOMMA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_GENOMMA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_VESTA-risco",
+      "issuer_id": "MX_VESTA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Corporación Inmobiliaria Vesta: abstenção fundamental. Escore de squeeze em {{fact:MX_VESTA.squeeze_score}} e aluguel em {{fact:MX_VESTA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_VESTA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_VESTA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_VISTA-risco",
+      "issuer_id": "MX_VISTA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Vista Energy: abstenção fundamental. Escore de squeeze em {{fact:MX_VISTA.squeeze_score}} e aluguel em {{fact:MX_VISTA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_VISTA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_VISTA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX_VOLARIS-risco",
+      "issuer_id": "MX_VOLARIS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Volaris: abstenção fundamental. Escore de squeeze em {{fact:MX_VOLARIS.squeeze_score}} e aluguel em {{fact:MX_VOLARIS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_VOLARIS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_VOLARIS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-PE_BVN-risco",
+      "issuer_id": "PE_BVN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Buenaventura: abstenção fundamental. Escore de squeeze em {{fact:PE_BVN.squeeze_score}} e aluguel em {{fact:PE_BVN.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_BVN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_BVN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-PE_CREDICORP-risco",
+      "issuer_id": "PE_CREDICORP",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Credicorp: abstenção fundamental. Escore de squeeze em {{fact:PE_CREDICORP.squeeze_score}} e aluguel em {{fact:PE_CREDICORP.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_CREDICORP.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_CREDICORP.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-PE_HUDBAY-risco",
+      "issuer_id": "PE_HUDBAY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Hudbay Minerals: abstenção fundamental. Escore de squeeze em {{fact:PE_HUDBAY.squeeze_score}} e aluguel em {{fact:PE_HUDBAY.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_HUDBAY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_HUDBAY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-PE_IFS-risco",
+      "issuer_id": "PE_IFS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Intercorp Financial Services: abstenção fundamental. Escore de squeeze em {{fact:PE_IFS.squeeze_score}} e aluguel em {{fact:PE_IFS.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_IFS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_IFS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-PE_NEXA-risco",
+      "issuer_id": "PE_NEXA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Nexa Resources: abstenção fundamental. Escore de squeeze em {{fact:PE_NEXA.squeeze_score}} e aluguel em {{fact:PE_NEXA.borrow_fee}} são referências de risco, sem certificar disponibilidade executável ou revisão integral de controle e catalisadores.",
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: os indicadores disponíveis não substituem revisão documental de eventos, controle e risco de recall."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_NEXA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_NEXA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-inter-fundamental",
+      "issuer_id": "BR_INTER",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "Inter: o release do 3T26 confirma expansão da monetização com sinais mistos de crédito. Melhora do atraso inicial e piora do atraso longo exigem acompanhar safras maduras. O modelo atualizado mantém {{fact:val.BR_INTER.rating_codigo}}. A nota de 2026-12-02 preserva divergência de capital da holding. Abstenção direcional; a data de evento posterior indicada pela agenda não foi reconciliada como novo resultado.",
+      "bull_points": [
+        "Receita por relacionamento pode ampliar contribuição recorrente."
+      ],
+      "bear_points": [
+        "Perdas maduras e capital requerido podem absorver ganhos de escala."
+      ],
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "val.BR_INTER.rating_codigo"
+        },
+        {
+          "kind": "source",
+          "ref_id": "https://s3.amazonaws.com/sec.irpass.cc/2728/0001864163-26-000089.htm"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-meli-fundamental",
+      "issuer_id": "LA_MELI",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "thesis": "MercadoLibre: a nota publicada de 2026-12-03 separa licença bancária argentina de implantação e monetização. A consulta primária ao comunicado falhou nesta revisão; a leitura é indireta. O modelo mantém {{fact:val.LA_MELI.rating_codigo}} e o alvo não sustenta inclinação direcional. Exigir contribuição após perdas, financiamento e incentivos.",
+      "bull_points": [
+        "Novos serviços podem ampliar retenção após implantação."
+      ],
+      "bear_points": [
+        "Capital e incentivos podem anteceder e absorver retorno incremental."
+      ],
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "val.LA_MELI.rating_codigo"
+        }
+      ],
+      "created_at": "2026-12-04T14:44:31.298Z"
+    }
+  ],
+  "macro": [
+    {
+      "note_id": "2026-12-04-BR-macro",
+      "scope": "BR",
+      "stance": 0,
+      "regime": "cautela",
+      "summary": "Copom manteve a taxa em novembro, conforme comunicado oficial. Julgamento: convicção direcional baixa antes da próxima reunião; juros e inflação exigem postura defensiva.",
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.bcb.gov.br/controleinflacao/comunicadoscopom/cronologicos"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-MX-macro",
+      "scope": "MX",
+      "stance": 0,
+      "regime": "cautela",
+      "summary": "O anúncio do Banxico de 2026-11-05 registra redução dos juros e inflação subjacente persistente. Julgamento: não extrapolar flexibilização; cautela com câmbio e política comercial.",
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.banxico.org.mx/canales/%7B13B102AD-C237-17C0-0F39-65F9B35326DE%7D.pdf"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-CL-macro",
+      "scope": "CL",
+      "stance": 0,
+      "regime": "cautela",
+      "summary": "O Banco Central de Chile manteve em novembro a decisão sobre convergência do capital contracíclico. É uma decisão de estabilidade financeira; não permite inferir mudança da taxa de política monetária. Convicção direcional baixa.",
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.bcentral.cl/web/banco-central/contenido/-/details/prensa/comunicados-rpf/reunion-de-politica-financiera-segundo-semestre-2026"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-CO-macro",
+      "scope": "CO",
+      "stance": 0,
+      "regime": "cautela",
+      "summary": "As minutas de outubro do Banco de la República registram manutenção dos juros e preocupação com inflação. A reunião de novembro foi ordinária. Julgamento: cautela com carry, risco fiscal e câmbio.",
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.banrep.gov.co/es/noticias/junta-directiva/minutas-banrep-octubre-2026"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-PE-macro",
+      "scope": "PE",
+      "stance": 0,
+      "regime": "cautela",
+      "summary": "O documento primário do programa monetário não pôde ser consultado. Não afirmamos taxa corrente nem ausência de evento; abstenção direcional e atenção a metais e câmbio.",
+      "evidence": [],
+      "provider": "codex",
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-AR-macro",
+      "scope": "AR",
+      "stance": 0,
+      "regime": "cautela",
+      "summary": "O informe monetário de outubro do BCRA descreve compra de divisas e esterilização de liquidez. O calendário agenda o próximo informe mensal para 2026-12-09. Julgamento: não inferir normalização definitiva dos lucros bancários.",
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.bcra.gob.ar/publicaciones/informe-monetario-mensual-octubre-de-2026/"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-04T14:44:31.298Z"
+    },
+    {
+      "note_id": "2026-12-04-GLOBAL-macro",
+      "scope": "GLOBAL",
+      "stance": 0,
+      "regime": "cautela",
+      "summary": "As minutas de outubro do Federal Reserve apontam inflação elevada e riscos de amplificação por alavancagem e reprecificação de ativos. Julgamento: convicção baixa para direção global; preservar neutralidade e liquidez diante dos próximos eventos monetários.",
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-04T14:44:31.298Z"
+    }
+  ],
+  "views": []
+}

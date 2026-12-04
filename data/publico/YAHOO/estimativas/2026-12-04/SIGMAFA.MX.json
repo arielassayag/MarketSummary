@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 20.89,
+  "high": 26.0,
+  "low": 20.0,
+  "mean": 23.2,
+  "median": 23.5
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.271,
+   "currency": "MXN",
+   "growth": 0.2318,
+   "high": 0.271,
+   "low": 0.271,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.22
+  },
+  "+1y": {
+   "avg": 1.3345,
+   "currency": "MXN",
+   "growth": 0.1285,
+   "high": 1.573,
+   "low": 1.083,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 1.1825
+  },
+  "0q": {
+   "avg": 0.35,
+   "currency": "MXN",
+   "growth": -0.4068,
+   "high": 0.35,
+   "low": 0.35,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.59
+  },
+  "0y": {
+   "avg": 1.1825,
+   "currency": "MXN",
+   "growth": -0.0962,
+   "high": 1.185,
+   "low": 1.18,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 1.3084
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "MXN",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 190391632670,
+   "currency": "MXN",
+   "growth": -0.0105,
+   "high": 198826108000,
+   "low": 179849105000,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 192410271500.0
+  },
+  "0q": {
+   "avg": 0,
+   "currency": "MXN",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "0y": {
+   "avg": 192410271500,
+   "currency": "MXN",
+   "growth": 0.08180001,
+   "high": 192981766000,
+   "low": 191838777000,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 177853452000.0
+  }
+ },
+ "ticker": "SIGMAFA.MX",
+ "url": "https://finance.yahoo.com/quote/SIGMAFA.MX"
+}

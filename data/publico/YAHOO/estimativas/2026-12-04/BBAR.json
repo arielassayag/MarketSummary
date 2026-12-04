@@ -1,0 +1,81 @@
+{
+ "analyst_price_targets": {
+  "current": 8.37,
+  "high": 26.0,
+  "low": 17.0,
+  "mean": 21.5,
+  "median": 21.5
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": null,
+   "currency": "USD",
+   "high": null,
+   "low": null,
+   "numberOfAnalysts": null
+  },
+  "+1y": {
+   "avg": 0.735,
+   "currency": "USD",
+   "high": 0.735,
+   "low": 0.735,
+   "numberOfAnalysts": 1.0
+  },
+  "0q": {
+   "avg": null,
+   "currency": "USD",
+   "high": null,
+   "low": null,
+   "numberOfAnalysts": null
+  },
+  "0y": {
+   "avg": null,
+   "currency": "USD",
+   "high": null,
+   "low": null,
+   "numberOfAnalysts": null
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 1338114517380,
+   "currency": "ARS",
+   "growth": 0.2748,
+   "high": 1388806209000,
+   "low": 1287422825750,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 1049664000000
+  },
+  "+1y": {
+   "avg": 6099520981020,
+   "currency": "ARS",
+   "growth": 0.2017,
+   "high": 6719353993040,
+   "low": 5261383491270,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 5075620173700
+  },
+  "0q": {
+   "avg": 1169298568090,
+   "currency": "ARS",
+   "growth": 0.31129998,
+   "high": 1169298568090,
+   "low": 1169298568090,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 891698000000
+  },
+  "0y": {
+   "avg": 5075620173700,
+   "currency": "ARS",
+   "growth": 0.57060003,
+   "high": 5529444749090,
+   "low": 4793945000000,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 3231730000000
+  }
+ },
+ "ticker": "BBAR",
+ "url": "https://finance.yahoo.com/quote/BBAR"
+}

@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 37.05,
+  "high": 51.0,
+  "low": 21.0,
+  "mean": 41.392,
+  "median": 43.2
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.745,
+   "currency": "USD",
+   "growth": 0.26459998,
+   "high": 0.79,
+   "low": 0.7,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.58914
+  },
+  "+1y": {
+   "avg": 3.1083,
+   "currency": "USD",
+   "growth": 0.1909,
+   "high": 3.3,
+   "low": 2.88,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 2.61
+  },
+  "0q": {
+   "avg": 0.62,
+   "currency": "USD",
+   "growth": 0.021,
+   "high": 0.62,
+   "low": 0.62,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.60722
+  },
+  "0y": {
+   "avg": 2.61,
+   "currency": "USD",
+   "growth": -0.0502,
+   "high": 2.61,
+   "low": 2.61,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 2.74786
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "CLP",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 3456653094270,
+   "currency": "CLP",
+   "growth": 0.0484,
+   "high": 3670103838740,
+   "low": 3235701000000,
+   "numberOfAnalysts": 8,
+   "yearAgoRevenue": 3297076658390.0
+  },
+  "0q": {
+   "avg": 824000000000,
+   "currency": "CLP",
+   "growth": 0.1008,
+   "high": 824000000000,
+   "low": 824000000000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 748580000000.0
+  },
+  "0y": {
+   "avg": 3297076658390,
+   "currency": "CLP",
+   "growth": 0.0896,
+   "high": 3522108714970,
+   "low": 3171887000000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 3026043000000.0
+  }
+ },
+ "ticker": "BCH",
+ "url": "https://finance.yahoo.com/quote/BCH"
+}

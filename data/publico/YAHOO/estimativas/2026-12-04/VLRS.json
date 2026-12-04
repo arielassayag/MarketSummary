@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 7.96,
+  "high": 12.0,
+  "low": 7.0,
+  "mean": 9.12857,
+  "median": 9.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": -0.92067,
+   "currency": "USD",
+   "growth": -0.485,
+   "high": -0.452,
+   "low": -1.51,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": -0.62
+  },
+  "+1y": {
+   "avg": -0.36272,
+   "currency": "USD",
+   "growth": 0.84650004,
+   "high": 1.42414,
+   "low": -2.02,
+   "numberOfAnalysts": 9,
+   "yearAgoEps": -2.36272
+  },
+  "0q": {
+   "avg": -0.495,
+   "currency": "USD",
+   "growth": -13.375,
+   "high": -0.275,
+   "low": -0.6,
+   "numberOfAnalysts": 6,
+   "yearAgoEps": 0.04
+  },
+  "0y": {
+   "avg": -2.36272,
+   "currency": "USD",
+   "growth": -1.5964,
+   "high": -2.0364,
+   "low": -2.55,
+   "numberOfAnalysts": 7,
+   "yearAgoEps": -0.91
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 16859887900,
+   "currency": "MXN",
+   "growth": 0.2598,
+   "high": 19490045000,
+   "low": 15524417700,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 13383293000
+  },
+  "+1y": {
+   "avg": 74223040750,
+   "currency": "MXN",
+   "growth": 0.0731,
+   "high": 79299759010,
+   "low": 64366675000,
+   "numberOfAnalysts": 14,
+   "yearAgoRevenue": 69167559740
+  },
+  "0q": {
+   "avg": 20293632460,
+   "currency": "MXN",
+   "growth": 0.3382,
+   "high": 21117982000,
+   "low": 19734409730,
+   "numberOfAnalysts": 6,
+   "yearAgoRevenue": 15164379350
+  },
+  "0y": {
+   "avg": 69167559740,
+   "currency": "MXN",
+   "growth": 0.3241,
+   "high": 73797995000,
+   "low": 65011521000,
+   "numberOfAnalysts": 15,
+   "yearAgoRevenue": 52237985160
+  }
+ },
+ "ticker": "VLRS",
+ "url": "https://finance.yahoo.com/quote/VLRS"
+}

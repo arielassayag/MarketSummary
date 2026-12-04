@@ -1,0 +1,267 @@
+{
+ "as_of": "2026-12-04",
+ "distribuicao_ratings": {
+  "Compra": 31,
+  "Em revisão": 31,
+  "Neutro": 132,
+  "Sem preço-alvo": 4,
+  "Venda": 35
+ },
+ "em_maturacao": true,
+ "erro_abs_mediano": null,
+ "exibir_ranking": false,
+ "exibir_taxas": false,
+ "ic_resumo": {
+  "dp": 0.0534646,
+  "icir_anual": -2.05567,
+  "media": -0.0152411,
+  "p_ic_positivo": 0.17221,
+  "semanas": 11,
+  "t_newey_west": -0.991616
+ },
+ "ic_semanal": [
+  {
+   "ate": "2026-10-09",
+   "data": "2026-10-07",
+   "ic": 0.0772133,
+   "n": 199
+  },
+  {
+   "ate": "2026-10-14",
+   "data": "2026-10-09",
+   "ic": -0.00900226,
+   "n": 193
+  },
+  {
+   "ate": "2026-10-16",
+   "data": "2026-10-14",
+   "ic": 0.0465253,
+   "n": 192
+  },
+  {
+   "ate": "2026-10-23",
+   "data": "2026-10-16",
+   "ic": 0.0566556,
+   "n": 190
+  },
+  {
+   "ate": "2026-10-28",
+   "data": "2026-10-23",
+   "ic": -0.0298332,
+   "n": 194
+  },
+  {
+   "ate": "2026-11-02",
+   "data": "2026-10-28",
+   "ic": -0.0723563,
+   "n": 190
+  },
+  {
+   "ate": "2026-11-06",
+   "data": "2026-11-02",
+   "ic": -0.0444907,
+   "n": 192
+  },
+  {
+   "ate": "2026-11-12",
+   "data": "2026-11-06",
+   "ic": -0.0347216,
+   "n": 189
+  },
+  {
+   "ate": "2026-11-20",
+   "data": "2026-11-12",
+   "ic": -0.0155153,
+   "n": 196
+  },
+  {
+   "ate": "2026-11-27",
+   "data": "2026-11-20",
+   "ic": -0.0650989,
+   "n": 196
+  },
+  {
+   "ate": "2026-12-04",
+   "data": "2026-11-27",
+   "ic": -0.0770283,
+   "n": 195
+  }
+ ],
+ "metodo": "amostragem semanal dos preços de referência registrados no livro, reescalados por desdobramentos; IC entre snapshots completos consecutivos contra o retorno total em dólar menos a média do grupo país × setor",
+ "n_previsoes": 2447,
+ "n_vencidas": 0,
+ "obsoletos": 0,
+ "primeiro_vencimento": "2027-10-07",
+ "referencias_literatura": {
+  "erro_abs": [
+   0.36,
+   0.45
+  ],
+  "tpmet12": [
+   0.24,
+   0.38
+  ],
+  "tpmetany": [
+   0.45,
+   0.64
+  ]
+ },
+ "tempo_ate_alvo_km": [
+  {
+   "dias": 1.0,
+   "sobrevivencia": 0.99911
+  },
+  {
+   "dias": 2.0,
+   "sobrevivencia": 0.993324
+  },
+  {
+   "dias": 3.0,
+   "sobrevivencia": 0.992879
+  },
+  {
+   "dias": 4.0,
+   "sobrevivencia": 0.990648
+  },
+  {
+   "dias": 5.0,
+   "sobrevivencia": 0.972361
+  },
+  {
+   "dias": 6.0,
+   "sobrevivencia": 0.969239
+  },
+  {
+   "dias": 7.0,
+   "sobrevivencia": 0.957196
+  },
+  {
+   "dias": 8.0,
+   "sobrevivencia": 0.952297
+  },
+  {
+   "dias": 9.0,
+   "sobrevivencia": 0.949358
+  },
+  {
+   "dias": 10.0,
+   "sobrevivencia": 0.944942
+  },
+  {
+   "dias": 11.0,
+   "sobrevivencia": 0.94396
+  },
+  {
+   "dias": 12.0,
+   "sobrevivencia": 0.932179
+  },
+  {
+   "dias": 13.0,
+   "sobrevivencia": 0.931688
+  },
+  {
+   "dias": 14.0,
+   "sobrevivencia": 0.91009
+  },
+  {
+   "dias": 15.0,
+   "sobrevivencia": 0.907358
+  },
+  {
+   "dias": 16.0,
+   "sobrevivencia": 0.905173
+  },
+  {
+   "dias": 17.0,
+   "sobrevivencia": 0.902442
+  },
+  {
+   "dias": 18.0,
+   "sobrevivencia": 0.898072
+  },
+  {
+   "dias": 19.0,
+   "sobrevivencia": 0.883268
+  },
+  {
+   "dias": 20.0,
+   "sobrevivencia": 0.88272
+  },
+  {
+   "dias": 21.0,
+   "sobrevivencia": 0.862434
+  },
+  {
+   "dias": 22.0,
+   "sobrevivencia": 0.860756
+  },
+  {
+   "dias": 23.0,
+   "sobrevivencia": 0.858226
+  },
+  {
+   "dias": 24.0,
+   "sobrevivencia": 0.855697
+  },
+  {
+   "dias": 25.0,
+   "sobrevivencia": 0.853167
+  },
+  {
+   "dias": 26.0,
+   "sobrevivencia": 0.850005
+  },
+  {
+   "dias": 28.0,
+   "sobrevivencia": 0.846842
+  },
+  {
+   "dias": 30.0,
+   "sobrevivencia": 0.842503
+  },
+  {
+   "dias": 32.0,
+   "sobrevivencia": 0.841761
+  },
+  {
+   "dias": 35.0,
+   "sobrevivencia": 0.838265
+  },
+  {
+   "dias": 37.0,
+   "sobrevivencia": 0.83302
+  },
+  {
+   "dias": 42.0,
+   "sobrevivencia": 0.82867
+  },
+  {
+   "dias": 44.0,
+   "sobrevivencia": 0.820506
+  },
+  {
+   "dias": 49.0,
+   "sobrevivencia": 0.817724
+  },
+  {
+   "dias": 51.0,
+   "sobrevivencia": 0.814007
+  },
+  {
+   "dias": 56.0,
+   "sobrevivencia": 0.811181
+  }
+ ],
+ "tpmet12": {
+  "ic90": null,
+  "k": 0,
+  "n": 0,
+  "taxa": null
+ },
+ "tpmetany": {
+  "ic90": null,
+  "k": 0,
+  "n": 0,
+  "taxa": null
+ }
+}

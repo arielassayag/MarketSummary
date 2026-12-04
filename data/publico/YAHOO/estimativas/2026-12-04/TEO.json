@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 10.39,
+  "high": 22.0,
+  "low": 9.2,
+  "mean": 16.2,
+  "median": 16.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 1.216,
+   "currency": "USD",
+   "growth": 0.1522,
+   "high": 1.216,
+   "low": 1.216,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 1.05541
+  },
+  "+1y": {
+   "avg": 0.89249,
+   "currency": "USD",
+   "growth": -0.4722,
+   "high": 1.36097,
+   "low": 0.55,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 1.69088
+  },
+  "0q": {
+   "avg": 0.2787,
+   "currency": "USD",
+   "growth": 0.47439998,
+   "high": 0.2787,
+   "low": 0.2787,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.18903
+  },
+  "0y": {
+   "avg": 1.69088,
+   "currency": "USD",
+   "growth": 7.0056,
+   "high": 2.0,
+   "low": 1.48,
+   "numberOfAnalysts": 5,
+   "yearAgoEps": -0.28155
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "USD",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 7240138000,
+   "currency": "USD",
+   "growth": 0.0753,
+   "high": 7827748000,
+   "low": 6847000000,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 6733361750.0
+  },
+  "0q": {
+   "avg": 1797395000,
+   "currency": "USD",
+   "growth": 0.11270001,
+   "high": 1797395000,
+   "low": 1797395000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 1615299340.0
+  },
+  "0y": {
+   "avg": 6733361750,
+   "currency": "USD",
+   "growth": 0.13340001,
+   "high": 6894000000,
+   "low": 6569000000,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 5941092950.0
+  }
+ },
+ "ticker": "TEO",
+ "url": "https://finance.yahoo.com/quote/TEO"
+}

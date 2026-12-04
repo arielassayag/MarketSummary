@@ -1,0 +1,35 @@
+{
+  "captured_at": "2026-12-04 14:32:40.875015+00:00",
+  "cobertura": {
+    "as_of": "2026-12-04",
+    "corte_temporal": {
+      "base_preco": "2026-12-03",
+      "coleta_fim": "2026-12-04T14:27:28.710374+00:00",
+      "coleta_inicio": "2026-12-04T14:21:32.717717+00:00",
+      "conhecimento_ate": "2026-12-04T14:27:28.710374+00:00",
+      "data_modelo": "2026-12-04",
+      "metodo": "base_preco_conhecimento_explicitos"
+    },
+    "manifest_sha256": "c91fff438433981def6f4f69fa57dea73eb0600f4585767aa5cd4666413b8ad3"
+  },
+  "cobertura_metodo": "base_preco_conhecimento_explicitos",
+  "config_hash": "2ddf7d89ac769dea9781ac51fb825fa55931bf19250fa64e2f7447aa91f34ff0",
+  "intraday": true,
+  "intraday_sha256": "0458eb4a5f030b82b24f5a758609aca69f6e9d1e232f452574c018eb6cd417fc",
+  "live": true,
+  "n_quotes": 292,
+  "prepared_at": "2026-12-04 14:32:40.875009+00:00",
+  "previous_session": "2026-12-03",
+  "slow_failures": [
+    "aluguel B3 (parcial): 2026-12-02: Falha de rede em POST https://arquivos.b3.com.br/bdi/table/BTBLoanBalance/2026-12-02/2026-12-02/1/1000: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='arquivos.b3.com.br', port=443): Read timed out. (read timeout=20.0)\")); 2026-12-03: Falha de rede em POST https://arquivos.b3.com.br/bdi/table/BTBLoanBalance/2026-12-03/2026-12-03/1/1000: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='arquivos.b3.com.br', port=443): Read timed out. (read timeout=20.0)\"))"
+  ],
+  "slow_hashes": {
+    "fundamentals.parquet": "719b3369418129b0d5d8abb8c633565951de77e1c766bb81d94063f3c46f4d36",
+    "lending.parquet": "d19a5981412e033636981b9dd5b51e31ed12045c69e99e5902221c616751e2e8",
+    "news.jsonl": "b7cfba4b8db9118b9dc65b95026e87f23ae463196ecef4ede3c587bf0c71010d",
+    "short_interest.parquet": "b5aa0f64b310717f78a7702a1fc7cf9173dc52a9dd7ce551e408bfb97cb69dcc"
+  },
+  "snapshot_hash": "90f8c379070066fe1f4083ddde7242e59379024b18388914d713f2ba0d76fb3d",
+  "store_content_hash": "2e4965eca8c0f2e0f90fd4bcc33435feb553af9e7b3c695dde6495daf55b7fa3",
+  "week": "2026-12-04"
+}

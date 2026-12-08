@@ -1,0 +1,387 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-04",
+    "manifest_sha256": "c91fff438433981def6f4f69fa57dea73eb0600f4585767aa5cd4666413b8ad3",
+    "modelo_as_of": "2026-12-04"
+  },
+  "conviccao": 1,
+  "data": "2026-12-07",
+  "hashes": {
+    "contexto": "01d12f41cacbf1f4bb025abbd601886bc952ad2aaadfd1d836558c32c88f714d",
+    "factbook": "3ac5f21ab8fdb65beeb1b648367bfc1fd918cb608c83a195eead676372aa00fc",
+    "nota_json": "d3e4384b0d2cefde8b6fa6e9beb48ed56ef354db3ad04843b93e0781b243b269"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_INTER",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-10",
+  "published_at": "2026-12-08T01:40:07.116306+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "A compra da participação remanescente em Inter Seguros foi concluída. A captura econômica depende de resultado atribuível e retorno sobre os recursos aplicados; consolidação societária não comprova criação de valor.",
+        "titulo": "Seguros e expansão consomem recursos"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-02-10",
+        "descricao": "Próximo resultado indicado pela cobertura; data ainda sujeita à confirmação no calendário do emissor.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.BR_INTER.proximo_resultado",
+            "nome": "Próxima divulgação de resultado",
+            "valor": "2027-02-10"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Alvo em dólares de US$ 5,67. Crescimento requer capital e resultado atribuível compatíveis; a nota não altera as premissas quantitativas.",
+      "otimista": "Monetização e qualidade de crédito sustentam retorno após perdas. Alvo otimista em dólares de US$ 6,52, condicionado às premissas do modelo.",
+      "pessimista": "Perdas e financiamento absorvem ganhos de escala. Alvo pessimista em dólares de US$ 4,86; não constitui piso de negociação."
+    },
+    "comentario_valuation": "Preço de referência de US$ 4,25 e alvo de US$ 5,67, em dólares. P/L à frente de 5,3x e preço sobre patrimônio de 1,1x exigem retorno compatível com ke de 13,28%. O consenso público de US$ 7,45 não comprova o que está precificado. Probabilidades implícitas indisponíveis impedem inferir assimetria probabilística. O cenário pessimista pode superar o preço de referência sem constituir proteção contra perdas.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Se expansão apoiada em capital subordinado produzir perdas ou retorno insuficiente, o reforço regulatório não sustentará a tese econômica. Esse é o principal teste da visão neutra.",
+        "titulo": "Capacidade de crescer pode não remunerar o acionista"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-04",
+    "dados_simulados": false,
+    "data": "2026-12-07",
+    "ficha": [
+      {
+        "fato": "val.BR_INTER.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 4,25"
+      },
+      {
+        "fato": "val.BR_INTER.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 5,67"
+      },
+      {
+        "fato": "val.BR_INTER.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+33,31%"
+      },
+      {
+        "fato": "val.BR_INTER.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_INTER.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_INTER.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 6,52"
+      },
+      {
+        "fato": "val.BR_INTER.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_INTER.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 4,86"
+      },
+      {
+        "fato": "val.BR_INTER.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_INTER.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,28%"
+      },
+      {
+        "fato": "val.BR_INTER.wacc",
+        "rotulo": "WACC",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_INTER.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.BR_INTER.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+36,97%"
+      },
+      {
+        "fato": "val.BR_INTER.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+12,22%"
+      },
+      {
+        "fato": "val.BR_INTER.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "5,3x"
+      },
+      {
+        "fato": "val.BR_INTER.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,1x"
+      },
+      {
+        "fato": "val.BR_INTER.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 7,45"
+      },
+      {
+        "fato": "val.BR_INTER.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-23,92%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-07",
+        "id": "F1",
+        "instituicao": "SEC — Inter&Co",
+        "publicado_em": "2026-12-03",
+        "tipo": "Regulador",
+        "titulo": "Emissão de letras financeiras subordinadas",
+        "url": "https://www.sec.gov/Archives/edgar/data/1864163/000186416326000095/a20261203-6xkissuanceofs.htm"
+      },
+      {
+        "consultado_em": "2026-12-07",
+        "id": "F2",
+        "instituicao": "Inter&Co",
+        "publicado_em": "2026-11-12",
+        "tipo": "Relações com investidores",
+        "titulo": "Release e apresentação de resultados em inglês",
+        "url": "https://s3.amazonaws.com/sec.irpass.cc/2728/0001864163-26-000089.htm"
+      },
+      {
+        "consultado_em": "2026-12-07",
+        "id": "F3",
+        "instituicao": "Inter&Co",
+        "publicado_em": "2026-11-12",
+        "tipo": "Relações com investidores",
+        "titulo": "Release de resultados em português",
+        "url": "https://filemanager-cdn.mziq.com/published/b4dc0b14-a83a-40a9-9545-d9e4f18ed7af/f169fccc-acd2-44cb-b664-d2e10d58d5c2"
+      },
+      {
+        "consultado_em": "2026-12-07",
+        "id": "F4",
+        "instituicao": "SEC — Inter&Co",
+        "publicado_em": "2026-12-01",
+        "tipo": "Regulador",
+        "titulo": "Conclusão da aquisição da participação remanescente em seguros",
+        "url": "https://www.sec.gov/Archives/edgar/data/1864163/000186416326000093/a6k_closinginsuranceacqu.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Safras maduras confirmam melhora persistente após provisões.",
+      "Retorno incremental da operação de seguros remunera o capital aplicado.",
+      "Nova orientação formal altera as ambições estratégicas."
+    ],
+    "governanca": "O comunicado de 2026-12-01 confirma fechamento da aquisição da participação remanescente em Inter Seguros e Banco Inter como acionista integral. O fechamento não demonstra, isoladamente, sinergia realizada nem retorno sobre o capital aplicado. Banco e holding precisam ser analisados separadamente.",
+    "guidance": "mantido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "Acompanhar margem após perdas, safras maduras, custo de captação, capital principal e retorno da operação de seguros. Revisar a visão se o capital consumido superar a geração recorrente.",
+        "titulo": "Resultado atribuível e capital principal"
+      }
+    ],
+    "issuer_id": "BR_INTER",
+    "lacunas_de_dados": [
+      "Condições integrais de remuneração e absorção de perdas dos instrumentos não reconciliadas.",
+      "Divergência previamente registrada entre versões do excesso de capital da holding segue sem conciliação integral.",
+      "Transcrição pública da teleconferência não recebida nesta consulta.",
+      "Sem reconciliação integral de safras e direitos por classe.",
+      "Calendário futuro do emissor não confirmado; data da cobertura é indicativa.",
+      "Probabilidades implícitas e WACC indisponíveis.",
+      "Sem evidência suficiente para atribuir percepção específica ao mercado."
+    ],
+    "modelo_de_cobertura": "2026-12-04",
+    "negocio": "Inter combina banco digital, crédito, investimentos, seguros e serviços transacionais. Nossa hipótese exige que o relacionamento gere margem recorrente após perdas, incentivos e custo de capital. A diversificação comercial deve ser avaliada junto ao capital consumido por cada atividade.",
+    "nome": "Inter&Co",
+    "o_que_mudou": "Desde a nota de 2026-12-02, a nova evidência é a emissão subordinada anunciada em 2026-12-03. A leitura também incorpora o fechamento da operação de seguros de 2026-12-01. O modelo registra variação de alvo de -4,06%; essa variação não é atribuída mecanicamente à emissão. Mantemos visão neutra e baixa convicção.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ABC",
+        "nome": "Banco ABC Brasil"
+      },
+      {
+        "issuer_id": "BR_B3",
+        "nome": "B3"
+      },
+      {
+        "issuer_id": "BR_BB",
+        "nome": "Banco do Brasil"
+      },
+      {
+        "issuer_id": "BR_BBSEG",
+        "nome": "BB Seguridade"
+      },
+      {
+        "issuer_id": "BR_BRADESCO",
+        "nome": "Banco Bradesco"
+      },
+      {
+        "issuer_id": "BR_BTG",
+        "nome": "BTG Pactual"
+      },
+      {
+        "issuer_id": "BR_CXSEG",
+        "nome": "Caixa Seguridade"
+      },
+      {
+        "issuer_id": "BR_ITAU",
+        "nome": "Itaú Unibanco"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O comunicado de 2026-12-03 distingue instrumentos de capital adicional e de nível subordinado. O reforço melhora a capacidade regulatória de expansão, mas não demonstra geração orgânica de capital principal nem elimina custo de financiamento.",
+        "titulo": "Capital regulatório não equivale a lucro retido"
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.BR_INTER.etr",
+            "nome": "Retorno total esperado em 12 meses",
+            "valor": "+36,97%"
+          },
+          {
+            "fato": "val.BR_INTER.alpha_rel",
+            "nome": "Alpha de valuation relativo aos pares",
+            "valor": "+12,22%"
+          }
+        ],
+        "texto": "O retorno esperado do modelo é +36,97%, com alpha relativo de +12,22%. Mantemos convicção baixa: a vantagem indicada depende de rentabilidade atribuível persistente e do risco assumido no crédito.",
+        "titulo": "Valuation exige persistência do retorno"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O release descreve maior monetização por cliente. Nossa leitura exige persistência após perdas e incentivos; crescimento transacional isolado não demonstra vantagem durável.",
+        "titulo": "Relacionamento com disciplina"
+      }
+    ],
+    "publicada_em": "2026-12-08T01:40:07.116306+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O benefício do Desenrola exige distinguir recuperação de créditos e melhora das novas safras. A recorrência será testada pela margem após perdas nas safras maduras.",
+        "titulo": "Recorrência exige separar renegociações"
+      }
+    ],
+    "resumo": "Visão neutra, com convicção baixa. O modelo aponta alvo de US$ 5,67 e potencial de +33,31%. A emissão subordinada divulgada em 2026-12-03 amplia o capital regulatório, mas não representa geração orgânica de capital principal. O retorno ao acionista depende de safras maduras e disciplina de alocação.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Deterioração das safras maduras pode absorver a monetização adicional."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Capital subordinado sustenta expansão sem assegurar retorno econômico superior ao seu custo."
+      }
+    ],
+    "setor": "Financeiro",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "pos_resultado",
+    "tipo_pt": "Pós-resultado",
+    "titulo": "Inter — reforço subordinado amplia capital regulatório, sem resolver o risco de crédito",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O último resultado confirmado continua sendo o 3T26 divulgado em 2026-11-12. O evento de 2026-12-03 é emissão subordinada, não novo trimestre. O release relata expansão anual de lucro e receitas, com sinais mistos no crédito e benefício de renegociação no custo de risco. As ambições estratégicas foram reafirmadas; guidance mantido refere-se a essas ambições, sem nova garantia anual no comunicado de dezembro.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O resultado do 3T26 combina melhora no atraso inicial com pressão no crédito maduro. A revinculação do consignado precisa produzir melhora persistente após provisões.",
+        "vetor": "Safras de crédito"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A captação subordinada oferece capacidade regulatória adicional. Seu benefício econômico depende do retorno obtido sobre a expansão financiada e das condições contratuais.",
+        "vetor": "Capital e financiamento"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

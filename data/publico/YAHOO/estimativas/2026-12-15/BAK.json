@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 0.5573,
+  "high": 2.0,
+  "low": 0.75,
+  "mean": 1.33,
+  "median": 1.5
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": null,
+   "currency": "USD",
+   "growth": null,
+   "high": null,
+   "low": null,
+   "numberOfAnalysts": null,
+   "yearAgoEps": null
+  },
+  "+1y": {
+   "avg": -1.08271,
+   "currency": "USD",
+   "growth": -3.0556,
+   "high": -0.78542,
+   "low": -1.38,
+   "numberOfAnalysts": 2.0,
+   "yearAgoEps": 0.52672
+  },
+  "0q": {
+   "avg": -0.45807,
+   "currency": "USD",
+   "growth": 0.91410005,
+   "high": -0.45807,
+   "low": -0.45807,
+   "numberOfAnalysts": 1.0,
+   "yearAgoEps": -5.33294
+  },
+  "0y": {
+   "avg": 0.52672,
+   "currency": "USD",
+   "growth": 1.1148,
+   "high": 1.99345,
+   "low": -0.94,
+   "numberOfAnalysts": 2.0,
+   "yearAgoEps": -4.58957
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "BRL",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 80194647450,
+   "currency": "BRL",
+   "growth": 0.0344,
+   "high": 94263089380,
+   "low": 70388422520,
+   "numberOfAnalysts": 7,
+   "yearAgoRevenue": 77525300930.0
+  },
+  "0q": {
+   "avg": 21159014470,
+   "currency": "BRL",
+   "growth": 0.3141,
+   "high": 21455911600,
+   "low": 20862117340,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 16101000000.0
+  },
+  "0y": {
+   "avg": 77525300930,
+   "currency": "BRL",
+   "growth": 0.0963,
+   "high": 80726416600,
+   "low": 72840094680,
+   "numberOfAnalysts": 7,
+   "yearAgoRevenue": 70717000000.0
+  }
+ },
+ "ticker": "BAK",
+ "url": "https://finance.yahoo.com/quote/BAK"
+}

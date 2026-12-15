@@ -1,0 +1,120 @@
+{
+  "kind": "daily_increment",
+  "session_date": "2026-12-10",
+  "created_at": "2026-12-14T22:25:53.333829Z",
+  "base_as_of": "2026-10-02",
+  "base_content_hash": "ec1e53241d99de22f2f6deb06749e9d80b3d43864de3a1d931eb3e94c8d40455",
+  "base_manifest_sha256": "6bf7cc5b57e0a1eb5bd73080fb213eab399c7b04359ae68b2f75dc93a185d263",
+  "prev_manifest_hash": "d5cfc1cb0acb5c28bdd303ff965e48472396d9170b1da293e1702bdadb11b170",
+  "universe_sha256": "a8f28ee5d20395a6e245c50ebb635eb56ada88922c01876351278cb99f5a29db",
+  "files": [
+    {
+      "path": "benchmarks.parquet",
+      "sha256": "512fc0266732482117700d3ab52dc401bf219579a963c1a104d41cd34146d781",
+      "rows": 19,
+      "description": "Benchmarks do pregão"
+    },
+    {
+      "path": "fx.parquet",
+      "sha256": "0ceb92cd95cc6ce0793e8767fc9903ba2a8d40cdfd03b1b5f1a9d83e08e64e82",
+      "rows": 8,
+      "description": "Câmbio do pregão (USD por unidade)"
+    },
+    {
+      "path": "lending.parquet",
+      "sha256": "d1cbfac9d5ac0d14499b2c00210aa5fe0dcd24074f9419e7f2d9f57f96a47c67",
+      "rows": 250,
+      "description": "Aluguel B3/BTC (longo) dos pregões ainda não gravados"
+    },
+    {
+      "path": "prices.parquet",
+      "sha256": "75fabda20190e34a67d79e23336ac6d3a3a9af8269a6e84e8ba1e57c858aa21a",
+      "rows": 281,
+      "description": "Preços do pregão (+ barra anterior da mesma coleta para encadear retorno total)"
+    },
+    {
+      "path": "qa.json",
+      "sha256": "0d7709e863d3c3ce11f00bcb75b0949b18e150286c320c9ae1ec3c3f1f3e1fc4",
+      "rows": null,
+      "description": "QA do incremento: revisões, paridade ADR, mercados fechados"
+    },
+    {
+      "path": "rates.parquet",
+      "sha256": "d393570d283135cfe24c602c6e73671a95104685db2c5dfa413312fca51936ea",
+      "rows": 2,
+      "description": "Taxas do pregão (decimal anual)"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "yahoo_prices",
+      "name": "Yahoo Finance — barras diárias (janela)",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:25:28.317096Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_fx",
+      "name": "Yahoo Finance — câmbio",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:25:29.546358Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_benchmarks",
+      "name": "Yahoo Finance — benchmarks",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:25:38.019376Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "rates",
+      "name": "BCB SGS 432 + Yahoo ^IRX",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:25:38.691285Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "b3_bdi_lending",
+      "name": "B3 BDI — aluguel (BTC)",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:25:53.258356Z",
+      "point_in_time": false,
+      "notes": ""
+    }
+  ],
+  "limitations": [
+    "Revisões de fechamento do Yahoo em datas anteriores NÃO aplicadas (169): ANDINA-B.SN@2026-11-30 (1.0335), BCI.SN@2026-11-30 (1.0259), BSANTANDER.SN@2026-11-30 (1.0004), CENCOMALLS.SN@2026-11-30 (0.9682), CENCOSUD.SN@2026-11-30 (1.0543), CHILE.SN@2026-11-30 (1.0256), CMPC.SN@2026-11-30 (1.0063), COLBUN.SN@2026-11-30 (1.0084), COPEC.SN@2026-11-30 (1.0275), ECL.SN@2026-11-30 (1.0109), ENELAM.SN@2026-11-30 (1.0306), ENELCHILE.SN@2026-11-30 (1.0036), FALABELLA.SN@2026-11-30 (1.0131), ITAUCL.SN@2026-11-30 (1.0177), LTM.SN@2026-11-30 (1.0196), MALLPLAZA.SN@2026-11-30 (1.0324), PARAUCO.SN@2026-11-30 (1.0544), SMFT3.SA@2026-11-30 (0.9836), SQM-B.SN@2026-11-30 (0.9714), AC.M.",
+    "Revisões de volume em datas anteriores NÃO aplicadas: 643.",
+    "Barras tardias (datas anteriores não gravadas) NÃO aplicadas: 6.",
+    "Benchmarks sem barra no pregão: ^MERV.",
+    "QA paridade ADR: SID vs CSNA3.SA desvio -5.7% no pregão (mediana -6.1%; tolerância 3%)."
+  ],
+  "notes": [],
+  "markets_traded": [
+    "AR",
+    "BR",
+    "CL",
+    "CO",
+    "MX",
+    "US"
+  ],
+  "markets_closed": [],
+  "slow_refreshed": [],
+  "lending_dates": [
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "is_synthetic": false,
+  "data_notice": "Dados reais de fontes públicas gratuitas (Yahoo, FINRA, B3/BDI, BCB, Google News); uso de pesquisa — não é feed licenciado.",
+  "manifest_hash": "6fc32a7a26bd89ed45a5b231ab4c13fb498715cb068acb6764a2b7a8abde1be1"
+}

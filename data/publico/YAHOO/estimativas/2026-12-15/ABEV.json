@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 2.63,
+  "high": 4.0,
+  "low": 2.55,
+  "mean": 3.168,
+  "median": 3.03
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.05,
+   "currency": "USD",
+   "growth": 0.0328,
+   "high": 0.05,
+   "low": 0.05,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.04841
+  },
+  "+1y": {
+   "avg": 0.20147,
+   "currency": "USD",
+   "growth": 0.0342,
+   "high": 0.211,
+   "low": 0.18781,
+   "numberOfAnalysts": 6,
+   "yearAgoEps": 0.1948
+  },
+  "0q": {
+   "avg": 0.05467,
+   "currency": "USD",
+   "growth": 0.0128,
+   "high": 0.059,
+   "low": 0.05,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 0.05398
+  },
+  "0y": {
+   "avg": 0.1948,
+   "currency": "USD",
+   "growth": 0.0865,
+   "high": 0.20277,
+   "low": 0.182,
+   "numberOfAnalysts": 6,
+   "yearAgoEps": 0.17929
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 23520970000,
+   "currency": "BRL",
+   "growth": 0.047,
+   "high": 23520970000,
+   "low": 23520970000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 22464500000
+  },
+  "+1y": {
+   "avg": 95079580660,
+   "currency": "BRL",
+   "growth": 0.0545,
+   "high": 99531000000,
+   "low": 92317000000,
+   "numberOfAnalysts": 16,
+   "yearAgoRevenue": 90165838810
+  },
+  "0q": {
+   "avg": 25728423980,
+   "currency": "BRL",
+   "growth": 0.037100002,
+   "high": 26647881060,
+   "low": 25271106000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 24807600000
+  },
+  "0y": {
+   "avg": 90165838810,
+   "currency": "BRL",
+   "growth": 0.0218,
+   "high": 94224000000,
+   "low": 89086000000,
+   "numberOfAnalysts": 17,
+   "yearAgoRevenue": 88242500000
+  }
+ },
+ "ticker": "ABEV",
+ "url": "https://finance.yahoo.com/quote/ABEV"
+}

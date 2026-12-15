@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 4.74,
+  "high": 6.4,
+  "low": 5.9,
+  "mean": 6.11333,
+  "median": 6.045
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.105,
+   "currency": "USD",
+   "growth": 0.1759,
+   "high": 0.105,
+   "low": 0.105,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.08929
+  },
+  "+1y": {
+   "avg": 0.43304,
+   "currency": "USD",
+   "growth": 0.49240002,
+   "high": 0.44507,
+   "low": 0.421,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.29016
+  },
+  "0q": {
+   "avg": 0.071,
+   "currency": "USD",
+   "growth": -0.32619998,
+   "high": 0.071,
+   "low": 0.071,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.10538
+  },
+  "0y": {
+   "avg": 0.29016,
+   "currency": "USD",
+   "growth": -0.1716,
+   "high": 0.31533,
+   "low": 0.265,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.35027
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 7764857200,
+   "currency": "BRL",
+   "growth": 0.2197,
+   "high": 8166000000,
+   "low": 7194419190,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 6366000000
+  },
+  "+1y": {
+   "avg": 30034966360,
+   "currency": "BRL",
+   "growth": 0.1899,
+   "high": 32766293150,
+   "low": 27665100000,
+   "numberOfAnalysts": 13,
+   "yearAgoRevenue": 25241733630
+  },
+  "0q": {
+   "avg": 6278989730,
+   "currency": "BRL",
+   "growth": 0.105100006,
+   "high": 6529000000,
+   "low": 6056000000,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 5682000000
+  },
+  "0y": {
+   "avg": 25241733630,
+   "currency": "BRL",
+   "growth": 0.1363,
+   "high": 26280100000,
+   "low": 23973000000,
+   "numberOfAnalysts": 11,
+   "yearAgoRevenue": 22213000000
+  }
+ },
+ "ticker": "SBS",
+ "url": "https://finance.yahoo.com/quote/SBS"
+}

@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 9.51,
+  "high": 22.0,
+  "low": 9.5,
+  "mean": 13.83333,
+  "median": 13.25
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.28667,
+   "currency": "USD",
+   "growth": -0.34849998,
+   "high": 0.34,
+   "low": 0.24,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 0.44
+  },
+  "+1y": {
+   "avg": 1.65945,
+   "currency": "USD",
+   "growth": 0.0683,
+   "high": 2.09,
+   "low": 1.15,
+   "numberOfAnalysts": 11,
+   "yearAgoEps": 1.55342
+  },
+  "0q": {
+   "avg": 0.465,
+   "currency": "USD",
+   "growth": 0.35650003,
+   "high": 0.53,
+   "low": 0.38,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 0.3428
+  },
+  "0y": {
+   "avg": 1.55342,
+   "currency": "USD",
+   "growth": -0.1479,
+   "high": 1.871,
+   "low": 1.28,
+   "numberOfAnalysts": 12,
+   "yearAgoEps": 1.823
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 8786326130,
+   "currency": "USD",
+   "growth": -0.0509,
+   "high": 9112000000,
+   "low": 8393000000,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 9258000000
+  },
+  "+1y": {
+   "avg": 39816179940,
+   "currency": "USD",
+   "growth": -0.0226,
+   "high": 43222000000,
+   "low": 34731000000,
+   "numberOfAnalysts": 23,
+   "yearAgoRevenue": 40737581410
+  },
+  "0q": {
+   "avg": 10431871940,
+   "currency": "USD",
+   "growth": -0.056799997,
+   "high": 11241000000,
+   "low": 9793333600,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 11060000000
+  },
+  "0y": {
+   "avg": 40737581410,
+   "currency": "USD",
+   "growth": 0.0608,
+   "high": 41806000000,
+   "low": 39360500000,
+   "numberOfAnalysts": 23,
+   "yearAgoRevenue": 38403000000
+  }
+ },
+ "ticker": "VALE",
+ "url": "https://finance.yahoo.com/quote/VALE"
+}

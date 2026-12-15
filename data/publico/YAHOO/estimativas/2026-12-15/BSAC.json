@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 30.65,
+  "high": 40.0,
+  "low": 18.9,
+  "mean": 34.4494,
+  "median": 37.4
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.705,
+   "currency": "USD",
+   "growth": 0.1342,
+   "high": 0.74,
+   "low": 0.67,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.6216
+  },
+  "+1y": {
+   "avg": 2.88966,
+   "currency": "USD",
+   "growth": 0.074200004,
+   "high": 2.99899,
+   "low": 2.76,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 2.69
+  },
+  "0q": {
+   "avg": 0.695,
+   "currency": "USD",
+   "growth": 0.1583,
+   "high": 0.74,
+   "low": 0.65,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.6
+  },
+  "0y": {
+   "avg": 2.69,
+   "currency": "USD",
+   "growth": 0.0847,
+   "high": 2.71,
+   "low": 2.67,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 2.48
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 770770417040,
+   "currency": "CLP",
+   "growth": 0.0563,
+   "high": 809516542930,
+   "low": 732024291140,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 729717000000
+  },
+  "+1y": {
+   "avg": 3293615870540,
+   "currency": "CLP",
+   "growth": 0.041300002,
+   "high": 3438821310660,
+   "low": 3143395860810,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 3162856885460
+  },
+  "0q": {
+   "avg": 783000000000,
+   "currency": "CLP",
+   "growth": 0.103,
+   "high": 783000000000,
+   "low": 783000000000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 709875000000
+  },
+  "0y": {
+   "avg": 3162856885460,
+   "currency": "CLP",
+   "growth": 0.0986,
+   "high": 3302327780300,
+   "low": 3059155574950,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 2878872000000
+  }
+ },
+ "ticker": "BSAC",
+ "url": "https://finance.yahoo.com/quote/BSAC"
+}

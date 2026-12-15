@@ -1,0 +1,124 @@
+{
+  "kind": "daily_increment",
+  "session_date": "2026-12-08",
+  "created_at": "2026-12-10T14:44:37.333547Z",
+  "base_as_of": "2026-10-02",
+  "base_content_hash": "ec1e53241d99de22f2f6deb06749e9d80b3d43864de3a1d931eb3e94c8d40455",
+  "base_manifest_sha256": "6bf7cc5b57e0a1eb5bd73080fb213eab399c7b04359ae68b2f75dc93a185d263",
+  "prev_manifest_hash": "c0347e59bf97435e4fdeb550bd6ae8124351a8ecce73a4738faddf34e43da716",
+  "universe_sha256": "a8f28ee5d20395a6e245c50ebb635eb56ada88922c01876351278cb99f5a29db",
+  "files": [
+    {
+      "path": "benchmarks.parquet",
+      "sha256": "437a1f0046fc8f7a653f628abf0a05affd65a5c801f361943648e4142b588b46",
+      "rows": 19,
+      "description": "Benchmarks do pregão"
+    },
+    {
+      "path": "fx.parquet",
+      "sha256": "955dbd57897b09d944d899ac87b02c115b9d5d0278b7d49bd6faf1b453ef1de6",
+      "rows": 8,
+      "description": "Câmbio do pregão (USD por unidade)"
+    },
+    {
+      "path": "lending.parquet",
+      "sha256": "91cf4589fa74eb5bcebdb5a2cd6245be0bb62aebd298daef5b465749f50e8c0b",
+      "rows": 125,
+      "description": "Aluguel B3/BTC (longo) dos pregões ainda não gravados"
+    },
+    {
+      "path": "prices.parquet",
+      "sha256": "0ba5cbf62d2d4546b745537901d17823b98339617a18d1aa08fbdf5c480ad995",
+      "rows": 249,
+      "description": "Preços do pregão (+ barra anterior da mesma coleta para encadear retorno total)"
+    },
+    {
+      "path": "qa.json",
+      "sha256": "332c9d20c97d10e0dc0f72e50e63510ca6d92f666f363ed82bde164055bd5cb8",
+      "rows": null,
+      "description": "QA do incremento: revisões, paridade ADR, mercados fechados"
+    },
+    {
+      "path": "rates.parquet",
+      "sha256": "28ac718d1606618b8fdb053b75e94eea64660220c7bc85748620ce90d77e9c97",
+      "rows": 2,
+      "description": "Taxas do pregão (decimal anual)"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "yahoo_prices",
+      "name": "Yahoo Finance — barras diárias (janela)",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-10T14:44:18.837040Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_fx",
+      "name": "Yahoo Finance — câmbio",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-10T14:44:21.050227Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_benchmarks",
+      "name": "Yahoo Finance — benchmarks",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-10T14:44:29.740814Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "rates",
+      "name": "BCB SGS 432 + Yahoo ^IRX",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-10T14:44:31.787597Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "b3_bdi_lending",
+      "name": "B3 BDI — aluguel (BTC)",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-10T14:44:37.137552Z",
+      "point_in_time": false,
+      "notes": ""
+    }
+  ],
+  "limitations": [
+    "Barras sintéticas do Yahoo (volume 0) em mercados fechados pelo calendário oficial descartadas: CO (9).",
+    "Revisões de fechamento do Yahoo em datas anteriores NÃO aplicadas (169): ANDINA-B.SN@2026-11-30 (1.0335), BCI.SN@2026-11-30 (1.0259), BSANTANDER.SN@2026-11-30 (1.0004), CENCOMALLS.SN@2026-11-30 (0.9682), CENCOSUD.SN@2026-11-30 (1.0543), CHILE.SN@2026-11-30 (1.0256), CMPC.SN@2026-11-30 (1.0063), COLBUN.SN@2026-11-30 (1.0084), COPEC.SN@2026-11-30 (1.0275), ECL.SN@2026-11-30 (1.0109), ENELAM.SN@2026-11-30 (1.0306), ENELCHILE.SN@2026-11-30 (1.0036), FALABELLA.SN@2026-11-30 (1.0131), ITAUCL.SN@2026-11-30 (1.0177), LTM.SN@2026-11-30 (1.0196), MALLPLAZA.SN@2026-11-30 (1.0324), PARAUCO.SN@2026-11-30 (1.0544), SMFT3.SA@2026-11-30 (0.9836), SQM-B.SN@2026-11-30 (0.9714), AC.M.",
+    "Revisões de volume em datas anteriores NÃO aplicadas: 643.",
+    "Barras tardias (datas anteriores não gravadas) NÃO aplicadas: 6.",
+    "Benchmarks sem barra no pregão: ^MERV.",
+    "QA paridade ADR: SID vs CSNA3.SA desvio -6.9% no pregão (mediana -6.1%; tolerância 3%)."
+  ],
+  "notes": [
+    "barras_de_feriado_descartadas: CO(9)",
+    "mercados_fechados: AR,CL,CO"
+  ],
+  "markets_traded": [
+    "BR",
+    "MX",
+    "US"
+  ],
+  "markets_closed": [
+    "AR",
+    "CL",
+    "CO"
+  ],
+  "slow_refreshed": [],
+  "lending_dates": [
+    "2026-12-08"
+  ],
+  "is_synthetic": false,
+  "data_notice": "Dados reais de fontes públicas gratuitas (Yahoo, FINRA, B3/BDI, BCB, Google News); uso de pesquisa — não é feed licenciado.",
+  "manifest_hash": "d155da523d1e64c5a4f437598270f0d850357f4594588a4b097b3b1ae8ab8787"
+}

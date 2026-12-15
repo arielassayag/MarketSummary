@@ -1,0 +1,110 @@
+{
+  "kind": "daily_increment",
+  "session_date": "2026-12-09",
+  "created_at": "2026-12-14T22:24:02.678717Z",
+  "base_as_of": "2026-10-02",
+  "base_content_hash": "ec1e53241d99de22f2f6deb06749e9d80b3d43864de3a1d931eb3e94c8d40455",
+  "base_manifest_sha256": "6bf7cc5b57e0a1eb5bd73080fb213eab399c7b04359ae68b2f75dc93a185d263",
+  "prev_manifest_hash": "d155da523d1e64c5a4f437598270f0d850357f4594588a4b097b3b1ae8ab8787",
+  "universe_sha256": "a8f28ee5d20395a6e245c50ebb635eb56ada88922c01876351278cb99f5a29db",
+  "files": [
+    {
+      "path": "benchmarks.parquet",
+      "sha256": "9091acb3a06c2ecf4e2699aeb2fd4d5434ec2e09202bf8f9feeab35159666959",
+      "rows": 19,
+      "description": "Benchmarks do pregão"
+    },
+    {
+      "path": "fx.parquet",
+      "sha256": "def1a685af1cfdabb887bcede68d6f5c073381b36dc612b6e2f2bc1e213aceb5",
+      "rows": 8,
+      "description": "Câmbio do pregão (USD por unidade)"
+    },
+    {
+      "path": "lending.parquet",
+      "sha256": "7419959a19f068c34344de8024d1c88acd1b9617878911b18e24141e78ffa129",
+      "rows": 0,
+      "description": "Aluguel B3/BTC (longo) dos pregões ainda não gravados"
+    },
+    {
+      "path": "prices.parquet",
+      "sha256": "9df7116acd0d489956ee8873554202d2d6ccfb3292beab97bd06c5d5a7dc2972",
+      "rows": 281,
+      "description": "Preços do pregão (+ barra anterior da mesma coleta para encadear retorno total)"
+    },
+    {
+      "path": "qa.json",
+      "sha256": "3b786b41d816f73fb0b85f08a2658980682e4f6fccae87ccb53d58be1a53ebd7",
+      "rows": null,
+      "description": "QA do incremento: revisões, paridade ADR, mercados fechados"
+    },
+    {
+      "path": "rates.parquet",
+      "sha256": "e696001264e7f52f6f1e4d0975bd9b5803e48f45c072c4ca9b49533aa3a3ee85",
+      "rows": 2,
+      "description": "Taxas do pregão (decimal anual)"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "yahoo_prices",
+      "name": "Yahoo Finance — barras diárias (janela)",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:23:09.040516Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_fx",
+      "name": "Yahoo Finance — câmbio",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:23:09.983472Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "yahoo_benchmarks",
+      "name": "Yahoo Finance — benchmarks",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:23:18.773395Z",
+      "point_in_time": true,
+      "notes": ""
+    },
+    {
+      "source_id": "rates",
+      "name": "BCB SGS 432 + Yahoo ^IRX",
+      "url": "",
+      "fields": [],
+      "retrieved_at": "2026-12-14T22:23:19.640927Z",
+      "point_in_time": true,
+      "notes": ""
+    }
+  ],
+  "limitations": [
+    "Revisões de fechamento do Yahoo em datas anteriores NÃO aplicadas (169): ANDINA-B.SN@2026-11-30 (1.0335), BCI.SN@2026-11-30 (1.0259), BSANTANDER.SN@2026-11-30 (1.0004), CENCOMALLS.SN@2026-11-30 (0.9682), CENCOSUD.SN@2026-11-30 (1.0543), CHILE.SN@2026-11-30 (1.0256), CMPC.SN@2026-11-30 (1.0063), COLBUN.SN@2026-11-30 (1.0084), COPEC.SN@2026-11-30 (1.0275), ECL.SN@2026-11-30 (1.0109), ENELAM.SN@2026-11-30 (1.0306), ENELCHILE.SN@2026-11-30 (1.0036), FALABELLA.SN@2026-11-30 (1.0131), ITAUCL.SN@2026-11-30 (1.0177), LTM.SN@2026-11-30 (1.0196), MALLPLAZA.SN@2026-11-30 (1.0324), PARAUCO.SN@2026-11-30 (1.0544), SMFT3.SA@2026-11-30 (0.9836), SQM-B.SN@2026-11-30 (0.9714), AC.M.",
+    "Revisões de volume em datas anteriores NÃO aplicadas: 643.",
+    "Barras tardias (datas anteriores não gravadas) NÃO aplicadas: 6.",
+    "Benchmarks sem barra no pregão: ^MERV.",
+    "Aluguel B3 indisponível: RuntimeError('Fonte de aluguel B3 (BDI) indisponível: 2026-12-09: Falha de rede em POST https://arquivos.b3.com.br/bdi/table/BTBLendingOpenPosition/2026-12-09/2026-12-09/3/1000: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host=\\'arquivos.b3.com.br\\', port=443): Read timed out. (read timeout=20.0)\"))').",
+    "QA paridade ADR: BAK vs BRKM5.SA desvio +4.0% no pregão (mediana +3.4%; tolerância 3%).",
+    "QA paridade ADR: SID vs CSNA3.SA desvio -2.4% no pregão (mediana -6.1%; tolerância 3%)."
+  ],
+  "notes": [],
+  "markets_traded": [
+    "AR",
+    "BR",
+    "CL",
+    "CO",
+    "MX",
+    "US"
+  ],
+  "markets_closed": [],
+  "slow_refreshed": [],
+  "lending_dates": [],
+  "is_synthetic": false,
+  "data_notice": "Dados reais de fontes públicas gratuitas (Yahoo, FINRA, B3/BDI, BCB, Google News); uso de pesquisa — não é feed licenciado.",
+  "manifest_hash": "d5cfc1cb0acb5c28bdd303ff965e48472396d9170b1da293e1702bdadb11b170"
+}

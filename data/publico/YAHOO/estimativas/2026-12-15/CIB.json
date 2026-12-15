@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 78.33,
+  "high": 125.0,
+  "low": 28.6,
+  "mean": 89.43567,
+  "median": 90.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 2.95304,
+   "currency": "USD",
+   "growth": 0.7578,
+   "high": 3.03608,
+   "low": 2.87,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 1.68
+  },
+  "+1y": {
+   "avg": 11.32368,
+   "currency": "USD",
+   "growth": 0.1319,
+   "high": 12.19,
+   "low": 9.80266,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 10.00444
+  },
+  "0q": {
+   "avg": 2.71908,
+   "currency": "USD",
+   "growth": 0.5362,
+   "high": 2.93977,
+   "low": 2.35748,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 1.77
+  },
+  "0y": {
+   "avg": 10.00444,
+   "currency": "USD",
+   "growth": 0.24280001,
+   "high": 11.00828,
+   "low": 9.09946,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 8.05
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 7956541152210,
+   "currency": "COP",
+   "growth": 0.0917,
+   "high": 7956541152210,
+   "low": 7956541152210,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 7288229000000
+  },
+  "+1y": {
+   "avg": 34664145703879,
+   "currency": "COP",
+   "growth": 0.0911,
+   "high": 36139295000000,
+   "low": 33502080520740,
+   "numberOfAnalysts": 7,
+   "yearAgoRevenue": 31770131348870
+  },
+  "0q": {
+   "avg": 8373000000000,
+   "currency": "COP",
+   "growth": 0.0617,
+   "high": 8373000000000,
+   "low": 8373000000000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 7886760000000
+  },
+  "0y": {
+   "avg": 31770131348870,
+   "currency": "COP",
+   "growth": 0.0718,
+   "high": 32716248000000,
+   "low": 29999548262350,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 29642280000000
+  }
+ },
+ "ticker": "CIB",
+ "url": "https://finance.yahoo.com/quote/CIB"
+}

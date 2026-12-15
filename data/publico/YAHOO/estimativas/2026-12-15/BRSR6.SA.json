@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 11.05,
+  "high": 18.1,
+  "low": 10.0,
+  "mean": 14.35,
+  "median": 14.5
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.62217,
+   "currency": "BRL",
+   "growth": 0.1522,
+   "high": 0.62217,
+   "low": 0.62217,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.54
+  },
+  "+1y": {
+   "avg": 2.96994,
+   "currency": "BRL",
+   "growth": 0.2595,
+   "high": 3.34779,
+   "low": 2.50509,
+   "numberOfAnalysts": 5,
+   "yearAgoEps": 2.35809
+  },
+  "0q": {
+   "avg": 0.54283,
+   "currency": "BRL",
+   "growth": -0.6916,
+   "high": 0.54283,
+   "low": 0.54283,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 1.76
+  },
+  "0y": {
+   "avg": 2.35809,
+   "currency": "BRL",
+   "growth": -0.4372,
+   "high": 2.45,
+   "low": 2.26618,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 4.19
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "BRL",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 10225384290,
+   "currency": "BRL",
+   "growth": 0.0254,
+   "high": 10843000000,
+   "low": 9800000000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 9972000000.0
+  },
+  "0q": {
+   "avg": 2426469660,
+   "currency": "BRL",
+   "growth": 0.1767,
+   "high": 2508939330,
+   "low": 2344000000,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 2062042000.0
+  },
+  "0y": {
+   "avg": 9972000000,
+   "currency": "BRL",
+   "growth": 0.171,
+   "high": 9972000000,
+   "low": 9972000000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 8515755999.0
+  }
+ },
+ "ticker": "BRSR6.SA",
+ "url": "https://finance.yahoo.com/quote/BRSR6.SA"
+}

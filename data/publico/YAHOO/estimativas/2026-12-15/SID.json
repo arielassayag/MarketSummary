@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 0.4382,
+  "high": 1.5,
+  "low": 0.45,
+  "mean": 0.87,
+  "median": 0.66
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": null,
+   "currency": "USD",
+   "growth": null,
+   "high": null,
+   "low": null,
+   "numberOfAnalysts": null,
+   "yearAgoEps": null
+  },
+  "+1y": {
+   "avg": -0.0545,
+   "currency": "USD",
+   "growth": 0.9156,
+   "high": 0.119,
+   "low": -0.228,
+   "numberOfAnalysts": 2.0,
+   "yearAgoEps": -0.646
+  },
+  "0q": {
+   "avg": -0.636,
+   "currency": "USD",
+   "growth": -3.0709,
+   "high": -0.636,
+   "low": -0.636,
+   "numberOfAnalysts": 1.0,
+   "yearAgoEps": -0.15623
+  },
+  "0y": {
+   "avg": -0.646,
+   "currency": "USD",
+   "growth": -1.2304,
+   "high": -0.646,
+   "low": -0.646,
+   "numberOfAnalysts": 1.0,
+   "yearAgoEps": -0.28963
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 10034819000,
+   "currency": "BRL",
+   "growth": -0.0537,
+   "high": 10034819000,
+   "low": 10034819000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 10603772000
+  },
+  "+1y": {
+   "avg": 41795168640,
+   "currency": "BRL",
+   "growth": -0.0167,
+   "high": 49259398610,
+   "low": 32535000000,
+   "numberOfAnalysts": 10,
+   "yearAgoRevenue": 42502846570
+  },
+  "0q": {
+   "avg": 10276942220,
+   "currency": "BRL",
+   "growth": -0.0988,
+   "high": 10711672310,
+   "low": 9842212140,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 11403163000
+  },
+  "0y": {
+   "avg": 42502846570,
+   "currency": "BRL",
+   "growth": -0.0512,
+   "high": 43107413310,
+   "low": 41740000000,
+   "numberOfAnalysts": 7,
+   "yearAgoRevenue": 44797946000
+  }
+ },
+ "ticker": "SID",
+ "url": "https://finance.yahoo.com/quote/SID"
+}

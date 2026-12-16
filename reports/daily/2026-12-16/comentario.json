@@ -1,0 +1,16 @@
+{
+ "mind":"codex",
+ "headline":"CDP avança {{fact:day.ret}}; exposição líquida exige atenção",
+ "paragraphs":[
+ "A carteira simulada encerrou 16/12/2026 com retorno de {{fact:day.ret}}, resultado de {{fact:day.pnl_usd}} e patrimônio de {{fact:nav}}. O acumulado desde o início alcançou {{fact:itd.ret}} e o mês registrou {{fact:mtd.ret}}. O ganho veio principalmente da parcela específica, com {{fact:attr.specific}}, enquanto os fatores contribuíram {{fact:attr.factor}}; essa decomposição não estabelece causalidade econômica por emissor.",
+ "O lado comprado contribuiu {{fact:attr.long}}, parcialmente compensado pelo vendido, com {{fact:attr.short}}. Tenda, Endeavour Silver e Usiminas adicionaram, respectivamente, {{fact:top.contrib.1.contrib}}, {{fact:top.contrib.2.contrib}} e {{fact:top.contrib.3.contrib}}. Liberty Latin America, Brava e Banco do Brasil retiraram {{fact:top.detract.1.contrib}}, {{fact:top.detract.2.contrib}} e {{fact:top.detract.3.contrib}}. Brasil e México contribuíram {{fact:attr.country.BR}} e {{fact:attr.country.MX}}, enquanto a Argentina respondeu por {{fact:attr.country.AR}}.",
+ "As referências de mercado mostraram direções distintas: o Ibovespa avançou {{fact:mkt.BVSP.ret_1d}} em reais, enquanto o índice mexicano recuou {{fact:mkt.MXX.ret_1d}} em pesos mexicanos. Entre as referências em dólares, o SPY ganhou {{fact:mkt.SPY.ret_1d}} e o EWW recuou {{fact:mkt.EWW.ret_1d}}. O futuro de Brent variou {{fact:mkt.BZ_F.ret_1d}}. Esses movimentos contextualizam a sessão, sem atribuir a notícias não verificadas as variações das posições.",
+ "A vol ex-ante ficou em {{fact:risk.ex_ante_vol}}, dentro da banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}} e exposição bruta de {{fact:risk.gross}}. A exposição líquida de {{fact:risk.net}} foi sinalizada fora do limite de neutralidade do mandato. O VaR diário foi de {{fact:risk.var_1d}} e o drawdown corrente de {{fact:dd.current}}. A ausência do Merval e as divergências de paridade de Braskem e CSN limitam a leitura comparativa dos dados."
+ ],
+ "risk_flags":[
+ "Exposição líquida de {{fact:risk.net}} sinalizada fora do limite do mandato.",
+ "Merval sem observação no pregão; ausência não equivale a retorno nulo.",
+ "Divergências de paridade entre ADRs e ações locais de Braskem e CSN preservadas como limitações de dados.",
+ "Atribuição fatorial estimada por regressão; fundamentos e universo não são point-in-time."
+ ]
+}

@@ -174,6 +174,11 @@ registro diário encadeado por hash. Leia `status` na saída:
 
    Confirme `comentario_da_mente: true`; com `false`, relate os `apontamentos_comentario`.
 
+**Vínculo obrigatório na redação e na validação do passo 3.** Nos destaques por emissor,
+use o fato de nome imediatamente antes do valor correspondente, por exemplo
+`{{fact:top.detract.1.name}} retirou {{fact:top.detract.1.contrib}}`. Repita o nome para
+cada valor e confira a identificação na tabela. Não deduza nomes pelos códigos.
+
 ## 4. Publicações pendentes
 
 Para cada data de `publicacoes_pendentes` ainda não tratada: com `comentario_escrito: false`,

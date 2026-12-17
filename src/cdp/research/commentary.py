@@ -33,7 +33,12 @@ from .. import SIMULATED_DATA_NOTICE
 from ..config import FundConfig
 from ..contracts import DailyRecord, Fact, FactBook, NewsItem
 from .factbook import NA_TEXT, benchmark_unit, format_value, level_returns
-from .guardrails import is_injection_flagged, render_placeholders, sanitize_untrusted
+from .guardrails import (
+    PLACEHOLDER_RE,
+    is_injection_flagged,
+    render_placeholders,
+    sanitize_untrusted,
+)
 from .pm_agent import (
     API_MIND,
     DEMO_MIND,
@@ -53,7 +58,7 @@ from .prompts import ESTILO_REGRAS, format_news_block
 from .providers.base import LLMProvider, LLMResult, error_result
 from .providers.cache import LLMCallLedger
 
-COMMENTARY_PROMPT_VERSION = "cdp-comentario-2026-10-06.1"
+COMMENTARY_PROMPT_VERSION = "cdp-comentario-2026-12-16.1"
 COMMENTARY_TASK = "commentary"
 COMMENTARY_ROLE = "commentary"
 FACTS_MD = "facts.md"
@@ -72,6 +77,9 @@ FUND_TZ = ZoneInfo(FundConfig().fund.timezone)
 COMMENTARY_RULES: tuple[str, ...] = (
     "Números apenas como {{fact:<fact_id>}} copiados da lista de FATOS do dia; datas e anos são "
     "permitidos; percentuais, valores e contagens com algarismos (ou por extenso) não são.",
+    "No ranking diário, escreva o nome pelo fato .name imediatamente antes de cada .contrib "
+    "ou .pnl do mesmo emissor e posição. Exemplo: {{fact:top.detract.1.name}} retirou "
+    "{{fact:top.detract.1.contrib}}. Não deduza o nome pelo ticker.",
     "Tom sóbrio e institucional, em pt-BR; sem promessas, sem recomendações a terceiros, sem "
     "adjetivos promocionais.",
     "Explique o dia pela atribuição calculada (fatorial × específica, long × short, país, setor, "
@@ -83,6 +91,12 @@ COMMENTARY_RULES: tuple[str, ...] = (
     *ESTILO_REGRAS,
 )
 
+# Somente conectores, sem nova oração ou outro emissor entre nome e valor.
+_LIGACAO_EMISSOR = re.compile(
+    r"\s*[,:(–—-]?\s*(?:com|retirou|tirou|somou|acrescentou|adicionou|contribuiu(?: com)?|"
+    r"gerou|representou|respondeu por|subtraiu|reduziu|custou|pesou|teve impacto de)?\s*",
+    re.IGNORECASE,
+)
 _SLUG_RE = re.compile(r"[^\w.\-:]+")
 _COMPONENT_NAMES = ("factor", "specific", "equity", "costs", "borrow", "financing")
 _COMPONENT_PT = {"factor": "fatorial", "specific": "específica", "equity": "ações",
@@ -525,6 +539,20 @@ def verify_commentary(out: DailyCommentaryOutput, fb: FactBook,
     issues: list[str] = []
     for path, text in commentary_texts(out):
         issues += text_problems(path, text, fb, terms)
+        # O par precisa ser local. Uma lista de nomes em outro trecho não autentica a ordem.
+        previous = None
+        for match in PLACEHOLDER_RE.finditer(text):
+            fid = match.group(1)
+            if re.fullmatch(r"top\.(contrib|detract)\.\d+\.(contrib|pnl)", fid):
+                name_id = fid.rsplit(".", 1)[0] + ".name"
+                name, value = fb.facts.get(name_id), fb.facts.get(fid)
+                if (previous is None or previous.group(1) != name_id
+                        or not _LIGACAO_EMISSOR.fullmatch(text[previous.end():match.start()])
+                        or name is None or value is None
+                        or not name.issuer_id or name.issuer_id != value.issuer_id):
+                    issues.append(f"{path}: use {{{{fact:{name_id}}}}} do mesmo emissor "
+                                  f"antes de {{{{fact:{fid}}}}}, unidos por ‘com’ ou parênteses")
+            previous = match
     return issues
 
 

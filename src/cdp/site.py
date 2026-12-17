@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import hashlib
 import html
 import io
@@ -32,6 +33,7 @@ import re
 import shutil
 import sys
 import tempfile
+import zlib
 from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from datetime import UTC, date, datetime
@@ -165,6 +167,41 @@ def _gravar(path: Path, texto: str | bytes) -> None:
         path.write_text(texto, encoding="utf-8", newline="\n")
 
 
+def _descompactar(p: Path) -> bytes:
+    with gzip.open(p, "rb") as arq:
+        dados = arq.read(MAX_ARQUIVO + 1)
+    if len(dados) > MAX_ARQUIVO:
+        raise ValueError("anexo descompactado excede o limite")
+    return dados
+
+
+def _compactavel(nome: str) -> bool:
+    return nome.endswith(".json") and (
+        nome.startswith(("dados/livro/track_record/risco_diario/", "dados/livro/net_moc/"))
+        or nome.startswith("dados/livro/cobertura/notas/") and nome.endswith("/contexto.json")
+    )
+
+
+def _copiar_dado(origem: Path, arquivo: Arquivo, saida: Path) -> None:
+    """Preserva os bytes dos anexos volumosos e deixa o registro diário em JSON direto."""
+    nome = arquivo.destino
+    comprimir = _compactavel(nome)
+    if comprimir:
+        arquivo.destino += ".gz"
+        arquivo.descricao += " (JSON compactado sem perda)"
+    destino = saida / arquivo.destino
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    if comprimir:
+        original = origem.read_bytes()
+        destino.write_bytes(gzip.compress(original, compresslevel=6, mtime=0))
+        if _descompactar(destino) != original:
+            raise ErroSite(f"Cópia compactada divergente de {nome}")
+    else:
+        shutil.copyfile(origem, destino)
+    arquivo.bytes_ = destino.stat().st_size
+    arquivo.sha256 = sha256_arquivo(destino)
+
+
 def _tamanho(n: int) -> str:
     if n < 1024:
         return f"{n} B"
@@ -276,8 +313,9 @@ class Arquivo:
 
 
 GRUPOS = (
-    ("carteira", "Carteira decidida mais recente", "A carteira decidida mais recente, com ordens, tese e "
-                                      "decisão."),
+    ("carteira", "Carteira decidida mais recente",
+     "As ordens e a tese refletem a decisão, sujeita à efetivação no leilão. "
+     "Consulte o último registro diário para saber quais posições estão em vigor."),
     ("livro", "Livro do fundo", "Decisões semanais, propostas otimizadas, pesquisa estruturada e "
                                 "teses de investimento, semana a semana."),
     ("registro", "Registro diário", "Valor da cota, retorno, risco e atribuição de cada pregão, "
@@ -863,6 +901,36 @@ def texto_integridade(verificacao: Mapping[str, Any], n_eventos: int | None) -> 
     return "Integridade não verificada nesta publicação"
 
 
+# Notas de leitura, fora dos relatórios imutáveis. Uma edição diferente, mesmo com
+# o mesmo caminho, nunca recebe por engano um aviso de uma versão anterior.
+_NOTAS_DE_LEITURA = (
+    ("semanal/2026-12-04", "713503992e7a5c1f084c721dceaa726f75ed1429fea78d6cc8ac9f6f4b1d430b",
+     "No semanal de 04/12/2026, a decisão caducou porque a exposição líquida após custos "
+     "excedeu o limite. A menção ao bloqueio de risco no texto automático é incorreta. "
+     "A carteira anterior foi mantida."),
+    ("daily/2026-12-16", "6cb451314bdbe86642c45474a4f5749e7efb0348d238f379fa997ae9892085f2",
+     "No diário de 16/12/2026, o primeiro detrator foi Lithium Argentina (LAR). "
+     "O comentário o identificou por engano como Liberty Latin America (LILAK). "
+     "A tabela de atribuição está correta."),
+)
+
+
+def _notas_de_leitura(arquivos: list[Arquivo], guia: str) -> str:
+    edicoes = {(a.destino, a.sha256) for a in arquivos}
+    avisos = []
+    for pasta, digest, texto in _NOTAS_DE_LEITURA:
+        rel = f"relatorios/{pasta}/relatorio.html"
+        if (f"dados/{rel}", digest) in edicoes:
+            avisos.append(f'<li>{esc(texto)} <a href="{rel}">Relatório original</a></li>')
+    if not avisos:
+        return ""
+    return ('<section class="bloco" aria-labelledby="notas-leitura">'
+            '<h2 id="notas-leitura">Notas de leitura dos relatórios</h2>'
+            f'<ul>{"".join(avisos)}</ul>'
+            f'<p><a href="{guia}/REVISAO_OPERACIONAL_2026-12-16.md">Conferência do histórico</a>'
+            ' · Os arquivos originais e os resultados permanecem preservados.</p></section>')
+
+
 def pagina_dados(cfg: Mapping[str, Any], arquivos: list[Arquivo], *, commit: str | None,
                  agora: datetime, demo: bool, indexar: bool, verificacao: Mapping[str, Any],
                  tem_og: bool, n_eventos: int | None = None) -> str:
@@ -922,6 +990,7 @@ mandato e a trilha de auditoria encadeada —, cada um com o seu código de veri
 </div>
 </section>
 <hr class="regua">
+{"" if demo else _notas_de_leitura(arquivos, guia)}
 <section class="bloco" aria-labelledby="como">
 <h2 id="como">Como conferir</h2>
 <p>Qualquer pessoa pode refazer o caminho: obter a mesma versão, conferir cada arquivo e
@@ -1103,11 +1172,7 @@ def construir(rt: Any, op: Opcoes) -> dict[str, Any]:
         for origem, a in pares:
             if origem.stat().st_size > MAX_ARQUIVO:
                 continue  # grande demais para o Pages: fica só no repositório
-            destino = saida / a.destino
-            destino.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(origem, destino)
-            a.bytes_ = destino.stat().st_size
-            a.sha256 = sha256_arquivo(destino)
+            _copiar_dado(origem, a, saida)
             arquivos.append(a)
         auditoria = {"versao_do_repositorio": commit, "publicado_em": agora.isoformat(),
                      "verificacao": verificacao, "arquivos": len(arquivos),
@@ -1265,6 +1330,8 @@ def datapackage(cfg: Mapping[str, Any], arquivos: list[Arquivo], saida: Path, *,
             r["sources"] = [{"title": "Repositório público",
                              "path": f"https://github.com/{cfg['repositorio']}/blob/"
                                      f"{commit or 'main'}/{a.origem}"}]
+        if ext == ".gz" and _compactavel(a.destino[:-3]):
+            r["sha256_original"] = sha256_bytes(_descompactar(saida / a.destino))
         if ext == ".csv":
             try:
                 esquema = _esquema_csv((saida / a.destino).read_text(encoding="utf-8"))
@@ -1401,8 +1468,48 @@ def _urls_de_terceiros(saida: Path) -> list[str]:
     return sorted(urls, key=len, reverse=True)
 
 
+_FIM_URL = re.compile(r"(?=$|[\s\"'<>{}\[\]),])")
+_BLOCO_URL = re.compile(r"https?://[^\s\"'<>]*")
+
+
+def _retirar_urls_literais(texto: str, urls: Iterable[str]) -> str:
+    for url in urls:
+        if url in texto:
+            texto = re.sub(re.escape(url) + _FIM_URL.pattern, "", texto)
+    return texto
+
+
+class _IndiceURLs:
+    """Uma varredura por texto, com os mesmos limites e a mesma ordem de substituição.
+
+    Espaço, aspas e sinais < > nunca fazem parte de uma URL aceita por safe_url.
+    Vírgulas e colchetes podem ser parte do endereço ou pontuação da prosa, por
+    isso o prefixo até o primeiro delimitador só seleciona candidatos.
+    """
+
+    def __init__(self, urls: Iterable[str]):
+        self.urls = tuple(urls)
+        self.por_inicio: dict[str, list[str]] = {}
+        for url in self.urls:
+            self.por_inicio.setdefault(_FIM_URL.split(url, 1)[0], []).append(url)
+
+    def _retirar(self, m: re.Match[str]) -> str:
+        bloco = m.group()
+        if "https://" in bloco[1:] or "http://" in bloco[1:]:
+            # Endereços aninhados podem se sobrepor. A regra literal só precisa
+            # examinar o bloco em que isso acontece.
+            return _retirar_urls_literais(bloco, self.urls)
+        for url in self.por_inicio.get(_FIM_URL.split(bloco, 1)[0], ()):
+            if bloco.startswith(url) and _FIM_URL.match(bloco, len(url)):
+                return bloco[len(url):]
+        return bloco
+
+    def retirar(self, texto: str) -> str:
+        return _BLOCO_URL.sub(self._retirar, texto) if self.urls else texto
+
+
 def termos_vedados(texto: str, vedados: re.Pattern[str], terceiros: Iterable[str] = (),
-                   *, so_terceiros: bool = False, urls_terceiros: Iterable[str] = ()
+                   *, so_terceiros: bool = False, urls_terceiros: Iterable[str] | _IndiceURLs = ()
                    ) -> str | None:
     """Primeiro termo vedado no texto da casa (``None`` se não houver). ``terceiros``: citações
     de manchetes (ver :func:`_citacoes_de_terceiros`), descontadas antes da busca;
@@ -1411,11 +1518,8 @@ def termos_vedados(texto: str, vedados: re.Pattern[str], terceiros: Iterable[str
     if so_terceiros:
         return None
     texto = _sem_escapes(texto)
-    for url in urls_terceiros:
-        if url not in texto:
-            continue  # Um endereço ausente não precisa de varredura por expressão regular.
-        # O limite impede isentar outro endereço cujo início coincida com o da notícia.
-        texto = re.sub(re.escape(url) + r"(?=$|[\s\"'<>{}\[\]),])", "", texto)
+    texto = (urls_terceiros.retirar(texto) if isinstance(urls_terceiros, _IndiceURLs)
+             else _retirar_urls_literais(texto, urls_terceiros))
     terceiros = tuple(terceiros)
     folga = 4 * CONTEXTO_TERCEIROS  # escapes de HTML/JSON alongam o texto bruto
     for m in vedados.finditer(texto):
@@ -1482,12 +1586,15 @@ def conferir(saida: Path | str) -> list[str]:
         if not (saida / rel).is_file() or sha256_arquivo(saida / rel) != h:
             out.append(f"SHA256SUMS não confere: {rel}")
     pkg = json.loads((saida / "dados/datapackage.json").read_text(encoding="utf-8"))
+    originais = {}
     for r in pkg.get("resources") or []:
         p = saida / "dados" / r["path"]
         if ".." in Path(r["path"]).parts or not p.is_file():
             out.append(f"datapackage cita arquivo ausente: {r['path']}")
         elif p.stat().st_size != r.get("bytes") or f"sha256:{sha256_arquivo(p)}" != r.get("hash"):
             out.append(f"datapackage difere do arquivo: {r['path']}")
+        elif p.suffix == ".gz":
+            originais[p] = r.get("sha256_original")
     for pagina in sorted(saida.rglob("*.html")):
         rel = pagina.relative_to(saida).as_posix()
         if rel.startswith("dados/relatorios/"):
@@ -1512,13 +1619,22 @@ def conferir(saida: Path | str) -> list[str]:
     # públicos). Manchetes de terceiros citadas como dado ficam isentas (VEDADOS_NO_PORTAL).
     vedados = re.compile("|".join(VEDADOS_NO_PORTAL), re.IGNORECASE)
     terceiros = _citacoes_de_terceiros(saida, vedados)
-    urls_terceiros = _urls_de_terceiros(saida)
+    urls_terceiros = _IndiceURLs(_urls_de_terceiros(saida))
     for p in sorted(saida.rglob("*")):
         if p.is_file() and p.suffix.lower() in (".html", ".json", ".md", ".csv", ".txt", ".yaml",
-                                                ".yml", ".xml", ".js", ".css", ".jsonl"):
+                                                ".yml", ".xml", ".js", ".css", ".jsonl", ".gz"):
             try:
-                texto = p.read_text(encoding="utf-8")
-            except (UnicodeDecodeError, OSError):
+                if p.suffix.lower() == ".gz":
+                    if not _compactavel(p.relative_to(saida).as_posix()[:-3]):
+                        continue  # Os insumos brutos em gzip já vêm compactados no livro.
+                    original = _descompactar(p)
+                    if originais.get(p) != sha256_bytes(original):
+                        out.append(f"{p.name}: hash do original descompactado não confere")
+                    texto = original.decode("utf-8")
+                else:
+                    texto = p.read_text(encoding="utf-8")
+            except (ValueError, OSError, EOFError, zlib.error):
+                out.append(f"{p.relative_to(saida).as_posix()}: arquivo de texto ilegível")
                 continue
             achado = termos_vedados(texto, vedados, terceiros,
                                     so_terceiros=p.name.endswith("news.jsonl"),

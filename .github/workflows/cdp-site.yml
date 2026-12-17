@@ -43,7 +43,8 @@ jobs:
   construir:
     name: Montar e conferir
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    # O histórico crescente exige validar os cortes diários da carteira e da sombra.
+    timeout-minutes: 90
     outputs:
       publicar: ${{ steps.montar.outputs.publicar }}
     steps:

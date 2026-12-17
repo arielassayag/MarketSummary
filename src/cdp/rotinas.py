@@ -624,6 +624,11 @@ def gate_diario(ag: Mapping[str, Any], ctx: ContextoGate) -> Decisao:
     cob = ag.get("cobertura") or {}
     if cob.get("snapshot_pendente"):
         itens.append(f"retrato da cobertura de {_d(cob.get('data'))} pendente")
+    revisao = cob.get("revisao_mensal") or {}
+    if revisao.get("pendente"):
+        data = _d(revisao.get("data"))
+        referencia = f" de {data}" if data else ""
+        itens.append(f"revisão mensal da cobertura{referencia} pendente")
     if itens:
         return Decisao(True, "; ".join(itens), itens)
     return Decisao(False, "nada pendente no fechamento diário")
@@ -1366,18 +1371,10 @@ _PREPARO_APP = (
 
 
 def exportar_codex(rot: Rotinas, *, ensaio: bool = False) -> dict[str, Any]:
-    """Codex — automações do app (caminho principal no Codex): uma automação por tarefa, no
-    projeto do clone dedicado, em modo **Local** (sem worktree: a identidade do executor,
-    ``.cdp/local.yaml``, fica no clone) e com **Acesso total** (rede para as fontes públicas e
-    escrita em ``.git`` para a trava e a publicação, ambas feitas pelo código). O prompt é o
-    mesmo texto neutro das outras rotinas, com ``--mind codex``. Alternativa sem acesso total:
-    o agendador do sistema chamando ``scripts/cdp_rotina.sh --harness codex`` (o script faz
-    gate, trava, sincronização e publicação fora do sandbox)."""
-    automacoes = [{"nome": nome_rotina(t), "tarefa": t.id, "quando": t.quando(),
-                   "agenda": rrule(t), "projeto": "raiz do clone dedicado às rotinas",
-                   "modo": "Local (sem worktree)", "permissoes": "Acesso total",
-                   "prompt": prompt(rot, t.id, harness="codex", ensaio=ensaio)}
-                  for t in rot.tarefas.values()]
+    """Duas agendas do app. Cada ocorrência mantém o gate e o roteiro da tarefa original."""
+    from .agendamento_codex import automacoes as gerar_automacoes
+
+    automacoes = gerar_automacoes(rot, ensaio=ensaio)
     return {"automacoes_do_app": automacoes,
             "preparacao": [p.format(harness="codex") for p in _PREPARO_APP]
             + ["`~/.codex/config.toml` da conta dedicada (nunca no repositório): "

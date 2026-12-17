@@ -139,6 +139,10 @@ Substituem os itens 3 e 4 da seção do Fechamento apenas para o CDP.
 | `cdp-dreaming` | sábados, 10:07 | `7 13 * * 6` | `docs/cdp/playbooks/DREAMING.md` | não |
 | `cdp-calibracao` | dia 1 de cada mês, 09:15 | `15 12 1 * *` | `docs/cdp/playbooks/CALIBRACAO.md` | só arquivos novos |
 
+No Codex, as linhas da tabela são procedimentos internos de **duas automações**, Manhã e
+Tarde e noite. Cada disparo escolhe uma única janela antes do gate, conforme a seção 5.1 de
+`docs/cdp/AUTOMACAO.md`. A revisão independente de domingo é de desenvolvimento.
+
 A única reserva é `cdp-semanal-b`, às 12:07. Se o fechamento ficar pendente, o próximo
 `cdp-diario` retoma as datas pela agenda. Nas tarefas cujo gate consulta a agenda, a falta
 de trabalho encerra o disparo no gate. Aos sábados, `cdp-dreaming` revisa a memória em leitura
@@ -154,8 +158,8 @@ resultado e a atualização do portal (`docs/cdp/ARQUITETURA.md`, seção 2).
 código (passo a passo em `docs/cdp/AUTOMACAO.md`):
 
 - **Codex (o app das rotinas):** tarefas agendadas do app do Codex num clone dedicado, com
-  acesso total (`configs/cdp/executor.yaml`: `local-pc`, harness `codex`) — prompts de todas as
-  tarefas: `uv run python -m cdp rotinas exportar --alvo codex --formato md`; de uma só:
+  acesso total (`configs/cdp/executor.yaml`: `local-pc`, harness `codex`) — dois agendamentos para as
+  rotinas internas: `uv run python -m cdp rotinas exportar --alvo codex --formato md`; de uma só:
   `uv run python -m cdp rotinas prompt --tarefa cdp-diario --harness codex --publicacao agente`.
 - **Claude Code:** rotinas na nuvem em claude.ai/code, uma por tarefa —
   `uv run python -m cdp rotinas exportar --alvo claude-routines`; ou tarefas agendadas do app
@@ -223,6 +227,7 @@ código (passo a passo em `docs/cdp/AUTOMACAO.md`):
 | `docs/cdp/TESES_ATIVOS.md` | páginas de tese por empresa e ETF, estados da pesquisa e referências profissionais |
 | `docs/cdp/EVENTOS_CORPORATIVOS.md` | mudanças de unidade, bloqueios de qualidade e retificação financeira por anexação |
 | `docs/cdp/RETIFICACAO_EDITORIAL.md` | correção editorial autenticada, preservando relatórios e resultados originais |
+| `docs/cdp/REVISAO_OPERACIONAL_2026-12-16.md` | conferência dos registros, execução, lacunas e notas de leitura até 16/12/2026 |
 | `docs/cdp/AUTOMACAO.md` | rotinas no app de IA: Claude Code, Codex, Gemini; troca de executor |
 | `docs/cdp/LOCAL.md`, `docs/cdp/ROTINAS.md` | PC local (app desktop) e tabela de rotinas |
 | `docs/cdp/SITE.md` | portal público (GitHub Pages) e conferência de uma publicação |

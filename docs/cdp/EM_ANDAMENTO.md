@@ -5,6 +5,27 @@ que falta, riscos. Quem chega — no Claude Code, no Codex, no Gemini ou em outr
 antes de mexer em qualquer coisa (`AGENTS.md`, seção 1). Decisões já tomadas, com data e
 motivo: `docs/cdp/DECISOES.md`.
 
+## Revisão operacional e duas automações do Codex · 16/12/2026
+
+O executor permanece no clone interno em `main`. O agendador passou a ter somente
+**CDP · Manhã** e **CDP · Tarde e noite** ativas. Foram mantidos os horários dos
+procedimentos, a única reserva, as permissões por gate, a entrega local vinculada
+ao diário e as duas sessões de memória separadas. Os registros das antigas tarefas
+foram preservados em pausa. Consulte [Automação](AUTOMACAO.md), seção 5.1.
+
+A [conferência do histórico](REVISAO_OPERACIONAL_2026-12-16.md) registra as janelas
+perdidas, a exposição líquida fora do limite e as ressalvas editoriais dos relatórios
+selados. Os geradores passam a vincular emissor e valor no comentário, distinguir o
+motivo da recusa e excluir decisões caducadas do monitor. O estado confere as duas
+janelas, revisões e retificações. O diário reconhece revisão mensal isolada.
+Retificação financeira exige sessão de operador.
+
+O portal estava defasado em 20/11. O fluxo foi ajustado para validar o histórico
+com reaproveitamento dos resumos por corte, indexar endereços de notícias e compactar
+anexos volumosos. Depois da integração, confira o manifesto público contra a última
+alteração relevante e os recibos do próximo disparo. O calendário testado não comprova
+pontualidade futura. Nenhum dado operacional foi regravado nesta revisão.
+
 ## Fechamentos de 17 a 20/11 — janela de EMBJ
 
 O fechamento de 17/11 ficou bloqueado porque a janela do Yahoo omitiu a barra

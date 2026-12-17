@@ -30,7 +30,7 @@ GRUPO_PT = {"country": "País", "sector": "Setor", "style": "Estilo", "market": 
 CAMINHO_PT = {"cdp": "pesquisa e decisão do gestor", "quant": "modelo quantitativo",
               "hold": "carteira mantida"}
 
-_IID_RE = re.compile(r"\b(?:(?:AR|BR|CL|CO|MX|PE|UY|PA|LATAM)_[A-Z0-9_]+|SIM\d{3})\b")
+_IID_RE = re.compile(r"\b(?:(?:AR|BR|CL|CO|MX|PE|UY|PA|LA|LATAM)_[A-Z0-9_]+|SIM\d{3})\b")
 _DEC_RE = re.compile(r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+\.\d+")
 _ISO_RE = re.compile(r"(^|[^\w/.-])(\d{4})-(\d{2})-(\d{2})(?![\w/-]|:\d)")
 _ZERO_NEG_RE = re.compile(r"−(0(?:,0+)?)(?![\d,])")

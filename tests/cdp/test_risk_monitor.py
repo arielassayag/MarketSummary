@@ -11,6 +11,7 @@ import shutil
 import warnings
 from datetime import date, datetime
 from pathlib import Path
+from types import SimpleNamespace
 from zoneinfo import ZoneInfo
 
 import numpy as np
@@ -19,7 +20,9 @@ import pytest
 from demo_historica import run_historical_demo as run_demo
 
 from cdp.config import load_config
+from cdp.contracts import DecisionType
 from cdp.workflow.agenda import agenda, pending_closes, validate_daily_commentary
+from cdp.workflow.book import Book
 from cdp.workflow.demo import DEMO_HISTORY_START, DEMO_SEED, DemoStore
 from cdp.workflow.risk_monitor import (
     KILL_SWITCH_PREFIX,
@@ -211,6 +214,57 @@ def test_stale_record_is_flagged(demo):
     res = run_risk_monitor(rt, as_of=date(2024, 3, 8), now=_at(date(2024, 3, 8), 13))
     codes = {t["codigo"]: t["nivel"] for t in res["gatilhos"]}
     assert codes.get("registro_defasado") == "SOFT"
+
+
+@pytest.fixture
+def decisao_moc(tmp_path, monkeypatch):
+    """DADOS SIMULADOS. Decisão no último pregão, ainda sem registro de fechamento."""
+    semana = date(2026, 12, 4)
+    rt = _rt(tmp_path, cfg=load_config())
+    dec = SimpleNamespace(decided_at=_at(semana, 12), decision=DecisionType.APPROVE)
+    monkeypatch.setattr(Book, "list_weeks", lambda self: [semana])
+    monkeypatch.setattr(Book, "list_decisions", lambda self, week: {1: dec})
+    return rt, semana, dec
+
+
+def test_monitor_nao_anuncia_decisao_caducada(decisao_moc, monkeypatch):
+    rt, semana, _ = decisao_moc
+    hoje = date(2026, 12, 16)
+    monkeypatch.setattr(Book, "efetivacao_recusada", lambda self, week: {"motivo": "NET FAIL"})
+    for dia in (semana, hoje):
+        res = run_risk_monitor(rt, as_of=dia, now=_at(dia, 16))
+        assert res["decisao_pendente"] is None
+        assert "a executar" not in render_risk_markdown(res, rt.cfg)
+
+
+def test_monitor_nao_anuncia_proposta_rejeitada(decisao_moc):
+    rt, semana, dec = decisao_moc
+    dec.decision = DecisionType.REJECT
+    res = run_risk_monitor(rt, as_of=semana, now=_at(semana, 16))
+    assert res["decisao_pendente"] is None
+
+
+def test_monitor_distingue_moc_vigente_de_fechamento_atrasado(decisao_moc):
+    rt, semana, _ = decisao_moc
+    res = run_risk_monitor(rt, as_of=semana, now=_at(semana, 16))
+    assert res["decisao_pendente"]["executavel_no_pregao"] is True
+    assert "a executar no fechamento" in render_risk_markdown(res, rt.cfg)
+    hoje = date(2026, 12, 7)
+    res = run_risk_monitor(rt, as_of=hoje, now=_at(hoje, 13))
+    assert res["decisao_pendente"]["executavel_no_pregao"] is False
+    md = render_risk_markdown(res, rt.cfg)
+    assert "a executar" not in md and "sem execução neste pregão" in md
+
+
+def test_monitor_sinaliza_caducidade_sem_autenticacao(decisao_moc):
+    rt, semana, _ = decisao_moc
+    pasta = rt.book.week_dir(semana)
+    pasta.mkdir(parents=True, exist_ok=True)
+    (pasta / "efetivacao_recusada.json").write_text("{}", encoding="utf-8")
+    res = run_risk_monitor(rt, as_of=semana, now=_at(semana, 16))
+    assert "não confere" in res["decisao_pendente"]["erro"]
+    md = render_risk_markdown(res, rt.cfg)
+    assert "erro ao ler" in md and "a executar" not in md
 
 
 def test_no_record_yet(tmp_path):

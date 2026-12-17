@@ -928,14 +928,15 @@ def test_in_app_exports_for_codex_and_gemini():
     app, RRULE no horário de Brasília, modo Local, acesso total) e Gemini (tarefas agendadas do
     Antigravity, cron de Brasília); a alternativa pelo agendador do sistema vem junto."""
     codex = ro.exportar_codex(ROT)
-    assert [a["tarefa"] for a in codex["automacoes_do_app"]] == list(ROT.tarefas)
+    assert len(codex["automacoes_do_app"]) == 2
+    tarefas = []
     for a in codex["automacoes_do_app"]:
-        t = ROT.tarefa(a["tarefa"])
-        assert a["agenda"] == ro.rrule(t) and a["modo"].startswith("Local")
+        tarefas.extend(a["tarefas"])
+        assert "BYSETPOS=" in a["agenda"] and a["modo"].startswith("Local")
         assert a["permissoes"] == "Acesso total"
-        assert a["prompt"] == ro.prompt(ROT, t.id, harness="codex")
-        if t.grava:
-            assert "--mind codex" in a["prompt"] and "--mente codex" in a["prompt"]
+        assert "rotinas prompt --tarefa <ID> --harness codex --publicacao agente" in a["prompt"]
+        assert "cdp executor verificar" in a["prompt"]
+    assert sorted(tarefas) == sorted([*ROT.tarefas, "revisao-memoria"])
     assert "scripts/cdp_rotina.sh cdp-diario --harness codex" in codex[
         "alternativa_agendador_do_sistema"]
     gem = ro.exportar_gemini(ROT)
@@ -960,8 +961,9 @@ def test_exports_from_the_cli(capsys):
 
     assert main(["rotinas", "exportar", "--alvo", "codex", "--formato", "md"]) == 0
     md = capsys.readouterr().out
-    assert md.count("```text\n") == len(ROT.tarefas)
-    assert "RRULE:FREQ=WEEKLY;BYDAY=SA;BYHOUR=10;BYMINUTE=7" in md
+    assert md.count("```text\n") == 2
+    for item in ro.exportar_codex(ROT)["automacoes_do_app"]:
+        assert item["agenda"] in md
     assert main(["rotinas", "exportar", "--alvo", "gemini", "--formato", "md"]) == 0
     md = capsys.readouterr().out
     assert "`37 22 * * 1-4`" in md and "--mind gemini" in md

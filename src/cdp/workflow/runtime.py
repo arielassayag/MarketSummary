@@ -1241,17 +1241,17 @@ class Runtime:
         b = self.book
         r_ok, r_msgs = b.verify_integrity()
         ok &= r_ok
-        msgs += [f"livro: {m}" for m in (r_msgs or ["íntegro"])]
+        msgs += [f"livro: {m}" for m in (r_msgs or ["íntegro" if r_ok else "falha"])]
         for shadow in (False, True):
             try:
                 t_ok, t_msgs = self.track(shadow).verify()
             except Exception as exc:  # noqa: BLE001
                 if self.somente_leitura:
                     raise
-                t_ok, t_msgs = True, [f"sem track record ({exc.__class__.__name__})"]
+                t_ok, t_msgs = False, [f"verificação interrompida ({exc.__class__.__name__})"]
             ok &= t_ok
             label = "sombra" if shadow else "track record"
-            msgs += [f"{label}: {m}" for m in (t_msgs or ["íntegro"])]
+            msgs += [f"{label}: {m}" for m in (t_msgs or ["íntegro" if t_ok else "falha"])]
         from .retificacao_financeira import load as financial_load
         from .retificacao_financeira import report_receipt
 
@@ -1265,25 +1265,33 @@ class Runtime:
                 except (OSError, ValueError, KeyError, TypeError) as exc:
                     ok = False
                     msgs.append(f"relatório financeiro retificado inválido: {exc}")
-        from .risco_diario import verify as verify_daily_risk
+        from .risco_diario import fontes_por_corte, verificar_cortes
 
+        mercado = self.store
+        fonte = fontes_por_corte(mercado.load)
         for shadow in (False, True):
             try:
-                daily_problems = verify_daily_risk(self.track(shadow),
-                    market_loader=self.store.load, market_root=getattr(self.store, "root", None))
+                daily_problems = verificar_cortes(self.track(shadow), fonte=fonte,
+                                                   market_root=getattr(mercado, "root", None))
             except (OSError, ValueError, KeyError, TypeError) as exc:
                 daily_problems = [str(exc)]
             ok &= not daily_problems
             msgs += [f"risco diário {'sombra' if shadow else 'efetivo'}: {m}"
                      for m in (daily_problems or ["íntegro (contrato v1; legado sem obrigação)"])]
         try:
-            s_ok, s_msgs = self.store.verify_chain()
-            ok &= s_ok
-            msgs += [f"dados: {m}" for m in (s_msgs or ["íntegros"])]
+            if (mercado is self.store_override and not self.somente_leitura
+                    and not hasattr(mercado, "verify_chain")):
+                # Provedores em memória dos ensaios podem não ter cadeia física.
+                msgs.append("dados: fonte injetada sem verificador de cadeia")
+            else:
+                s_ok, s_msgs = mercado.verify_chain()
+                ok &= s_ok
+                msgs += [f"dados: {m}" for m in (s_msgs or ["íntegros" if s_ok else "falha"])]
         except Exception as exc:  # noqa: BLE001
             if self.somente_leitura:
                 raise
-            msgs.append(f"dados: sem base de mercado ({exc.__class__.__name__})")
+            ok = False
+            msgs.append(f"dados: verificação interrompida ({exc.__class__.__name__})")
         from .contrato_custos import verify as verify_execution_costs
 
         cost_problems = verify_execution_costs(self)

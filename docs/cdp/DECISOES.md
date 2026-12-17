@@ -1081,3 +1081,18 @@ A conferência valida evidência e cobertura do plano. A promoção da memória 
 pela revisão das candidatas. A reserva semanal das 12h07 protege o prazo de montagem.
 O próximo fechamento principal recupera pendências do diário pela agenda.
 Veja [roteiro](playbooks/DREAMING.md) e [desenho](MEMORIA_PESQUISA.md).
+
+## 2026-12-16 · Duas automações do Codex e controles por ocorrência
+
+A pedido do titular, os procedimentos são distribuídos entre duas automações locais.
+A mudança preserva o clone dedicado, a reserva, as duas leituras de risco, os gates e os
+horários do mandato. As agendas individuais foram pausadas para preservar seus registros.
+A revisão independente da memória continua sendo de desenvolvimento. O procedimento de
+instalação e as regras de calendário estão na seção 5.1 de [Automação](AUTOMACAO.md).
+
+A conferência de risco reutiliza somente os resumos de mercado de cada data durante uma
+verificação. A carteira e a sombra continuam com validações separadas e os hashes dos
+arquivos físicos são checados em cada anexo. As exceções na leitura da série ou na
+verificação da cadeia de mercado impedem declarar integridade. O prazo técnico da montagem
+do portal e da verificação operacional na integração contínua passa a 90 minutos, sem
+alterar prazos de decisão ou controles da carteira.

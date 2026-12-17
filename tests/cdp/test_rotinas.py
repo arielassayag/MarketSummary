@@ -193,6 +193,15 @@ def test_gate_diario_items():
     assert not ro.gate_diario(pre, ctx2).executar
 
 
+def test_gate_diario_retoma_revisao_mensal_isolada():
+    revisao = {"pendente": True, "data": "2026-10-30"}
+    ag = _ag(cobertura={"snapshot_pendente": False, "revisao_mensal": revisao})
+    decisao = ro.gate_diario(ag, CTX)
+    assert decisao.executar and decisao.itens == ["revisão mensal da cobertura de 2026-10-30 pendente"]
+    revisao["pendente"] = False
+    assert not ro.gate_diario(ag, CTX).executar
+
+
 def test_gate_risco():
     assert ro.gate_risco(_ag(), CTX).executar
     assert not ro.gate_risco(_ag(fase="pre_inicio"), CTX).executar

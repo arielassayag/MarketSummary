@@ -12,6 +12,7 @@ import io
 import json
 import math
 from datetime import date
+from functools import cache
 from pathlib import Path
 from typing import Any
 
@@ -488,10 +489,29 @@ def append(track, record, diagnostic: dict) -> None:
     recover(track, record)
 
 
+def fontes_por_corte(market_loader):
+    """Uma leitura por data e verificação. Retém somente a descrição e os hashes.
+
+    As duas carteiras são confrontadas com o mesmo corte independente. Nunca reusar
+    o objeto entre verificações. Os arquivos físicos continuam conferidos por anexo.
+    """
+    @cache
+    def fonte(dia: date) -> dict:
+        return market_data(market_loader(as_of=dia).truncate(dia))
+
+    return fonte
+
+
 def verify(track, *, market_loader=None, market_root=None) -> list[str]:
+    fonte = fontes_por_corte(market_loader) if market_loader is not None else None
+    return verificar_cortes(track, fonte=fonte, market_root=market_root)
+
+
+def verificar_cortes(track, *, fonte, market_root) -> list[str]:
     problems = []
     expected = set()
-    for record in track.records():
+    records = track.records()
+    for record in records:
         if MARKER not in record.input_hashes:
             continue
         expected.add(path(track, record.date))
@@ -524,7 +544,7 @@ def verify(track, *, market_loader=None, market_root=None) -> list[str]:
             models = {n: restore(v) if v else None for n, v in obj["models"].items()}
             if models["base"] is not None and models["base"].as_of != record.date:
                 raise ValueError("modelo base não usa a sessão do registro")
-            previous = [r for r in track.records() if r.date < record.date]
+            previous = [r for r in records if r.date < record.date]
             if models["previous"] is not None and (
                 not previous or models["previous"].as_of != previous[-1].date
             ):
@@ -616,14 +636,12 @@ def verify(track, *, market_loader=None, market_root=None) -> list[str]:
                         and not math.isclose(observed, wanted, rel_tol=1e-12, abs_tol=1e-14)
                     ):
                         raise ValueError("DailyRisk não confere com o modelo de evento efetivo")
-            if market_loader is not None:
-                md = market_loader(as_of=record.date).truncate(record.date)
-                if market_data(md) != obj["sources"]["current"]:
+            if fonte is not None:
+                if fonte(record.date) != obj["sources"]["current"]:
                     raise ValueError("fontes/metadados de mercado não conferem com corte diário")
                 if models["previous"] is not None:
                     prev_date = models["previous"].as_of
-                    previous = market_loader(as_of=prev_date).truncate(prev_date)
-                    if market_data(previous) != obj["sources"]["previous"]:
+                    if fonte(prev_date) != obj["sources"]["previous"]:
                         raise ValueError("fontes anteriores não conferem com o próprio corte")
             if market_root is not None:
                 root = Path(market_root).resolve()
@@ -645,7 +663,7 @@ def verify(track, *, market_loader=None, market_root=None) -> list[str]:
         problems += [
             f"diagnóstico órfão: {p.name}" for p in folder.glob("*.json") if p not in expected
         ]
-    known = {sha256_obj(binding(r, track)) for r in track.records() if MARKER in r.input_hashes}
+    known = {sha256_obj(binding(r, track)) for r in records if MARKER in r.input_hashes}
     if (track.root / "retificacoes").is_dir():
         known.update(sha256_obj(binding(r, track)) for _, p in track._record_files()
                      if MARKER in (r := track._load_original(p)).input_hashes)

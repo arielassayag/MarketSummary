@@ -400,7 +400,10 @@ def test_daily_report_escapes_ai_text():
 def test_daily_report_real_data_has_no_simulated_banner():
     r1, r2, r3 = make_chain(synthetic=False)
     md, html = render_daily_report(r3, [r1, r2], "Comentário.", FUND, cfg=CFG)
-    assert "DADOS SIMULADOS" not in md and "DADOS SIMULADOS" not in html
+    for doc in (md, html):
+        assert "DADOS SIMULADOS de posições, execução e resultados" in doc
+        assert "dados sintéticos" not in doc
+    assert '<div class="banner">' not in html
     assert "carteira simulada com preços reais" in md
 
 
@@ -570,7 +573,10 @@ def test_weekly_report_escapes_pm_text_and_handles_missing_shadow():
     md2, html2 = render_weekly_report(WEEK, cur, None, None, None, [], [], [], None, FUND)
     assert "Carteira-sombra só-quant indisponível" in md2
     assert "Sem registros diários na semana anterior" in md2
-    assert "DADOS SIMULADOS" not in md2 and "caixa (carteira inaugural)" in md2
+    assert "caixa (carteira inaugural)" in md2
+    for doc in (md2, html2):
+        assert "DADOS SIMULADOS de posições, execução e resultados" in doc
+        assert "dados sintéticos" not in doc
 
 
 # ==========================================================
@@ -836,3 +842,31 @@ def test_investor_labels_translate_controls_and_keep_signs():
     # texto da gestão: só nomes (números já em pt-BR ficam intactos)
     assert R.nomes_no_texto("SIM001 subiu 1.234,5", {"SIM001": "Simulada 01"}) == (
         "Simulada 01 subiu 1.234,5")
+
+
+@pytest.mark.parametrize("campo", ["pnl", "contrib"])
+def test_destaque_exige_nome_do_mesmo_emissor_antes_do_valor(campo):
+    _, fb = _fb()
+    valor = "{{fact:top.detract.1." + campo + "}}"
+    nome = "{{fact:top.detract.1.name}}"
+    for errado in ("Liberty Latin America", nome + " ficou estável. Liberty Latin America",
+                   nome + " e outra empresa", "{{fact:top.contrib.1.name}}",
+                   "{{fact:top.detract.2.name}}", nome + " e {{fact:top.detract.2.name}}"):
+        out = DailyCommentaryOutput(**commentary_payload(headline=f"{errado} retirou {valor}"))
+        assert any(nome in erro for erro in verify_commentary(out, fb))
+    out = DailyCommentaryOutput(**commentary_payload(headline=f"{nome} retirou {valor}"))
+    assert not verify_commentary(out, fb)
+    fb.facts["top.detract.1.name"] = fb.facts["top.contrib.1.name"]
+    assert any(nome in erro for erro in verify_commentary(out, fb))
+
+
+def test_relatorio_diario_identifica_emissores_do_comentario(monkeypatch):
+    from cdp.workflow import rotulos
+
+    monkeypatch.setattr(rotulos, "nomes_do_universo",
+                        lambda: {"AR_LAR": "Lithium Argentina", "LA_LILA": "Liberty Latin America"})
+    r1, r2, r3 = make_chain()
+    texto = "AR_LAR (LAR) e LA_LILA (LILAK)"
+    for doc in render_daily_report(r3, [r1, r2], texto, FUND, cfg=CFG):
+        assert "Lithium Argentina (LAR) e Liberty Latin America (LILAK)" in doc
+        assert "AR_LAR" not in doc and "LA_LILA" not in doc

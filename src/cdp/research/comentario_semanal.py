@@ -338,6 +338,17 @@ def build_weekly_factbook(dados: Mapping[str, Any]) -> FactBook:
           "toda a execução é registrada ao preço oficial de fechamento")
     b.text("exec.decisao", "Decisão gravada no dia de montagem",
            "sim" if dados.get("decisao", True) else "não (carteira mantida)")
+    if recusa := dados.get("efetivacao_recusada"):
+        # O motivo é o do leilão, conferido contra BOOKING_LAPSED. Não propagar texto
+        # livre de exceções nem inferir a causa a partir do estado atual do kill switch.
+        motivo = str(recusa.get("motivo") or "").strip()
+        if motivo == "NET FAIL: exposição resultante excede o limite após custos":
+            rotulo = "limite de exposição líquida excedido após custos"
+        elif motivo.startswith("KILL_SWITCH ativo:"):
+            rotulo = "kill switch ativo, com permissão apenas para reduzir risco"
+        else:
+            rotulo = "motivo não classificado" if motivo else "motivo não informado"
+        b.text("exec.motivo_recusa", "Motivo da recusa no leilão de fechamento", rotulo)
 
     rk = dados["risco"]
     base = (rk.get("base") or {}).get("rotulo", "modelo de decisão")
@@ -491,7 +502,12 @@ def comentario_modelo(fb: FactBook, mudancas: Sequence[Mapping[str, Any]], *,
                       montagem: bool, mind: str = "demo") -> ComentarioSemanal:
     """Comentário-modelo determinístico (fallback e demonstração): só fatos citados."""
     mind = mind if mind in MIND_VALUES else "demo"
-    if montagem:
+    recusa = _has(fb, "exec.motivo_recusa")
+    if montagem and recusa:
+        resumo = "A decisão inaugural caducou e o fundo iniciou o histórico em caixa."
+        sem = [f"O resultado no fechamento foi de {_ph('semana.pnl_usd')}."]
+        itd = []
+    elif montagem:
         resumo = (f"Carteira inaugural montada no leilão de fechamento; resultado do dia "
                   f"{_ph('semana.ret')} ({_ph('semana.pnl_usd')}), integralmente custos de "
                   "execução.")
@@ -569,7 +585,10 @@ def comentario_modelo(fb: FactBook, mudancas: Sequence[Mapping[str, Any]], *,
                      + f". Se a composição atual fosse mantida, a vol ex-ante esperada seria de "
                      f"{_ph('montagem.vol_4')} após quatro fechamentos semanais.")
     dec = fb.facts.get("exec.decisao")
-    if dec is not None and dec.formatted != "sim":
+    if recusa:
+        execu = [f"A efetivação foi recusada ({_ph('exec.motivo_recusa')}). "
+                 "Não houve negociação no fechamento."]
+    elif dec is not None and dec.formatted != "sim":
         execu = ["Sem decisão gravada no dia de montagem: a carteira anterior foi mantida, sem "
                  "negociação no fechamento."]
     else:

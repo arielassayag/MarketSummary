@@ -209,6 +209,21 @@ def _pendencias(ag: Mapping[str, Any]) -> list[dict[str, Any]]:
     if cob.get("snapshot_pendente"):
         out.append({"tipo": "retrato_cobertura", "tarefa": "cdp-diario",
                     "data": _d(cob.get("data"))})
+    revisao = cob.get("revisao_mensal") or {}
+    if revisao.get("pendente"):
+        out.append({"tipo": "revisao_mensal", "tarefa": "cdp-diario",
+                    "data": _d(revisao.get("data"))})
+    editorial = ag.get("retificacao_editorial") or {}
+    if editorial.get("pendente"):
+        # Uma falha na conferência dos recibos pode impedir a identificação da data.
+        datas = [r.get("data") for r in editorial.get("relatorios") or [] if r.get("pendente")]
+        for d in datas or [None]:
+            out.append({"tipo": "retificacao_editorial", "tarefa": "cdp-diario", "data": _d(d)})
+    financeira = ag.get("retificacao_financeira") or {}
+    if financeira.get("pendente"):
+        for d in financeira.get("datas_pendentes") or [financeira.get("data")]:
+            out.append({"tipo": "retificacao_financeira", "tarefa": "sessão de operador",
+                        "data": _d(d)})
     return out
 
 
@@ -219,10 +234,47 @@ def _proximo_dia_util(d: date) -> date:
     return d
 
 
+def _risco_pendente(raiz: Path, rot: Rotinas, agora: datetime) -> list[str]:
+    """Exija o par de arquivos por janela. Um diretório ou um único relatório não bastam."""
+    from .leitura_arquivos import ler_texto
+
+    hoje = agora.date()
+    pasta = raiz / "risk" / hoje.isoformat()
+    gerados = []
+    for arquivo in pasta.glob("risco_*.json"):
+        if not re.fullmatch(r"risco_\d{4}(?:_\d+)?", arquivo.stem):
+            continue
+        try:
+            dados = json.loads(ler_texto(arquivo))
+            if (not isinstance(dados, dict) or dados.get("status") != "ok"
+                    or dados.get("data") != hoje.isoformat()):
+                continue
+            instante = datetime.fromisoformat(dados["gerado_em"])
+            if instante.tzinfo is None or instante > agora:
+                continue
+            instante = instante.astimezone(FUSO)
+            if arquivo.stem.split("_")[1] != instante.strftime("%H%M"):
+                continue
+            if ler_texto(arquivo.with_suffix(".md")).strip():
+                gerados.append(instante)
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    faltam = []
+    for t in rot.tarefas.values():
+        if t.gate != "risco" or not Cron.ler(t.cron).casa(hoje):
+            continue
+        inicio = _em(hoje, t.hora)
+        fim = inicio + timedelta(minutes=t.atraso_max_min)
+        if agora >= inicio and not any(inicio <= dt <= fim for dt in gerados):
+            faltam.append(t.id)
+    return faltam
+
+
 def incidentes(ag: Mapping[str, Any], *, agora: datetime, integridade: Mapping[str, Any] | None,
                executor: Mapping[str, Any], codigo_executor: int, trava: Mapping[str, Any] | None,
                execucoes: list[dict[str, Any]], repo: Mapping[str, Any], raiz: Path,
-               portal: Mapping[str, Any] | None = None, reports_root: Path | None = None
+               portal: Mapping[str, Any] | None = None, reports_root: Path | None = None,
+               rot: Rotinas | None = None
                ) -> list[dict[str, Any]]:
     """Incidentes determinísticos (tabela em docs/cdp/AUTOMACAO.md, seção 9)."""
     local = agora.astimezone(FUSO)
@@ -277,10 +329,20 @@ def incidentes(ag: Mapping[str, Any], *, agora: datetime, integridade: Mapping[s
         out.append(_inc("SLA_COBERTURA", "media", f"Retrato da cobertura de {cd:%d/%m/%Y} "
                         "pendente há mais de um dia útil.", "Ver o registro da rotina diária."))
     if (not pre and ag.get("fase") == "operacao" and ag.get("ultimo_registro_diario") is not None
-            and ag.get("pregao_b3_hoje") and local > _em(hoje, "16:45") and reports_root):
-        if not (reports_root / "risk" / hoje.isoformat()).is_dir():
-            out.append(_inc("SLA_RISCO", "baixa", "Nenhum relatório de risco hoje até 16:45.",
-                            "Conferir as rotinas cdp-risco-1330 e cdp-risco-1603."))
+            and hoje != inicio and local > _em(hoje, "16:45") and reports_root):
+        from .calendar import is_session
+
+        if ag.get("pregao_b3_hoje") or is_session(hoje, "XNYS"):
+            try:
+                pendentes = _risco_pendente(reports_root, rot or carregar(raiz / ROTINAS_PADRAO),
+                                            local)
+            except ErroRotinas:
+                pendentes = ["agenda de risco indisponível"]
+            if pendentes:
+                out.append(_inc("SLA_RISCO", "baixa",
+                                "Sem relatório de risco completo na janela de " +
+                                ", ".join(pendentes) + ".",
+                                "Conferir as execuções sem recriar cotações intradiárias."))
     if codigo_executor == ex.CONFIG:
         out.append(_inc("EXECUTOR_INVALIDO", "alta", str(executor.get("motivo")),
                         "Corrigir configs/cdp/executor.yaml numa sessão de operador."))
@@ -434,7 +496,7 @@ def estado(rt: Any, raiz: Path | str = ".", *, agora: datetime | None = None,
         portal = _portal(carregar_site(raiz)["base_url"], raiz, agora)
     incs = incidentes(ag, agora=agora, integridade=integridade, executor=info_ex,
                       codigo_executor=cod_ex, trava=trava, execucoes=execs, repo=repo, raiz=raiz,
-                      portal=portal, reports_root=Path(rt.reports_root))
+                      portal=portal, reports_root=Path(rt.reports_root), rot=rot)
     prox: list[dict[str, Any]] = []
     sugerido: dict[str, Any] = {"tarefa": None, "playbook": "docs/cdp/playbooks/RETOMAR.md",
                                 "condicao": "somente leitura: nenhuma rotina tem trabalho agora "
@@ -489,7 +551,9 @@ _SEV_PT = {"alta": "ALTA", "media": "média", "baixa": "baixa"}
 _TIPOS_PT = {"pre_inicio": "abertura do livro na data de início", "montar": "montagem da carteira",
              "tese": "tese de investimento", "fechamento": "fechamento",
              "relatorio_diario": "relatório diário", "relatorio_semanal": "relatório semanal",
-             "retrato_cobertura": "retrato da cobertura"}
+             "retrato_cobertura": "retrato da cobertura", "revisao_mensal": "revisão mensal da cobertura",
+             "retificacao_editorial": "retificação editorial semanal",
+             "retificacao_financeira": "retificação financeira"}
 
 
 def _fmt_d(v: Any) -> str:

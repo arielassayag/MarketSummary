@@ -99,7 +99,12 @@ artifact do claude.ai continua como espelho privado opcional, nunca publicado po
   dos modelos de cobertura e do mandato — nada é recalculado na montagem do site —, com tamanho e
   código de verificação (SHA-256) de cada arquivo, link para a origem no repositório na mesma
   versão, catálogo `dados/datapackage.json` (Frictionless Data Package) e a página
-  `dados/index.html`.
+  `dados/index.html`. Os anexos JSON de risco diário, as provas NET e os contextos de
+  notas são disponibilizados em gzip. O catálogo traz o hash do download e o campo
+  `sha256_original` para os bytes após descompressão. A montagem compara o original com
+  a cópia descompactada e a conferência verifica ambos os hashes e o conteúdo textual.
+  O registro diário e os relatórios mantêm os formatos originais. Notas de leitura na
+  página de dados só aparecem quando o caminho e o SHA-256 da edição conferem.
 - **Procedência**: `manifest.json` (versão do repositório, instante, verificação de integridade,
   SHA-256 de cada arquivo) e `SHA256SUMS` (seção "Conferir uma publicação").
 - **Descoberta**: título e descrição em pt-BR, Open Graph com imagem (`site/og.png`), dados

@@ -251,29 +251,24 @@ Passo a passo:
 4. **Projeto no app:** abra a pasta do clone como projeto e use a **pasta do projeto** (sem
    worktree isolado): a identidade, a trava e o livro precisam do clone único, e worktrees de
    tarefas frequentes se acumulam.
-5. **Gerar as tarefas:** `uv run python -m cdp rotinas exportar --alvo codex --formato md` —
-   um bloco por tarefa com nome, agenda (RRULE em horário de Brasília) e o prompt a colar. O
-   prompt de uma tarefa avulsa sai de
+5. Gere dois blocos com `uv run python -m cdp rotinas exportar --alvo codex --formato md`.
+   Ative só as duas agendas abaixo. Preserve os apêndices locais já autorizados de entrega
+   e memória. A exportação não inclui dados pessoais, credenciais ou permissão para enviar.
+
+   | Automação do Codex | Agenda semanal no relógio de Brasília |
+   |---|---|
+   | CDP · Manhã | `RRULE:FREQ=WEEKLY;WKST=MO;BYDAY=MO,TU,WE,TH,FR,SA,SU;BYHOUR=8,9,10,11,12;BYMINUTE=7,15,30,37;BYSETPOS=-138,-135,-128,-124,-115,-108,-104,-95,-88,-84,-75,-68,-64,-55,-48,-44,-35,-32,-15,-9` |
+   | CDP · Tarde e noite | `RRULE:FREQ=WEEKLY;WKST=MO;BYDAY=MO,TU,WE,TH,FR;BYHOUR=13,16,19,22;BYMINUTE=3,22,30,37;BYSETPOS=-78,-76,-71,-65,-62,-60,-55,-49,-46,-44,-39,-33,-30,-28,-23,-17,-14,-12,-7` |
+
+6. A manhã reúne status, calibração, montagem, reserva e curadoria aos sábados. A revisão
+   independente de domingo às 10h37 é de desenvolvimento, sem gate nem escrita no executor.
+   À tarde e à noite entram os dois monitores, fechamento e notas. Cada disparo seleciona no
+   máximo uma rotina. Para consultar o procedimento individual, use
    `uv run python -m cdp rotinas prompt --tarefa cdp-diario --harness codex --publicacao agente`.
-6. **Criar uma tarefa agendada por linha da agenda** (nome, projeto, agenda, prompt, modelo do
-   nível da tarefa). Agendas (o relógio do computador precisa estar no fuso
-   America/Sao_Paulo):
-
-   | Tarefa | Agenda (RRULE, Brasília) | Nível |
-   |---|---|---|
-   | `cdp-status` | `RRULE:FREQ=WEEKLY;BYDAY=MO;BYHOUR=8;BYMINUTE=30` | leve |
-   | `cdp-semanal` | `RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=11;BYMINUTE=7` | forte |
-   | `cdp-semanal-b` | `RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=12;BYMINUTE=7` | forte |
-   | `cdp-risco-1330` | `RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=13;BYMINUTE=30` | leve |
-   | `cdp-risco-1603` | `RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=16;BYMINUTE=3` | leve |
-   | `cdp-diario` | `RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=19;BYMINUTE=22` | forte |
-   | `cdp-dreaming` | `RRULE:FREQ=WEEKLY;BYDAY=SA;BYHOUR=10;BYMINUTE=7` | leve |
-   | `cdp-cobertura` | `RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH;BYHOUR=22;BYMINUTE=37` | forte |
-   | `cdp-calibracao` | `RRULE:FREQ=MONTHLY;BYMONTHDAY=1;BYHOUR=9;BYMINUTE=15` | leve |
-
-7. **Validar:** execute agora uma tarefa sem pendência (resposta "Sem execução: …") e confira
-   `uv run python -m cdp estado --formato md`. Para o ensaio completo, acrescente
-   `CDP_ENSAIO = "1"` ao `set` acima enquanto durar o ensaio (nada é publicado; seção 13).
+7. Confira os horários e pause as agendas substituídas. A janela das 09h15 fecha sem gate
+   fora do dia 1. O seletor admite até cinco minutos de antecipação e atrasos inferiores a
+   45 minutos, ou 180 minutos no diário e na cobertura, respeitando também o limite do YAML.
+   Teste as janelas sem operar o livro com `uv run pytest tests/cdp/test_agendamento_codex.py`.
 
 **Limites (honestos):** roda só com o computador ligado e o app aberto; o gate recusa
 disparos muito atrasados (`atraso_max_min`). A reserva cobre uma falha curta na montagem. Acesso total
@@ -418,6 +413,9 @@ Nenhum workflow roda a mente nas rotinas. O workflow com IA gerado por
 | `SLA_RISCO` | baixa | nenhum relatório de risco até 16:45 num pregão |
 | `TRAVA_EXPIRADA` | baixa | trava ocupada e vencida há mais de 2 h |
 | `TRAVA_LOCAL_ORFA` | baixa | `logs/cdp/.lock` com mais de 6 h |
+
+Desde 16/12/2026, o aviso `SLA_RISCO` também cobre ausência parcial em dias de B3 ou NYSE
+com carteira vigente. Cada horário exige JSON e Markdown com data, hora e situação válidas.
 
 ## 10. Falhas, reservas e recuperação
 

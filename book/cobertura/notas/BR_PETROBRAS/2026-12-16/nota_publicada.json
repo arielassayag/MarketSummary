@@ -1,0 +1,358 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-15",
+    "manifest_sha256": "86c119e7da3a40e5d7c3cb1765c7c1f343fbcc4e9e27322d7607394c7d9b2fc8",
+    "modelo_as_of": "2026-12-15"
+  },
+  "conviccao": 1,
+  "data": "2026-12-16",
+  "hashes": {
+    "contexto": "0bbcd976356235dc9bea251d5e0ae28d4ae91efca61a7dc953871a8fe0e8a880",
+    "factbook": "a6a6a8b8dbdf71d56ca5a744276f96b1329d965668da682ee4a37d435890909f",
+    "nota_json": "5e5d55f2591b207168536d476877aa4aaa02af684496d0bfff3490cd4a851150"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_PETROBRAS",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-04",
+  "published_at": "2026-12-17T01:41:53.125096+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O plano condiciona a trajetória financeira a geração operacional, investimento e arrendamentos. Nossa leitura exige acompanhar esses usos separadamente e confrontar realização com premissas.",
+        "titulo": "Financiabilidade como teste"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-02-22",
+        "descricao": "Pagamento da parcela de remuneração divulgada em dezembro; observar efeitos de caixa sem extrapolar recorrência.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "tipo": "dividendos"
+      }
+    ],
+    "cenarios": {
+      "base": "Hipótese qualitativa: expansão convive com desembolsos relevantes; a leitura permanece neutra. Alvo Em revisão.",
+      "otimista": "Hipótese qualitativa: projetos ampliam caixa residual sem deteriorar retorno do capital. Referência quantitativa Em revisão.",
+      "pessimista": "Hipótese qualitativa: preços realizados ou projetos frustram financiabilidade e remuneração. Referência Em revisão."
+    },
+    "comentario_valuation": "Preço R$ 39,04, alvo Em revisão e consenso público R$ 60,01 têm naturezas distintas. O consenso não comprova o que está precificado. EV/EBITDA de 3,2x não permite comparação direta de negócios com tratamentos diferentes de arrendamentos, intensidade de capital e exposição ao petróleo. Sem alvo próprio disponível, mantemos baixa convicção relativa aos pares.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A visão favorável seria invalidada se desembolsos recorrentes consumissem o ganho operacional. A definição de proventos não resolve esse teste; neutralidade será revista com evidência de caixa residual e retorno dos projetos.",
+        "titulo": "Remuneração pode coexistir com retorno insuficiente"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-16",
+    "dados_simulados": false,
+    "data": "2026-12-16",
+    "ficha": [
+      {
+        "fato": "val.BR_PETROBRAS.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 39,04"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,74%"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.wacc",
+        "rotulo": "WACC",
+        "valor": "10,28%"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "3,2x"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,0x"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 60,01"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "Em revisão"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-16",
+        "id": "F1",
+        "instituicao": "CVM / Petrobras",
+        "publicado_em": "2026-12-10",
+        "tipo": "Regulador",
+        "titulo": "Forma de distribuição da remuneração aos acionistas",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1599431&numSequencia=1124137&numVersao=1"
+      },
+      {
+        "consultado_em": "2026-12-16",
+        "id": "F2",
+        "instituicao": "CVM / Petrobras",
+        "publicado_em": "2026-11-23",
+        "tipo": "Regulador",
+        "titulo": "Plano de negócios e financiabilidade",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1592735&numSequencia=1117441&numVersao=1"
+      },
+      {
+        "consultado_em": "2026-12-16",
+        "id": "F3",
+        "instituicao": "Petrobras / BME",
+        "publicado_em": "2026-11-11",
+        "tipo": "Relações com investidores",
+        "titulo": "Desempenho financeiro trimestral",
+        "url": "https://www.bolsasymercados.es/dam/descargas/latibex/avisos-hr/2026/petrobras/2026-11-11-financial-performance-3q26.pdf"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Retorno realizado dos projetos diverge do custo de capital.",
+      "Caixa após investimento e arrendamentos altera sustentabilidade da remuneração.",
+      "Novo resultado ou mudança formal de projeções exige revisão da tese."
+    ],
+    "governanca": "A aprovação do plano pelo conselho não elimina a necessidade de avaliar cada projeto e o uso efetivo do capital. A remuneração comunicada deve permanecer separada de nossa avaliação de sustentabilidade financeira (CVM, 23/11/2026 e 10/12/2026).",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Monitorar geração operacional, investimento caixa, arrendamentos e dívida. Rever a neutralidade se o retorno realizado e a geração residual confirmarem ou frustrarem a financiabilidade do plano.",
+        "titulo": "Retorno e compromissos"
+      }
+    ],
+    "issuer_id": "BR_PETROBRAS",
+    "lacunas_de_dados": [
+      "Alvo, cenários e retorno esperado do modelo permanecem em revisão.",
+      "Sem nova conciliação integral do resultado trimestral e capital de giro nesta atualização.",
+      "Sem leitura integral da teleconferência e de todas as comunicações posteriores ao plano.",
+      "Sem evidência suficiente sobre retorno individual dos projetos ou consenso efetivamente precificado."
+    ],
+    "modelo_de_cobertura": "2026-12-15",
+    "negocio": "Companhia integrada de exploração, produção, refino e comercialização de energia. O plano aprovado em 23/11/2026 mantém E&P prioritário e prevê diversificação. Integração oferece flexibilidade industrial; o retorno depende de execução, margem realizada e disciplina financeira (CVM, 23/11/2026).",
+    "nome": "Petrobras",
+    "o_que_mudou": "Desde a nota de 24/11/2026, a companhia definiu em 10/12/2026 a composição da remuneração do 3T26. Atualizamos os fatos de mercado e mantemos neutralidade e baixa convicção; o alvo segue em revisão. Esta atualização não presume ausência de outros eventos nem revisão uniforme das projeções operacionais.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_COSAN",
+        "nome": "Cosan"
+      },
+      {
+        "issuer_id": "BR_PRIO",
+        "nome": "PRIO"
+      },
+      {
+        "issuer_id": "BR_RECV",
+        "nome": "PetroRecôncavo"
+      },
+      {
+        "issuer_id": "BR_ULTRAPAR",
+        "nome": "Ultrapar"
+      },
+      {
+        "issuer_id": "BR_VIBRA",
+        "nome": "Vibra Energia"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O comunicado de 10/12/2026 define a forma de distribuição dos proventos do 3T26. Pagamento anunciado não prova capacidade de repetir a remuneração; nossa hipótese exige caixa residual persistente após compromissos.",
+        "titulo": "Remuneração e recorrência têm horizontes distintos"
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.BR_PETROBRAS.pl_fwd",
+            "nome": "P/L à frente (consenso público)",
+            "valor": "3,2x"
+          },
+          {
+            "fato": "val.BR_PETROBRAS.pb",
+            "nome": "Preço sobre valor patrimonial",
+            "valor": "1,0x"
+          },
+          {
+            "fato": "val.BR_PETROBRAS.preco_alvo",
+            "nome": "Preço-alvo de 12 meses",
+            "valor": "Em revisão"
+          }
+        ],
+        "texto": "P/L à frente de 3,2x e patrimônio a 1,0x devem ser confrontados com retorno econômico dos projetos. O alvo segue Em revisão; não recuperamos referências antigas como se fossem vigentes.",
+        "titulo": "Múltiplos não encerram a análise"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A combinação de E&P com refino e comercialização oferece alternativas de monetização. A vantagem econômica será avaliada pela conversão de capacidade em caixa, não pela dimensão do orçamento.",
+        "titulo": "Integração exige retorno"
+      }
+    ],
+    "publicada_em": "2026-12-17T01:41:53.125096+00:00",
+    "resumo": "Mantemos visão neutra e convicção baixa. A definição da forma dos proventos do 3T26 melhora a visibilidade do pagamento, mas não altera o teste de caixa recorrente após investimento e arrendamentos. O alvo permanece Em revisão e o rating Em revisão. Preço de referência R$ 39,04 não constitui evidência isolada de desconto.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Execução de projetos pode absorver a geração operacional e restringir flexibilidade de distribuição. A disciplina anunciada requer comprovação econômica."
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "BR_PETROBRAS.vol_3m",
+            "nome": "Volatilidade anualizada em USD — 3 meses",
+            "valor": "50,30%"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Volatilidade em dólares de 50,30% exige cautela; oscilações de preço não identificam sua causa nem asseguram reversão."
+      }
+    ],
+    "setor": "Energia",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Petrobras: remuneração definida não substitui prova de retorno do capital",
+    "tom_gestao": "não avaliado",
+    "ultimo_resultado": "O relatório financeiro do 3T26 permanece referência documental. Nesta atualização não reconstruímos a conciliação integral entre resultado ajustado, capital de giro e compromissos de caixa; evitamos extrapolar lucro contábil para capacidade recorrente de remuneração (Petrobras/BME, 11/11/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O plano distingue projetos em implantação e em avaliação. Julgamos que a seleção econômica e a sequência dos desembolsos determinarão se expansão cria valor.",
+        "vetor": "Disciplina de investimento"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "val.BR_PETROBRAS.ke",
+            "nome": "Custo de capital próprio",
+            "valor": "13,74%"
+          },
+          {
+            "fato": "val.BR_PETROBRAS.wacc",
+            "nome": "Custo médio ponderado de capital",
+            "valor": "10,28%"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Ke de 13,74% e WACC de 10,28% são referências distintas. Avaliar retorno e fluxos com convenções coerentes, sem inferir margem de segurança do múltiplo isolado.",
+        "vetor": "Custo de capital"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

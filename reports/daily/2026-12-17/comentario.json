@@ -1,0 +1,15 @@
+{
+  "mind": "codex",
+  "headline": "CDP registra {{fact:day.ret}}; ganhos nas compras são absorvidos pelas vendas",
+  "paragraphs": [
+    "No pregão de 17/12/2026, a carteira simulada registrou {{fact:day.ret}}, com resultado de {{fact:day.pnl_usd}} e patrimônio de {{fact:nav}}. O retorno no mês ficou em {{fact:mtd.ret}} e, desde o início, em {{fact:itd.ret}}. A valorização dos ativos comprados, com contribuição de {{fact:attr.long}}, foi absorvida pelo lado vendido, que respondeu por {{fact:attr.short}}.",
+    "Entre as posições compradas, {{fact:top.contrib.1.name}} contribuiu {{fact:top.contrib.1.contrib}}; {{fact:top.contrib.2.name}} contribuiu {{fact:top.contrib.2.contrib}}; {{fact:top.contrib.3.name}} contribuiu {{fact:top.contrib.3.contrib}}. Entre as posições vendidas, {{fact:top.detract.1.name}} respondeu por {{fact:top.detract.1.contrib}}; {{fact:top.detract.2.name}} respondeu por {{fact:top.detract.2.contrib}}; {{fact:top.detract.3.name}} respondeu por {{fact:top.detract.3.contrib}}. A parcela fatorial foi de {{fact:attr.factor}} e a específica de {{fact:attr.specific}}; o financiamento contribuiu {{fact:attr.financing}}.",
+    "O ambiente de valorização das bolsas observado na cobertura pública do UOL de 17/12/2026 é consistente com o avanço do índice Ibovespa de {{fact:mkt.BVSP.ret_1d}} em moeda local. Esse movimento contextualiza a sessão, sem estabelecer causalidade para o resultado de cada emissor.",
+    "A volatilidade ex-ante encerrou em {{fact:risk.ex_ante_vol}}, na banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}} e exposição bruta de {{fact:risk.gross}}. A exposição líquida de {{fact:risk.net}} permanece acima do limite de neutralidade e requer revisão no próximo rebalanceamento. O VaR diário ficou em {{fact:risk.var_1d}} e o drawdown em {{fact:dd.current}}. A carteira vigente foi mantida; a decisão anteriormente recusada não foi efetivada fora do leilão de sua data."
+  ],
+  "risk_flags": [
+    "Exposição líquida de {{fact:risk.net}} acima do limite de neutralidade; revisão no próximo rebalanceamento.",
+    "Índice Merval ausente; divergências de paridade em Braskem e CSN e revisões retrospectivas de preços não aplicadas permanecem declaradas.",
+    "DADOS SIMULADOS: carteira, execução e resultados hipotéticos com preços reais. Limitações de fundamentos, câmbio e aluguel preservadas."
+  ]
+}

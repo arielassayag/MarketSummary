@@ -299,3 +299,22 @@ def test_manifesto_do_risco_preserva_formas_seladas_da_reconciliacao():
     assert reconciled["manifest"]["price_reconciliations"] == {"fonte": "1" * 64}
     assert reconciled["manifest_sha256"] != legacy["manifest_sha256"]
     assert reconciled["tables_sha256"] == legacy["tables_sha256"]
+
+
+def test_fontes_por_corte_isoladas_entre_verificacoes(monkeypatch):
+    carregados = []
+    dia = date(2026, 12, 16)
+    anterior = date(2026, 12, 15)
+
+    def carregar(*, as_of):
+        carregados.append(as_of)
+        return SimpleNamespace(truncate=lambda d: (d, len(carregados)))
+
+    monkeypatch.setattr(rd, "market_data", lambda valor: {"corte": valor})
+    fonte = rd.fontes_por_corte(carregar)
+    assert fonte(dia) == {"corte": (dia, 1)}
+    assert fonte(anterior) == {"corte": (anterior, 2)}
+    assert fonte(dia) == {"corte": (dia, 1)}
+    outra = rd.fontes_por_corte(carregar)
+    assert outra(dia) == {"corte": (dia, 3)}
+    assert carregados == [dia, anterior, dia]

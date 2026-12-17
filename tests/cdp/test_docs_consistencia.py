@@ -406,8 +406,11 @@ def test_routines_playbooks_and_skills_are_consistent():
 
 def test_automacao_schedules_match_rotinas_yaml():
     texto = _ler("docs/cdp/AUTOMACAO.md")
+    agendas = ro.exportar_codex(ROT)["automacoes_do_app"]
+    assert len(agendas) == 2
+    for agenda in agendas:
+        assert "`" + agenda["agenda"] + "`" in texto
     for t in ROT.tarefas.values():
-        assert f"`{ro.rrule(t)}`" in texto, (t.id, ro.rrule(t))
         assert f"`{t.cron_utc}`" in texto, (t.id, t.cron_utc)
         assert f"`{t.id}`" in texto, t.id
     assert ro.exportar_markdown(ROT) in _ler("AGENTS.md")

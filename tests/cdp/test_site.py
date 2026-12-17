@@ -531,6 +531,40 @@ def test_banned_terms_spare_third_party_headlines_but_not_house_text(site_sintet
     assert f"nota.md: termo vedado no portal ('{casa_de_dados}')" in "\n".join(st.conferir(s))
 
 
+def test_indice_urls_preserva_enderecos_aninhados_pontuacao_e_limites():
+    curto = "https://veiculo.test/termo"
+    longo = curto + ",pagina[1]"
+    outro = "http://local.test/outra"
+    urls = sorted([curto, longo, outro, "https://origem.test/?destino=" + curto],
+                  key=len, reverse=True)
+    indice = st._IndiceURLs(urls)
+    for texto in (
+        f"{curto},texto", f"{longo},texto", f"({outro}) {curto}0", f"{curto}/outra",
+        f"{curto},{outro}", f"https://origem.test/?destino={curto}",
+        f"https://terceiro.test/?destino={curto}", f"{curto}{outro}",
+        f'"{curto}"<{longo}>', f"{curto}\t{curto}\n{curto}", f"{curto}.",
+        f"{curto}#parte", f"{curto}?pagina", f"{curto}{longo}0", "texto sem endereço",
+    ):
+        esperado = texto
+        for url in urls:
+            esperado = re.sub(re.escape(url) + r"(?=$|[\s\"'<>{}\[\]),])", "", esperado)
+        assert indice.retirar(texto) == esperado
+
+
+def test_indice_urls_so_isenta_url_exata_sem_percorrer_o_catalogo_por_arquivo(monkeypatch):
+    termo = "termo-proibido"
+    regra = re.compile(termo)
+    url = f"https://veiculo.test/{termo}?a=1&b=2"
+    indice = st._IndiceURLs([url, *(f"https://outro.test/{i}" for i in range(1000))])
+    monkeypatch.setattr(st, "_retirar_urls_literais",
+                        lambda *args: pytest.fail("Varredura literal fora de bloco ambíguo"))
+    for texto in (html.escape(url), json.dumps(url).replace("/", r"\/"), f"({url})"):
+        assert st.termos_vedados(texto, regra, urls_terceiros=indice) is None
+    for texto in (url + "0", url + "#mais", f"{url} {termo}", f"{termo} ({url})",
+                  "https://outra-fonte.test/" + termo):
+        assert st.termos_vedados(texto, regra, urls_terceiros=indice) == termo
+
+
 def test_news_display_neutralizes_paid_names_and_preserves_raw_evidence():
     """O título público neutraliza a citação; objeto original, URL e hash da pesquisa permanecem."""
     from types import SimpleNamespace
@@ -598,3 +632,44 @@ def test_neutralized_news_keep_the_verified_public_url(site_sintetico, tmp_path)
     assert st.termos_vedados(casa, vedados, terceiros, urls_terceiros=urls) == nome
     assert st.termos_vedados(json.dumps({"url": url + "0"}), vedados,
                             urls_terceiros=urls) == nome.lower()
+
+
+def test_notas_de_leitura_preservam_os_originais_e_exigem_a_edicao_exata():
+    arquivos = [st.Arquivo(f"dados/relatorios/{pasta}/relatorio.html", None, "relatorios",
+                           "Relatório", sha256=digest)
+                for pasta, digest, _ in st._NOTAS_DE_LEITURA]
+
+    def pagina(demo=False):
+        return st.pagina_dados(st.carregar_site(ROOT), arquivos, commit=COMMIT, agora=AGORA,
+                               demo=demo, indexar=False, verificacao={"ok": True}, tem_og=False)
+
+    assert "Notas de leitura" not in pagina(demo=True)
+    real = pagina()
+    assert "Lithium Argentina (LAR)" in real and "exposição líquida após custos" in real
+    assert f"{COMMIT}/docs/cdp/REVISAO_OPERACIONAL_2026-12-16.md" in real
+    arquivos[0].sha256 = "0" * 64
+    assert "exposição líquida após custos" not in pagina()
+    arquivos[1].destino = "dados/relatorios/daily/2026-12-17/relatorio.html"
+    assert "Notas de leitura" not in pagina()
+
+
+def test_anexo_compactado_preserva_bytes_e_catalogo(tmp_path):
+    original = tmp_path / "corte.json"
+    original.write_bytes(b'{"teste":"DADOS SIMULADOS"}\n')
+    alvo = "dados/livro/track_record/risco_diario/2026-12-16.json"
+    for pasta in ("a", "b"):
+        saida = tmp_path / pasta
+        arq = st.Arquivo(alvo, "book/corte.json", "registro", "Risco")
+        st._copiar_dado(original, arq, saida)
+        assert arq.destino == alvo + ".gz"
+        assert st._descompactar(saida / arq.destino) == original.read_bytes()
+        pkg = json.loads(st.datapackage(st.carregar_site(ROOT), [arq], saida,
+                                        commit=COMMIT, agora=AGORA, demo=False))
+        item = pkg["resources"][0]
+        assert item["sha256_original"] == st.sha256_arquivo(original)
+        assert item["hash"] == "sha256:" + st.sha256_arquivo(saida / arq.destino)
+        assert item["mediatype"] == "application/gzip"
+    assert (tmp_path / "a" / arq.destino).read_bytes() == (tmp_path / "b" / arq.destino).read_bytes()
+    normal = st.Arquivo(alvo.replace("risco_diario", "records"), None, "registro", "Registro")
+    st._copiar_dado(original, normal, tmp_path)
+    assert normal.destino.endswith(".json") and (tmp_path / normal.destino).read_bytes() == original.read_bytes()

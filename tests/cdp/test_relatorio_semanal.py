@@ -23,7 +23,11 @@ from cdp.portfolio.execucao import (
     mic_da_linha,
     tabela_capacidade,
 )
-from cdp.research.comentario_semanal import build_weekly_factbook, modelo_valido
+from cdp.research.comentario_semanal import (
+    build_weekly_factbook,
+    modelo_valido,
+    render_comentario,
+)
 from cdp.workflow.agenda import agenda, weekly_report_status
 from cdp.workflow.book import Book, _booking_mismatches_fechamento
 from cdp.workflow.demo import DEMO_HISTORY_START, DEMO_MIND, DemoStore, write_demo_inputs
@@ -287,6 +291,55 @@ def test_missed_decision_friday_still_gets_its_weekly_report(perdida, cfg):
     assert d3["anterior"] == W2 and d3["semana"]["n"] == 5
     assert weekly_report_status(rt, datetime.combine(W3, time(22, 0), tzinfo=BRT))[
         "pendente"] is False
+
+
+def test_motivo_da_recusa_no_relatorio_e_no_exemplo(perdida, cfg):
+    out, _ = perdida
+    dados = calcular_semana(_rt(out, cfg, md_as_of=W3), W2)
+    dados["decisao"] = True
+    for motivo, esperado in (
+        ("NET FAIL: exposição resultante excede o limite após custos",
+         "limite de exposição líquida excedido após custos"),
+        ("KILL_SWITCH ativo: apenas reduções de posições já efetivadas são permitidas",
+         "kill switch ativo"),
+        ("outro erro", "motivo não classificado"),
+        ("", "motivo não informado"),
+    ):
+        dados["efetivacao_recusada"] = {"motivo": motivo}
+        fb = build_weekly_factbook(dados)
+        assert esperado in fb.facts["exec.motivo_recusa"].formatted
+        exemplo = modelo_valido(fb, [], montagem=True)
+        assert "Carteira inaugural montada" not in exemplo.resumo
+        texto = render_comentario(modelo_valido(fb, [], montagem=False), fb)
+        assert esperado in " ".join(texto["execucao"])
+        for da_mente in (True, False):
+            for relatorio in render_relatorio(dados, fb, texto, da_mente=da_mente,
+                                               problemas=[], cfg=cfg):
+                assert esperado in relatorio
+                assert "sem negociação" in relatorio
+                assert ("kill switch" in relatorio.lower()) == motivo.startswith("KILL_SWITCH")
+
+
+def test_rotulo_semanal_distingue_simulacao_de_precos_reais(perdida, cfg):
+    out, _ = perdida
+    dados = calcular_semana(_rt(out, cfg, md_as_of=W3), W2)
+    dados.update(is_synthetic=False, aviso="Dados reais de mercado.")
+    fb = build_weekly_factbook(dados)
+    texto = render_comentario(modelo_valido(fb, [], montagem=False), fb)
+    for relatorio in render_relatorio(dados, fb, texto, da_mente=False, problemas=[], cfg=cfg):
+        assert "carteira simulada com preços reais" in relatorio
+        assert "DADOS SIMULADOS de posições, execução e resultados" in relatorio
+        assert "dados sintéticos" not in relatorio
+
+
+def test_recusa_adulterada_impede_relatorio_semanal(perdida, cfg, monkeypatch):
+    def recusa_invalida(self, dia):
+        raise ValueError("recusa não confere com a trilha")
+
+    out, _ = perdida
+    monkeypatch.setattr(Book, "efetivacao_recusada", recusa_invalida)
+    with pytest.raises(ValueError, match="recusa não confere"):
+        calcular_semana(_rt(out, cfg, md_as_of=W3), W2)
 
 
 def test_stress_uses_structural_capacity_not_the_next_holiday(perdida, cfg):

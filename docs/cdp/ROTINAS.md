@@ -146,13 +146,12 @@ o sandbox padrão. Para sincronizar, fazer commit e push pelo código, o Codex p
 de escrita em `.git`: use **acesso total numa conta de usuário e num clone dedicados**
 (`docs/cdp/AUTOMACAO.md`, seção 5).
 
-Na instalação atual, por decisão do titular registrada em 06/10/2026, as 12 automações
-pertencem ao projeto AInotes e entram no executor dedicado interno `.cdp/rotinas`,
-em `main`, antes de executar o procedimento. O checkout de desenvolvimento não
-ganha identidade de executor. Os quadros `.cdp/AGENDAS.md` e `.cdp/TAREFAS.md`
-organizam horários, seis famílias e pendências. Conserve esse arranjo ao retomar;
-o roteiro abaixo é para uma instalação nova. As definições nativas ficam na pasta
-global do Codex, conforme [AUTOMACAO.md](AUTOMACAO.md), seção 5.1.
+Desde 16/12/2026, o projeto AInotes tem duas automações ativas do CDP, **Manhã**
+e **Tarde e noite**. Ambas usam o clone dedicado interno `.cdp/rotinas` em `main`.
+A pasta de desenvolvimento permanece sem identidade de executor. A tabela inicial
+enumera as rotinas internas, cada qual com seu gate e roteiro. A seção 5.1 de
+[AUTOMACAO.md](AUTOMACAO.md) descreve a distribuição dos horários e o que ocorre
+quando um disparo se atrasa.
 
 1. Conta do sistema e clone dedicados; `uv sync --extra dev --extra ai`; credencial do Git com
    push em `main` e no ramo `cdp-trava`. O script de preparação testa os dois
@@ -174,11 +173,10 @@ global do Codex, conforme [AUTOMACAO.md](AUTOMACAO.md), seção 5.1.
    Entre com a conta do plano (`codex login`).
 4. No app, abra o clone como projeto e use a **pasta do projeto** (sem worktree: a identidade e
    a trava são do clone).
-5. Gere as tarefas: `uv run python -m cdp rotinas exportar --alvo codex --formato md` — um bloco
-   por tarefa, com o nome, a agenda (RRULE no horário de Brasília) e o prompt a colar. Crie uma
-   tarefa agendada por bloco.
-6. Execute agora uma tarefa sem pendência (resposta "Sem execução: …") e confira
-   `uv run python -m cdp estado --formato md`.
+5. Gere os dois blocos com `uv run python -m cdp rotinas exportar --alvo codex --formato md`.
+   Crie uma tarefa por bloco. Preserve os apêndices de operação locais nas atualizações.
+6. Confira os horários e o seletor com `uv run pytest tests/cdp/test_agendamento_codex.py`.
+   Confira o estado com `uv run python -m cdp estado --formato md`.
 
 **Limites:** só com o computador ligado e o app aberto; as tarefas agendadas da web não acessam
 o repositório e o Codex Cloud não agenda tarefas. Sem acesso total, use o Codex CLI pelo

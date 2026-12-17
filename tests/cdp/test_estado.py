@@ -4,6 +4,7 @@ trailers dos commits, incidentes determinísticos (SLAs), próximo passo e o tex
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 import subprocess
 from datetime import date, datetime
@@ -135,6 +136,38 @@ def _incs(ag: dict, agora: datetime = AGORA, **kw) -> dict[str, str]:
     return {i["codigo"]: i["severidade"] for i in es.incidentes(ag, agora=agora, **args)}
 
 
+def test_pendencias_do_diario_sem_repetir_fechamento():
+    ag = _ag(
+        cobertura={"revisao_mensal": {"pendente": True, "data": "2026-10-30"}},
+        retificacao_editorial={"pendente": True, "relatorios": [
+            {"data": "2026-10-23", "pendente": False},
+            {"data": "2026-10-30", "pendente": True},
+        ]},
+        retificacao_financeira={"pendente": True, "datas_pendentes": ["2026-11-16", "2026-11-17"]},
+    )
+    pendencias = es._pendencias(ag)
+    assert [(p["tipo"], p["data"]) for p in pendencias] == [
+        ("revisao_mensal", date(2026, 10, 30)),
+        ("retificacao_editorial", date(2026, 10, 30)),
+        ("retificacao_financeira", date(2026, 11, 16)),
+        ("retificacao_financeira", date(2026, 11, 17)),
+    ]
+    md = es.para_markdown({"agora_brasilia": AGORA.isoformat(), "executor": {},
+                           "repositorio": {}, "pendencias": pendencias})
+    assert "revisão mensal da cobertura de 30/10/2026" in md
+    assert "retificação editorial semanal de 30/10/2026" in md
+    assert "retificação financeira de 16/11/2026 — sessão de operador" in md
+
+
+def test_pendencia_editorial_sem_data_por_falha_de_verificacao():
+    editorial = {"pendente": True, "relatorios": [], "problemas": ["recibo incompleto"]}
+    assert es._pendencias(_ag(retificacao_editorial=editorial)) == [
+        {"tipo": "retificacao_editorial", "data": None, "tarefa": "cdp-diario"}]
+    assert not es._pendencias(_ag(retificacao_editorial={"pendente": False},
+                                  retificacao_financeira={"pendente": False},
+                                  cobertura={"revisao_mensal": {"pendente": False}}))
+
+
 def test_incidents_table():
     assert _incs(_ag()) == {}
     assert _incs(_ag(kill_switch=True)) == {"KILL_SWITCH": "alta"}
@@ -165,12 +198,31 @@ def test_incidents_table():
     assert _incs(_ag(), portal={"defasado": True}) == {"PORTAL_DEFASADO": "media"}
 
 
-def test_risk_sla_needs_a_report_today(tmp_path):
-    ag = _ag()
+@pytest.mark.parametrize("pregao_b3", [True, False])
+def test_risk_sla_needs_both_reports_today(tmp_path, pregao_b3):
+    ag = _ag(pregao_b3_hoje=pregao_b3)
     tarde = datetime(2026, 10, 13, 17, 0, tzinfo=BRT)
-    assert _incs(ag, tarde, reports_root=tmp_path) == {"SLA_RISCO": "baixa"}
-    (tmp_path / "risk" / "2026-10-13").mkdir(parents=True)
-    assert _incs(ag, tarde, reports_root=tmp_path) == {}
+    pasta = tmp_path / "risk" / "2026-10-13"
+
+    def incidentes():
+        return _incs(ag, tarde, reports_root=tmp_path, raiz=ROOT)
+
+    alerta = {"SLA_RISCO": "baixa"}
+    assert incidentes() == alerta
+    pasta.mkdir(parents=True)
+    assert incidentes() == alerta
+    for hh, mm in [(13, 31), (13, 37), (16, 4)]:
+        t = tarde.replace(hour=hh, minute=mm)
+        f = pasta / f"risco_{t:%H%M}.json"
+        f.write_text(json.dumps({"gerado_em": t.isoformat(), "status": "ok",
+                                 "data": t.date().isoformat()}))
+        assert incidentes() == alerta
+        f.with_suffix(".md").write_text("Relatório de risco")
+    assert incidentes() == {}
+    f.write_text("incompleto")
+    assert incidentes() == alerta
+    ag["data_de_inicio"] = tarde.date()
+    assert incidentes() == {}
 
 
 def test_cli_markdown_and_sla_exit_code(raiz, tmp_path, capsys):
@@ -256,3 +308,27 @@ def test_cloud_session_with_executor_identity_is_warned(raiz, rt):
     assert es.estado(rt, raiz, agora=AGORA, rapido=True,
                      env={"CDP_EXECUTOR": "local-pc"})["avisos"] == []
     assert e["mente"] is None
+
+
+@pytest.mark.parametrize("alvo", ["track_record", "track_record_shadow", "mercado"])
+def test_excecao_de_verificacao_nao_pode_produzir_integro(rt, monkeypatch, alvo):
+    from cdp.data.store import MarketStore
+    from cdp.workflow.track_record import TrackRecord
+
+    def erro(self):
+        raise OSError("falha de leitura simulada")
+
+    if alvo == "mercado":
+        monkeypatch.setattr(MarketStore, "verify_chain", erro)
+    else:
+        verificar = TrackRecord.verify
+
+        def parcial(self):
+            if self.root.name == alvo:
+                return erro(self)
+            return verificar(self)
+
+        monkeypatch.setattr(TrackRecord, "verify", parcial)
+    ok, mensagens = rt.verify_all()
+    assert not ok
+    assert any("OSError" in m for m in mensagens)

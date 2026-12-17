@@ -592,6 +592,8 @@ def render_daily_report(record: DailyRecord, history: list[DailyRecord], comment
     chain_ok, chain_problems = verify_record_chain(chain)
     labels = [PAPER_TRADING_TEXT,
               f"Aviso de dados: {notice or NA}"]
+    if not synthetic:
+        labels.append(f"{SIMULATED_DATA_NOTICE} de posições, execução e resultados")
     if not chain_ok:
         labels.insert(0, "ALERTA DE INTEGRIDADE: cadeia de hashes do track record NÃO CONFERE ("
                       + "; ".join(chain_problems[:3]) + ")")
@@ -620,7 +622,8 @@ def render_daily_report(record: DailyRecord, history: list[DailyRecord], comment
 
     ai_comment = f"[{AI_LABEL}]" in (commentary_md or "")
     s = Section("Comentário do dia", ai=ai_comment)
-    s.blocks.append(Block("md", _sem_mente(commentary_md or "") or "Comentário indisponível.",
+    comentario = R.nomes_no_texto(_sem_mente(commentary_md or ""))
+    s.blocks.append(Block("md", comentario or "Comentário indisponível.",
                           ai=ai_comment))
     sections.append(s)
 
@@ -1067,6 +1070,8 @@ def render_weekly_report(week: date, proposal: Proposal, decision: Decision | No
               "código (números só do código)",
               f"Decisão autônoma assinada por {_decisor(decision)}",
               PAPER_TRADING_TEXT, f"Aviso de dados: {notice}"]
+    if not synthetic:
+        labels.append(f"{SIMULATED_DATA_NOTICE} de posições, execução e resultados")
     decision_problems = _decision_problems(decision, proposal) if decision is not None else []
     if decision_problems:
         labels.insert(0, "ALERTA DE INTEGRIDADE: a decisão NÃO CONFERE com a proposta exibida ("

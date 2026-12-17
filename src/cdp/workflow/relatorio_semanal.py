@@ -567,6 +567,8 @@ def calcular_semana(rt: Runtime, d: date, md: MarketData | None = None) -> dict[
     if not dia_de_relatorio(rt, d):
         raise ValueError(f"{d} não é dia de montagem da regra semanal (o relatório semanal é da "
                          "noite do dia de montagem).")
+    # Uma recusa que diverge da trilha impede o relatório. Só a ausência retorna None.
+    recusa = b.efetivacao_recusada(d)
     prev_rec = next((r for r in reversed(records) if r.date < d), None)
     anteriores = [r.date for r in records if r.date < d and dia_de_relatorio(rt, r.date)]
     prev_key = anteriores[-1] if anteriores else None
@@ -650,28 +652,19 @@ def calcular_semana(rt: Runtime, d: date, md: MarketData | None = None) -> dict[
         "is_synthetic": bool(rec.is_synthetic), "aviso": rec.data_notice,
         "snapshot_id": f"registro-{(rec.record_hash or '')[:12]}",
         "alertas": list(rec.alerts),
-        "efetivacao_recusada": _recusa(b, d),
+        "efetivacao_recusada": recusa,
     }
 
 
-def _recusa(book: Any, d: date) -> dict[str, Any] | None:
-    """Efetivação recusada no leilão do dia de montagem ``d`` (decisão caducada) ou ``None``."""
-    try:
-        return book.efetivacao_recusada(d)
-    except (ValueError, OSError, AttributeError):
-        return None
-
-
-def _texto_recusa(dados: Mapping[str, Any]) -> str:
+def _texto_recusa(dados: Mapping[str, Any], motivo: str) -> str:
     """Parágrafo do código (não da IA) quando a efetivação do dia de montagem foi recusada."""
     d: date = dados["data"]
     caixa = bool(dados.get("montagem"))
-    return (f"Efetivação recusada: a carteira decidida para {d:%d/%m/%Y} não foi montada no "
-            "leilão de fechamento (kill switch ligado: só redução de risco). A decisão caducou "
-            "e não será efetivada depois; "
-            + ("o fundo inicia o histórico em caixa, sem posições"
-               if caixa else "a carteira anterior foi mantida, sem negociação")
-            + ", e a próxima data de montagem decide de novo.")
+    efeito = ("O fundo inicia o histórico em caixa, sem posições."
+              if caixa else "A carteira anterior foi mantida, sem negociação.")
+    return (f"A efetivação da carteira de {d:%d/%m/%Y} foi recusada no leilão de fechamento "
+            f"({motivo}). A decisão caducou e não será efetivada depois. {efeito} "
+            "A próxima data de montagem exige nova decisão.")
 
 
 def factbook_semana(dados: Mapping[str, Any]) -> FactBook:
@@ -817,26 +810,27 @@ def _risk_rows(rk: Mapping[str, Any]) -> list[list[str]]:
 def render_relatorio(dados: Mapping[str, Any], fb: FactBook, texto: Mapping[str, Any], *,
                      da_mente: bool, problemas: Sequence[str], cfg: Any) -> tuple[str, str]:
     """Markdown e HTML do relatório semanal (números do código; texto da mente rotulado IA)."""
-    from .reports import Document, Section, to_html, to_markdown
+    from .reports import PAPER_TRADING_LABEL, Document, Section, to_html, to_markdown
 
     d: date = dados["data"]
     sem, itd, ex, rk = dados["semana"], dados["desde_inicio"], dados["execucao"], dados["risco"]
     montagem = bool(dados["montagem"])
     decisao = bool(dados.get("decisao", True))
     recusa = dados.get("efetivacao_recusada")
+    motivo = fb.facts["exec.motivo_recusa"].formatted if recusa else ""
     nomes: Mapping[str, str] = dados.get("nomes") or {}
     titulo = ("Relatório semanal de resultado — efetivação recusada" if recusa
               else "Relatório de montagem da carteira" if montagem
               else "Relatório semanal de resultado")
     ia = da_mente
     if recusa and not da_mente:
-        # O texto determinístico descreve uma montagem que não ocorreu: fica só o do código.
-        texto = {**texto, "resumo": _texto_recusa(dados), "desempenho_semana": [],
+        # O resumo da recusa já explica a caducidade e a situação da carteira.
+        texto = {**texto, "resumo": _texto_recusa(dados, motivo), "desempenho_semana": [],
                  "desempenho_desde_inicio": [], "atribuicao": [], "execucao": []}
     secs: list[Section] = []
     s = Section("Resumo", ai=ia)
     if recusa and da_mente:
-        s.p(_texto_recusa(dados))
+        s.p(_texto_recusa(dados, motivo))
     s.p(texto["resumo"], ai=ia)
     secs.append(s)
 
@@ -902,8 +896,8 @@ def render_relatorio(dados: Mapping[str, Any], fb: FactBook, texto: Mapping[str,
 
     s = Section("Execução no leilão de fechamento")
     if recusa:
-        s.p("Sem negociação no fechamento: efetivação recusada (kill switch ligado); giro, "
-            "custos e implementation shortfall sem objeto nesta semana.")
+        s.p(f"A efetivação foi recusada ({motivo}). Sem negociação no fechamento, "
+            "não houve giro nem custos de execução. O implementation shortfall não se aplica.")
     elif not decisao or ex.get("manter"):
         s.p("Sem negociação no fechamento (carteira mantida): giro, custos e implementation "
             "shortfall sem objeto nesta semana.")
@@ -1052,9 +1046,10 @@ def render_relatorio(dados: Mapping[str, Any], fb: FactBook, texto: Mapping[str,
             ("Vol ex-ante efetiva", _pct(e.get("vol")),
              f"{_meta_txt(rk, 'meta')} · piso {_pct(rk.get('banda_min'))}"),
             idio_kpi]
+    labels = ([SIMULATED_DATA_NOTICE, "carteira simulada"] if synthetic else
+              [PAPER_TRADING_LABEL, f"{SIMULATED_DATA_NOTICE} de posições, execução e resultados"])
     doc = Document(title=f"{dados['fundo']} — {titulo}", subtitle=f"Fechamento de {d:%d/%m/%Y}",
-                   labels=([SIMULATED_DATA_NOTICE, "carteira simulada"] if synthetic
-                           else ["carteira simulada com preços reais"]),
+                   labels=labels,
                    synthetic=synthetic, data_notice=notice, sections=secs, kpis=kpis)
     return to_markdown(doc), to_html(doc)
 

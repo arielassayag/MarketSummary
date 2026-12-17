@@ -55,7 +55,7 @@ from .. import SIMULATED_DATA_NOTICE
 from ..audit import AuditLog
 from ..calendar import chave_da_semana, previous_data_session, previous_session
 from ..config import FundConfig
-from ..contracts import DailyPosition, DailyRecord, Proposal, Side
+from ..contracts import DailyPosition, DailyRecord, DecisionType, Proposal, Side
 from ..hashing import sha256_obj
 from . import rotulos as R
 from .daily import drawdown_stage_action, short_entry_prices
@@ -840,8 +840,10 @@ def _kill_switch_info(rt: Runtime) -> dict:
 
 
 def _pending_decision(rt: Runtime, as_of: date) -> dict | None:
-    """Decisão gravada e ainda não efetivada (executa no fechamento, MOC): o dia de montagem
-    decidido mais recente até ``as_of``, se ainda sem efetivação no livro."""
+    """Última decisão até ``as_of``, se aprovada e sem efetivação ou caducidade.
+
+    Um fechamento atrasado pode estar pendente sem autorizar execução no pregão atual.
+    """
     b = rt.book
     try:
         decided = [w for w in b.list_weeks() if w <= as_of and b.list_decisions(w)]
@@ -856,6 +858,8 @@ def _pending_decision(rt: Runtime, as_of: date) -> dict | None:
             return None
         version = max(decisions)
         dec = decisions[version]
+        if dec.decision != DecisionType.APPROVE or b.efetivacao_recusada(week) is not None:
+            return None
         prop = b.load_proposal(week, version)
     except (ValueError, OSError) as exc:
         return {"semana": week, "erro": _clip(str(exc), 300)}
@@ -1044,11 +1048,14 @@ def run_risk_monitor(rt: Runtime, *, as_of: date | None = None, live: bool = Fal
     inception = history_all[0].nav_start_usd
     proposal, notes = _live_proposal(rt, rec)
     limitations += notes
+    aviso = rec.data_notice or cfg.fund.track_record_type
+    if SIMULATED_DATA_NOTICE not in aviso.upper():
+        rotulo = SIMULATED_DATA_NOTICE if rec.is_synthetic else (
+            f"{SIMULATED_DATA_NOTICE} de posições, execução e resultados")
+        aviso = f"{rotulo} — {aviso}"
     out.update({
         "status": "ok",
-        "aviso": (f"{SIMULATED_DATA_NOTICE} — {rec.data_notice}" if rec.is_synthetic
-                  and SIMULATED_DATA_NOTICE not in rec.data_notice.upper()
-                  else rec.data_notice or cfg.fund.track_record_type),
+        "aviso": aviso,
         "base": {"registro": rec.date, "registro_hash": rec.record_hash,
                  "semana_vigente": rec.live_book_week,
                  "proposta_vigente": proposal.proposal_id if proposal else None},
@@ -1270,6 +1277,8 @@ def render_risk_markdown(res: dict, cfg: FundConfig) -> str:
     if pend:
         if "erro" in pend:
             L.append(f"- Decisão da semana {pend['semana']}: erro ao ler ({pend['erro']})")
+        elif pend.get("executavel_no_pregao") is False:
+            L.append(f"- Decisão da semana {pend['semana']} sem execução neste pregão.")
         else:
             L.append(f"- Decisão da semana {pend['semana']} gravada, a executar no fechamento: "
                      f"vol ex-ante {_pct(pend.get('vol_ex_ante'))}, beta "

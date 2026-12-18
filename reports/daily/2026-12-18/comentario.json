@@ -1,0 +1,15 @@
+{
+  "mind": "codex",
+  "headline": "CDP registra {{fact:day.ret}}; perdas nas vendas e custos de rebalanceamento pesam no resultado",
+  "paragraphs": [
+    "No pregão de 18/12/2026, a carteira simulada registrou {{fact:day.ret}}, com resultado de {{fact:day.pnl_usd}} e patrimônio de {{fact:nav}}. O retorno no mês ficou em {{fact:mtd.ret}} e, desde o início, em {{fact:itd.ret}}. O lado comprado contribuiu {{fact:attr.long}}, enquanto o vendido respondeu por {{fact:attr.short}}. Os custos de execução contribuíram {{fact:attr.costs}} e o financiamento, {{fact:attr.financing}}.",
+    "Na carteira que atravessou a sessão, entre as posições compradas, {{fact:top.contrib.1.name}} contribuiu {{fact:top.contrib.1.contrib}}; {{fact:top.contrib.2.name}} contribuiu {{fact:top.contrib.2.contrib}}; {{fact:top.contrib.3.name}} contribuiu {{fact:top.contrib.3.contrib}}. Também nas compras, {{fact:top.detract.1.name}} respondeu por {{fact:top.detract.1.contrib}} e {{fact:top.detract.3.name}} respondeu por {{fact:top.detract.3.contrib}}. Na posição vendida encerrada no rebalanceamento, {{fact:top.detract.2.name}} respondeu por {{fact:top.detract.2.contrib}}. A atribuição específica foi de {{fact:attr.specific}} e a fatorial, de {{fact:attr.factor}}.",
+    "A cobertura pública do UOL de 18/12/2026 destacou a apreciação do real e a avaliação das contas públicas após a aprovação do orçamento federal. Nos dados de fechamento da carteira, o Ibovespa variou {{fact:mkt.BVSP.ret_1d}} em moeda local. Esse contexto não estabelece causalidade para o resultado individual dos emissores.",
+    "A decisão da semana foi efetivada no leilão de fechamento simulado. A carteira encerrou com {{fact:risk.n_long}} posições compradas e {{fact:risk.n_short}} vendidas, exposição bruta de {{fact:risk.gross}} e líquida de {{fact:risk.net}}. A volatilidade ex-ante ficou em {{fact:risk.ex_ante_vol}}, dentro da banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}}. O VaR diário ficou em {{fact:risk.var_1d}} e o drawdown, em {{fact:dd.current}}. Ordens abaixo da banda de não-negociação preservaram diferenças entre a proposta e a execução."
+  ],
+  "risk_flags": [
+    "DADOS SIMULADOS: carteira, execução e resultados hipotéticos com preços reais.",
+    "Merval sem barra no pregão; divergências de paridade em Braskem e CSN e revisões retrospectivas não aplicadas permanecem declaradas.",
+    "Limitações de fundamentos, câmbio, aluguel e notícias preservadas; a atribuição fatorial usa estimação com exposições da sessão anterior."
+  ]
+}

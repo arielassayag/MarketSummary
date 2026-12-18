@@ -1,0 +1,300 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-15",
+    "manifest_sha256": "86c119e7da3a40e5d7c3cb1765c7c1f343fbcc4e9e27322d7607394c7d9b2fc8",
+    "modelo_as_of": "2026-12-15"
+  },
+  "conviccao": 1,
+  "data": "2026-12-17",
+  "hashes": {
+    "contexto": "5e82d8ccd2c056ffaa2ab00fe68f0f8b8a5eccce66db5745e30846fcfa66aa9e",
+    "factbook": "6eea79dfb97264019b95ac9abcf04b57c03a3c15dc6c1660ff1bb7b0f93ead0d",
+    "nota_json": "10e5ba2918287585f16999a8a36418ecfdb59f900fe75de758e57665b98e0247"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_ITAU",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": null,
+  "published_at": "2026-12-18T01:44:37.295428+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A apresentação mostra retorno também sob hipótese de capital de referência. Essa simulação não substitui capital efetivo nem decisão de distribuição.",
+        "titulo": "Capital após distribuições"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [],
+    "cenarios": {
+      "base": "Disciplina de risco com crescimento moderado; alvo R$ 37,00.",
+      "otimista": "Serviços e margem remuneram risco e capital; alvo R$ 42,89.",
+      "pessimista": "Crédito e despesas pressionam retorno; alvo R$ 31,95."
+    },
+    "comentario_valuation": "Retorno esperado +5,90%, alpha relativo -21,88% e ke 14,72% preservam a distinção entre retorno absoluto e relativo. Consenso R$ 46,81 e diferença -20,95% não provam expectativas incorporadas à cotação. P/L à frente 7,6x e preço sobre patrimônio 1,8x precisam de bases comparáveis; pares combinam bancos, seguros e infraestrutura financeira.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A cautela enfraquece com margem recorrente persistente e crédito estável em base comparável; a tese favorável perde força se alienações ocultarem deterioração da carteira remanescente.",
+        "titulo": "Retorno pode superar a avaliação"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-17",
+    "dados_simulados": false,
+    "data": "2026-12-17",
+    "ficha": [
+      {
+        "fato": "val.BR_ITAU.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 37,61"
+      },
+      {
+        "fato": "val.BR_ITAU.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 37,00"
+      },
+      {
+        "fato": "val.BR_ITAU.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-1,61%"
+      },
+      {
+        "fato": "val.BR_ITAU.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.BR_ITAU.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "A"
+      },
+      {
+        "fato": "val.BR_ITAU.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 42,89"
+      },
+      {
+        "fato": "val.BR_ITAU.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "36,49%"
+      },
+      {
+        "fato": "val.BR_ITAU.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 31,95"
+      },
+      {
+        "fato": "val.BR_ITAU.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "27,95%"
+      },
+      {
+        "fato": "val.BR_ITAU.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "14,72%"
+      },
+      {
+        "fato": "val.BR_ITAU.wacc",
+        "rotulo": "WACC",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_ITAU.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_ITAU.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+5,90%"
+      },
+      {
+        "fato": "val.BR_ITAU.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-21,88%"
+      },
+      {
+        "fato": "val.BR_ITAU.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "7,6x"
+      },
+      {
+        "fato": "val.BR_ITAU.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,8x"
+      },
+      {
+        "fato": "val.BR_ITAU.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 46,81"
+      },
+      {
+        "fato": "val.BR_ITAU.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-20,95%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F1",
+        "instituicao": "SEC / Itaú Unibanco",
+        "publicado_em": "2026-11-03",
+        "tipo": "Regulador",
+        "titulo": "Comunicado de resultados gerenciais",
+        "url": "https://www.sec.gov/Archives/edgar/data/1132597/000113259726000271/pressrelease_3q26.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F2",
+        "instituicao": "SEC / Itaú Unibanco",
+        "publicado_em": "2026-11-04",
+        "tipo": "Regulador",
+        "titulo": "Apresentação da reunião pública de resultados",
+        "url": "https://www.sec.gov/Archives/edgar/data/1132597/000113259726000275/call_3q26xeng.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Crédito retido e margem mudam em base comparável.",
+      "Revisão formal de projeções operacionais ou tributárias."
+    ],
+    "governanca": "A leitura de capital deve distinguir lucro contábil, ajustes gerenciais e capacidade regulatória de distribuição. Não inferimos remuneração extraordinária de folga prudencial; direitos societários e partes relacionadas seguem sem revisão integral nesta consulta.",
+    "guidance": "reduzido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar margem com clientes e de mercado, mix, perdas e capital após distribuições. Revisar se a melhora depender de alterações sucessivas de perímetro.",
+        "titulo": "Margem e carteira retida"
+      }
+    ],
+    "issuer_id": "BR_ITAU",
+    "lacunas_de_dados": [
+      "WACC indisponível.",
+      "Sem evidência suficiente sobre expectativas embutidas na cotação.",
+      "Direitos societários e ajustes de carteira sem revisão integral.",
+      "Próximo resultado diverge entre resumo do contexto e fato citável; data não usada como catalisador."
+    ],
+    "modelo_de_cobertura": "2026-12-15",
+    "negocio": "Banco universal com crédito, serviços e seguros. Diversificação pode amortecer o ciclo; retorno depende de margem após perdas e despesas, com disciplina de capital (SEC, resultado de 03/11/2026).",
+    "nome": "Itaú Unibanco",
+    "o_que_mudou": "Atualizamos os fatos de avaliação e relemos a divulgação trimestral desde a nota de 24/11/2026. Mantemos neutralidade e baixa convicção; a apresentação consultada é da reunião de 04/11/2026, distinta da data de divulgação do resultado.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ABC",
+        "nome": "Banco ABC Brasil"
+      },
+      {
+        "issuer_id": "BR_B3",
+        "nome": "B3"
+      },
+      {
+        "issuer_id": "BR_BB",
+        "nome": "Banco do Brasil"
+      },
+      {
+        "issuer_id": "BR_BBSEG",
+        "nome": "BB Seguridade"
+      },
+      {
+        "issuer_id": "BR_BRADESCO",
+        "nome": "Banco Bradesco"
+      },
+      {
+        "issuer_id": "BR_BTG",
+        "nome": "BTG Pactual"
+      },
+      {
+        "issuer_id": "BR_CXSEG",
+        "nome": "Caixa Seguridade"
+      },
+      {
+        "issuer_id": "BR_INTER",
+        "nome": "Inter&Co"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A apresentação discrimina a alienação do varejo colombiano nas bases de comparação. Crescimento consolidado não comprova recuperação orgânica uniforme; o teste deve preservar perímetro e efeito das vendas de carteiras.",
+        "titulo": "Comparabilidade do crédito"
+      }
+    ],
+    "publicada_em": "2026-12-18T01:44:37.295428+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A base comparativa ajustada à venda colombiana exige cautela ao atribuir variações agregadas à atividade orgânica.",
+        "titulo": "Perímetro e recorrência"
+      }
+    ],
+    "resumo": "Visão neutra, baixa convicção. O modelo indica Venda, alvo R$ 37,00 ante R$ 37,61, com potencial -1,61%. Resultado recorrente exige separar mix, calendário, vendas de carteira e perímetro.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Mudanças de perímetro e alienações podem favorecer índices sem melhora equivalente das safras retidas."
+      }
+    ],
+    "setor": "Financeiro",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Itaú: margem comparável e capital sustentam o teste de retorno",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 trouxe avanço do resultado gerencial recorrente. A apresentação da reunião de 04/11/2026 detalha margem, crédito e perímetro; a revisão tributária não equivale a elevação uniforme das faixas operacionais. Esta é releitura do mesmo período, sem novo resultado identificado nas fontes consultadas.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Volumes e mix precisam sustentar margem após custo de crédito; acompanhar a composição dos spreads e receitas de serviços antes de extrapolar retorno.",
+        "vetor": "Margem e risco"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

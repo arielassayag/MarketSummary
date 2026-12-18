@@ -1,0 +1,307 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-15",
+    "manifest_sha256": "86c119e7da3a40e5d7c3cb1765c7c1f343fbcc4e9e27322d7607394c7d9b2fc8",
+    "modelo_as_of": "2026-12-15"
+  },
+  "conviccao": 1,
+  "data": "2026-12-17",
+  "hashes": {
+    "contexto": "c0209790f6ba49135d060d241c043eac9d49bebad42c60fa7751032cbd5572c9",
+    "factbook": "b785ff16d66f584abb35e4bd7e1257a2c59acba79397ddd79f985b538a48d311",
+    "nota_json": "2edcbf189983b0cf57456886dc24f3c1503de8eb8d7a0d18e1994428538680e7"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_EMBRAER",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-05",
+  "published_at": "2026-12-18T01:47:45.488204+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Comparar custo e liquidação dos incentivos com capital necessário para executar pedidos. A aprovação não define por si só desembolso ou emissão realizada.",
+        "titulo": "Remuneração e investimento"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [],
+    "cenarios": {
+      "base": "Execução gradual e investimento disciplinado; alvo R$ 63,91.",
+      "otimista": "Entregas sustentam margem após desenvolvimento; alvo R$ 92,19.",
+      "pessimista": "Giro e atrasos absorvem caixa; alvo R$ 38,06."
+    },
+    "comentario_valuation": "Preço R$ 111,60, retorno esperado -42,27% e dispersão de métodos 43,83% mantêm o teste das premissas. WACC 11,32% não elimina risco de execução. Consenso R$ 144,04 não identifica expectativas implícitas. Pares industriais incluem logística e locação; não são equivalentes operacionais. Não recalculamos conversões de ADS.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A neutralidade enfraquece com margem e caixa persistentes após normalização do giro; a tese favorável perde suporte se pedidos crescerem sem retorno após investimento.",
+        "titulo": "Execução pode superar cautela"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-17",
+    "dados_simulados": false,
+    "data": "2026-12-17",
+    "ficha": [
+      {
+        "fato": "val.BR_EMBRAER.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 111,60"
+      },
+      {
+        "fato": "val.BR_EMBRAER.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 63,91"
+      },
+      {
+        "fato": "val.BR_EMBRAER.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-42,73%"
+      },
+      {
+        "fato": "val.BR_EMBRAER.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.BR_EMBRAER.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_EMBRAER.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 92,19"
+      },
+      {
+        "fato": "val.BR_EMBRAER.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_EMBRAER.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 38,06"
+      },
+      {
+        "fato": "val.BR_EMBRAER.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_EMBRAER.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,14%"
+      },
+      {
+        "fato": "val.BR_EMBRAER.wacc",
+        "rotulo": "WACC",
+        "valor": "11,32%"
+      },
+      {
+        "fato": "val.BR_EMBRAER.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_EMBRAER.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-42,27%"
+      },
+      {
+        "fato": "val.BR_EMBRAER.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-79,04%"
+      },
+      {
+        "fato": "val.BR_EMBRAER.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "18,5x"
+      },
+      {
+        "fato": "val.BR_EMBRAER.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "4,4x"
+      },
+      {
+        "fato": "val.BR_EMBRAER.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 144,04"
+      },
+      {
+        "fato": "val.BR_EMBRAER.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-55,63%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F1",
+        "instituicao": "SEC / Embraer",
+        "publicado_em": "2026-11-10",
+        "tipo": "Regulador",
+        "titulo": "Resultado e conciliação de caixa",
+        "url": "https://www.sec.gov/Archives/edgar/data/1355444/000129281426005209/embjpr3q26_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F2",
+        "instituicao": "SEC / Embraer",
+        "publicado_em": "2026-11-30",
+        "tipo": "Regulador",
+        "titulo": "Ata da assembleia e plano de incentivo aprovado",
+        "url": "https://www.sec.gov/Archives/edgar/data/1355444/000129281426005422/embj20261130_6k.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Caixa após entregas muda persistentemente.",
+      "Outorgas e liquidação alteram custo ou diluição."
+    ],
+    "governanca": "Plano aprovado permite diferentes formas de incentivo e liquidação sob administração do conselho. A existência de medidas de malus e clawback não comprova aplicação; termos e desempenho de cada programa precisarão ser acompanhados (SEC, 30/11/2026).",
+    "guidance": "elevado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar entregas, adiantamentos, estoques, desenvolvimento e programas de incentivo. Rever se crescimento comercial não remunerar o capital adicional.",
+        "titulo": "Entrega e caixa atribuível"
+      }
+    ],
+    "issuer_id": "BR_EMBRAER",
+    "lacunas_de_dados": [
+      "Probabilidades implícitas indisponíveis.",
+      "Séries históricas de ADS e efeitos de outorgas não conciliados integralmente.",
+      "Sem evidência suficiente sobre expectativas embutidas no preço."
+    ],
+    "modelo_de_cobertura": "2026-12-15",
+    "negocio": "Fabricante de aeronaves comerciais, executivas e de defesa, com suporte à base instalada. Ciclos de contratação, produção e recebimento têm calendários diferentes.",
+    "nome": "Embraer",
+    "o_que_mudou": "Desde 24/11/2026, a assembleia aprovou o plano em 30/11/2026. A deliberação deixa de ser catalisador futuro; persistem a necessidade de acompanhar outorgas e as lacunas de comparabilidade de ADS. Não tratamos o resultado já conhecido como nova elevação de guidance.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_GPS",
+        "nome": "GPS Participações"
+      },
+      {
+        "issuer_id": "BR_LOCALIZA",
+        "nome": "Localiza"
+      },
+      {
+        "issuer_id": "BR_MILLS",
+        "nome": "Mills"
+      },
+      {
+        "issuer_id": "BR_RANDON",
+        "nome": "Randoncorp"
+      },
+      {
+        "issuer_id": "BR_RUMO",
+        "nome": "Rumo"
+      },
+      {
+        "issuer_id": "BR_TUPY",
+        "nome": "Tupy"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O caixa ajustado sem Eve recebeu contribuição de pagamentos antecipados no 3T26. A análise exige acompanhar entregas e investimento antes de tratar esse ingresso como capacidade recorrente de distribuição (SEC, 10/11/2026).",
+        "titulo": "Adiantamento financia obrigações"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A assembleia de 30/11/2026 aprovou o plano de longo prazo. A estrutura dá ao conselho flexibilidade de instrumentos e liquidação; avaliar programas concretos antes de concluir alinhamento econômico ou diluição.",
+        "titulo": "Incentivos agora aprovados"
+      }
+    ],
+    "publicada_em": "2026-12-18T01:47:45.488204+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Distinguir pagamentos antecipados e desempenho operacional, além do perímetro de Eve. O teste é caixa depois das entregas e do desenvolvimento.",
+        "titulo": "Giro antes de recorrência"
+      }
+    ],
+    "resumo": "Visão neutra, baixa convicção. A aprovação do plano de incentivo encerra a condição futura da nota anterior, mas não comprova outorgas ou diluição efetiva. O modelo indica Venda, alvo R$ 63,91 e potencial -42,73%. A conversão de pedidos em caixa após entregas permanece central.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Atrasos e giro podem consumir caixa antecipado; distinção de perímetro com Eve limita comparações."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "médio",
+        "probabilidade": "média",
+        "texto": "Termos de outorga e liquidação podem gerar custo ou diluição distintos da expectativa inicial."
+      }
+    ],
+    "setor": "Industriais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Embraer: incentivos aprovados e caixa antecipado exigem disciplina",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 elevou projeções de receita e caixa ajustado sem Eve, com faixas de entregas e margem EBIT ajustada mantidas. A geração recebeu adiantamentos; indicadores ajustados exigem preservar perímetro e conciliação (SEC, 10/11/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Pedidos só remuneram capital com entrega rentável e controle do giro. Compensações de fornecedores no segmento comercial não devem ser extrapoladas como produtividade permanente.",
+        "vetor": "Execução da carteira"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

@@ -1,0 +1,355 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-15",
+    "manifest_sha256": "86c119e7da3a40e5d7c3cb1765c7c1f343fbcc4e9e27322d7607394c7d9b2fc8",
+    "modelo_as_of": "2026-12-15"
+  },
+  "conviccao": 1,
+  "data": "2026-12-17",
+  "hashes": {
+    "contexto": "8d2e2ce3573a6b6e458f56d195b6aa73f6a012656ae189eedf26fadcbf066476",
+    "factbook": "9b69c26432cfbdf37fbe1c93048aff52308a8992d4c852fa6fd48983afa98a87",
+    "nota_json": "1f01a8da950b7fed40ef82899baf8aa85e86d6b8c306be9cfcf24aa7d3501863"
+  },
+  "is_synthetic": false,
+  "issuer_id": "MX_FIRSTMAJ",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-18",
+  "published_at": "2026-12-18T01:52:44.750803+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Exigir retorno por ação depois de integração e de todo investimento. Maior produção combinada esperada não comprova criação de valor.",
+        "titulo": "Aquisição e retomada"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Deliberações e aprovações da aquisição proposta, ainda sem data exata confirmada.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "tipo": "m_a"
+      }
+    ],
+    "cenarios": {
+      "base": "Capital comprometido com projetos; alvo anterior ao acordo US$ 6,63.",
+      "otimista": "Disponibilidade e execução melhoram; alvo anterior ao acordo US$ 8,25.",
+      "pessimista": "Atrasos e metais desfavoráveis pressionam caixa; alvo anterior ao acordo US$ 4,91."
+    },
+    "comentario_valuation": "O retrato de 15/12/2026 antecede o acordo de 16/12/2026. Rating Venda, WACC 12,21% e dispersão 48,50% pertencem a essa avaliação. Não recalculamos troca, diluição ou valor combinado. Consenso US$ 23,75 não prova percepção implícita. Pares incluem o alvo da operação e negócios de materiais distintos; comparabilidade futura exige revisão.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A leitura favorável perde suporte se escala exigir diluição e desembolso sem retorno. A cautela enfraquece com disponibilidade e caixa persistentes depois da expansão.",
+        "titulo": "Escala sem caixa"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-17",
+    "dados_simulados": false,
+    "data": "2026-12-17",
+    "ficha": [
+      {
+        "fato": "val.MX_FIRSTMAJ.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 11,77"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 6,63"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-43,68%"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 8,25"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 4,91"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,59%"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.wacc",
+        "rotulo": "WACC",
+        "valor": "12,21%"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-43,18%"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-57,32%"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "12,4x"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,9x"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 23,75"
+      },
+      {
+        "fato": "val.MX_FIRSTMAJ.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-72,09%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F1",
+        "instituicao": "First Majestic",
+        "publicado_em": "2026-11-05",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultado e atualização operacional",
+        "url": "https://www.firstmajestic.com/investors/news-releases/first-majestic-announces-q3-2026-financial-results-and-quarterly-dividend-payment"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F2",
+        "instituicao": "First Majestic",
+        "publicado_em": "2026-11-12",
+        "tipo": "Relações com investidores",
+        "titulo": "Preparação da retomada de Jerritt Canyon",
+        "url": "https://firstmajestic.com/investors/news-releases/first-majestic-reports-positive-exploration-results-at-jerritt-canyon-and-provides-restart-progress-update"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F3",
+        "instituicao": "First Majestic",
+        "publicado_em": "2026-12-16",
+        "tipo": "Relações com investidores",
+        "titulo": "Aquisição proposta de Endeavour e atualização arbitral",
+        "url": "https://www.firstmajestic.com/investors/news-releases/first-majestic-announces-acquisition-of-endeavour-silver-to-create-the-leading-primary-silver-producer"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Aprovações e termos finais alteram retorno por ação.",
+      "Retomadas e caixa após todo investimento mudam.",
+      "Decisão arbitral ou acordo tributário altera passivos."
+    ],
+    "governanca": "O acordo tem recomendações dos conselhos, mas depende de outras aprovações. O comunicado também informa pedido de extensão da suspensão da arbitragem tributária; pedido não equivale a acordo final ou extinção do passivo (16/12/2026).",
+    "guidance": "retirado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar disponibilidade, custos comparáveis, toda expansão, aprovações e termos finais. Rever se capital comprometido crescer sem caixa atribuível.",
+        "titulo": "Operação e condições da combinação"
+      }
+    ],
+    "issuer_id": "MX_FIRSTMAJ",
+    "lacunas_de_dados": [
+      "Modelo anterior ao acordo; sem avaliação combinada.",
+      "Probabilidades implícitas indisponíveis.",
+      "Disponibilidade atual de San Dimas requer conciliação entre documentos; não presumida.",
+      "Liquidação do dividendo e economia final de Jerritt Canyon não conciliadas."
+    ],
+    "modelo_de_cobertura": "2026-12-15",
+    "negocio": "Produtora de prata e ouro com minas mexicanas e projetos nos Estados Unidos. A operação proposta adicionaria ativos e geografia, sem alterar ainda o perímetro concluído.",
+    "nome": "First Majestic Silver",
+    "o_que_mudou": "Desde 24/11/2026, o acordo de aquisição de Endeavour e o pedido de extensão da suspensão arbitral adicionam eventos relevantes. O modelo antecede o acordo. Não presumimos normalização de San Dimas, conclusão da combinação ou solução tributária final.",
+    "pais": "México",
+    "pares": [
+      {
+        "issuer_id": "MX_CEMEX",
+        "nome": "Cemex"
+      },
+      {
+        "issuer_id": "MX_ENDEAVOUR",
+        "nome": "Endeavour Silver"
+      },
+      {
+        "issuer_id": "MX_GCC",
+        "nome": "GCC"
+      },
+      {
+        "issuer_id": "MX_GMEXICO",
+        "nome": "Grupo México"
+      },
+      {
+        "issuer_id": "MX_ORBIA",
+        "nome": "Orbia"
+      },
+      {
+        "issuer_id": "MX_PENOLES",
+        "nome": "Industrias Peñoles"
+      },
+      {
+        "issuer_id": "MX_TERNIUM",
+        "nome": "Ternium"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Em 16/12/2026, First Majestic e Endeavour anunciaram acordo definitivo. Aprovações de acionistas, judiciais, regulatórias e de credores ainda condicionam a conclusão; sinergias são expectativas, não ganhos realizados.",
+        "titulo": "Combinação ainda condicionada"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Jerritt Canyon segue projeto de retomada com investimentos antecipados. Perfuração e preparação não equivalem a produção comercial nem retorno após todo o capital (First Majestic, 12/11/2026).",
+        "titulo": "Retomada exige economia verificável"
+      }
+    ],
+    "publicada_em": "2026-12-18T01:52:44.750803+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Separar resultado atribuível, investimento de sustentação e expansão antes de tratar métricas de fluxo livre como sobra integral ao acionista.",
+        "titulo": "Perímetros preservados"
+      }
+    ],
+    "resumo": "Visão neutra, baixa convicção. O acordo para adquirir Endeavour foi anunciado após o retrato de avaliação. O alvo US$ 6,63 ante US$ 11,77, potencial -43,68%, não é avaliação da combinação proposta. San Dimas e investimentos de retomada continuam centrais.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Diluição, integração e capital adicional podem absorver benefícios da aquisição proposta."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Interrupção trabalhista e retomada podem prolongar consumo de caixa antes da normalização."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "First Majestic: aquisição proposta amplia risco de execução e capital",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "No 3T26, a companhia retirou guidance anual de produção e custos de San Dimas diante da interrupção, sem retirar todas as metas do grupo. O dividendo previsto para novembro já não é catalisador futuro; liquidação não foi comprovada nesta consulta.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A integração proposta concorre com execução dos ativos existentes. O teste exige disponibilidade segura e retorno após investimento, sem presumir que diversificação elimina risco de mina.",
+        "vetor": "Integração e disponibilidade"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

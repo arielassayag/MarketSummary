@@ -1,0 +1,326 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-15",
+    "manifest_sha256": "86c119e7da3a40e5d7c3cb1765c7c1f343fbcc4e9e27322d7607394c7d9b2fc8",
+    "modelo_as_of": "2026-12-15"
+  },
+  "conviccao": 1,
+  "data": "2026-12-17",
+  "hashes": {
+    "contexto": "fb5d132e2912efbde2fbce517918911857a0b43844ae857d8bf3c381f72b9920",
+    "factbook": "19f8da8be6f4bb6d8265af8c34feb7bc48a43b8409c26240f4724ecdbd940e61",
+    "nota_json": "e20d927efc6f216d792c1ddf519569f7839fda6a95353a37516f58e4d84b8aca"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_AMBEV",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-18",
+  "published_at": "2026-12-18T01:51:02.648817+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Confrontar remuneração declarada com manutenção, giro e eventual recompra; aprovação não comprova execução nem criação de valor por ação.",
+        "titulo": "Distribuição após investimento"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2026-12-30",
+        "descricao": "Pagamento de proventos aprovado no aviso de 10/12/2026; não presumir liquidação antecipada.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "tipo": "dividendos"
+      }
+    ],
+    "cenarios": {
+      "base": "Execução desigual exige disciplina; alvo R$ 11,08.",
+      "otimista": "Preço e produtividade remuneram reinvestimento; alvo R$ 12,59.",
+      "pessimista": "Custos e elasticidade comprimem retorno; alvo R$ 9,77."
+    },
+    "comentario_valuation": "Retorno esperado -23,33%, alpha relativo -27,96% e WACC 12,56% delimitam a avaliação. Consenso R$ 16,12 não identifica o que está precificado; provento anunciado não é retorno adicional a somar ao resultado do modelo. Pares incluem varejo, proteínas e açúcar, com ciclos distintos.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A tese favorável perde força se volume exigir despesa crescente sem retorno; a cautela enfraquece com caixa persistente após reinvestimento.",
+        "titulo": "Demanda sem margem"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-17",
+    "dados_simulados": false,
+    "data": "2026-12-17",
+    "ficha": [
+      {
+        "fato": "val.BR_AMBEV.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 15,57"
+      },
+      {
+        "fato": "val.BR_AMBEV.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 11,08"
+      },
+      {
+        "fato": "val.BR_AMBEV.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-28,83%"
+      },
+      {
+        "fato": "val.BR_AMBEV.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_AMBEV.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "A"
+      },
+      {
+        "fato": "val.BR_AMBEV.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 12,59"
+      },
+      {
+        "fato": "val.BR_AMBEV.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_AMBEV.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 9,77"
+      },
+      {
+        "fato": "val.BR_AMBEV.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_AMBEV.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,63%"
+      },
+      {
+        "fato": "val.BR_AMBEV.wacc",
+        "rotulo": "WACC",
+        "valor": "12,56%"
+      },
+      {
+        "fato": "val.BR_AMBEV.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_AMBEV.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-23,33%"
+      },
+      {
+        "fato": "val.BR_AMBEV.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-27,96%"
+      },
+      {
+        "fato": "val.BR_AMBEV.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "14,1x"
+      },
+      {
+        "fato": "val.BR_AMBEV.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "2,6x"
+      },
+      {
+        "fato": "val.BR_AMBEV.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 16,12"
+      },
+      {
+        "fato": "val.BR_AMBEV.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-31,28%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F1",
+        "instituicao": "Ambev",
+        "publicado_em": "2026-10-29",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultado trimestral e alocação de capital",
+        "url": "https://filemanager-cdn.mziq.com/published/c8182463-4b7e-408c-9d0f-42797662435e/3dd87ad9-1e38-4642-9267-a929b8d0a1b8"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F2",
+        "instituicao": "Ambev - aviso reproduzido por Investidor Dez",
+        "publicado_em": "2026-12-10",
+        "tipo": "Relações com investidores",
+        "titulo": "Aviso aos acionistas sobre proventos",
+        "url": "https://investidor10.com.br/acoes/link_comunicado/ABEV3/54449/"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F3",
+        "instituicao": "Ambev",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Histórico de dividendos e juros sobre capital",
+        "url": "https://ri.ambev.com.br/informacoes-aos-acionistas/dividendos-e-jcp/"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Margem e caixa após reinvestimento mudam persistentemente.",
+      "Distribuições e recompra alteram capital disponível."
+    ],
+    "governanca": "A distribuição foi aprovada pelo conselho com base em lucros e saldos disponíveis. A análise deve preservar distinção entre remuneração declarada, pagamento e retorno econômico. Direitos de controle não foram integralmente revalidados.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar volume, receita por unidade, custo e despesa comercial, giro e pagamento efetivo. Rever se crescimento não ampliar caixa após investimento.",
+        "titulo": "Conversão econômica"
+      }
+    ],
+    "issuer_id": "BR_AMBEV",
+    "lacunas_de_dados": [
+      "Probabilidades implícitas indisponíveis.",
+      "Tabela de proventos do RI consultada não incorpora a deliberação mais recente.",
+      "Aviso apresenta datas de posição e negociação de ADR que exigem conciliação; não usadas para inferir direito.",
+      "Recompra executada e eficácia recorrente de campanhas sem conciliação integral."
+    ],
+    "modelo_de_cobertura": "2026-12-15",
+    "negocio": "Produtora e distribuidora de cervejas e bebidas não alcoólicas nas Américas. Marcas e canais precisam preservar demanda e margem após investimento comercial.",
+    "nome": "Ambev",
+    "o_que_mudou": "Desde 29/10/2026, houve aprovação de nova distribuição em 10/12/2026. O modelo de 15/12/2026 sucede o resultado; deixamos de usar a ressalva de modelo anterior à divulgação. Não presumimos execução da recompra nem liquidação dos proventos.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ASSAI",
+        "nome": "Assaí Atacadista"
+      },
+      {
+        "issuer_id": "BR_JBS",
+        "nome": "JBS N.V."
+      },
+      {
+        "issuer_id": "BR_MATEUS",
+        "nome": "Grupo Mateus"
+      },
+      {
+        "issuer_id": "BR_MBRF",
+        "nome": "MBRF (Marfrig+BRF)"
+      },
+      {
+        "issuer_id": "BR_MDIAS",
+        "nome": "M. Dias Branco"
+      },
+      {
+        "issuer_id": "BR_RAIADROGASIL",
+        "nome": "Raia Drogasil"
+      },
+      {
+        "issuer_id": "BR_SAOMARTINHO",
+        "nome": "São Martinho"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O 3T26 combina crescimento orgânico com efeitos distintos sobre margem reportada e lucro ajustado. Não equiparar crescimento orgânico e retorno consolidado; decompor câmbio, custos e escopo antes de extrapolar (Ambev, 29/10/2026).",
+        "titulo": "Bases de margem distintas"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O aviso de 10/12/2026 aprova JCP e dividendos com pagamento em 30/12/2026. Aprovação não comprova liquidação; capacidade recorrente exige caixa depois de manutenção e giro.",
+        "titulo": "Provento aprovado ainda é futuro"
+      }
+    ],
+    "publicada_em": "2026-12-18T01:51:02.648817+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Decompor a contribuição do giro e preservar bases orgânica e reportada antes de atribuir todo avanço ao poder de marca.",
+        "titulo": "Giro e recorrência"
+      }
+    ],
+    "resumo": "Visão neutra, baixa convicção. A distribuição aprovada em dezembro amplia o teste de caixa após reinvestimento. O modelo indica Neutro, alvo R$ 11,08 ante R$ 15,57, potencial -28,83%. Volume e preço precisam preservar retorno depois do esforço comercial.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Elasticidade, custos e esforço comercial podem limitar conversão de crescimento em caixa."
+      }
+    ],
+    "setor": "Consumo básico",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Ambev: distribuição aprovada não substitui conversão operacional",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O release de 29/10/2026 distingue crescimento orgânico e reportado, lucro ajustado e reportado e contribuição do giro ao fluxo operacional. A projeção de custo por volume de Cerveja Brasil não é meta de margem consolidada.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A hipótese favorável exige receita por unidade que remunere custo industrial e comercial, sem depender de campanhas permanentes para preservar volume.",
+        "vetor": "Preço e esforço comercial"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

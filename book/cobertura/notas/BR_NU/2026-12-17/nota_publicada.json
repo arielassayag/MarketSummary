@@ -1,0 +1,370 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-15",
+    "manifest_sha256": "86c119e7da3a40e5d7c3cb1765c7c1f343fbcc4e9e27322d7607394c7d9b2fc8",
+    "modelo_as_of": "2026-12-15"
+  },
+  "conviccao": 1,
+  "data": "2026-12-17",
+  "hashes": {
+    "contexto": "db7e54745e6f5028f2187b70c35be83c233d607fc14905dd5f89552f8ae468fc",
+    "factbook": "898d423b96dede100a898a156bbf06afc080b3c3ba0ac9ccb422e45425b2b3e9",
+    "nota_json": "8f579d46c697edde291efbbdded2c593ed3d68116d3c4d839798b5699b00a9c4"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_NU",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-24",
+  "published_at": "2026-12-18T01:40:49.892685+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "A nova recompra admite suspensão e depende de preço, condições de mercado e alternativas de investimento. A criação de valor depende de preço pago e capital residual, sem presumir retorno apenas pela aprovação.",
+        "titulo": "Autorização não é execução"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Execução e prestação de contas da recompra autorizada; acompanhar desembolso efetivo sem presumir utilização integral.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F4"
+          }
+        ],
+        "tipo": "capital"
+      }
+    ],
+    "cenarios": {
+      "base": "Crescimento exige disciplina de crédito e capital; alvo US$ 6,30.",
+      "otimista": "Relacionamento maduro remunera perdas e expansão; alvo otimista US$ 7,01. Probabilidade implícita indisponível.",
+      "pessimista": "Perdas e despesas absorvem monetização; alvo pessimista US$ 5,63. Probabilidade implícita indisponível."
+    },
+    "comentario_valuation": "Ke 13,74%, P/L à frente 12,1x e preço sobre patrimônio 4,2x delimitam a exigência de retorno. O alvo do consenso público é US$ 17,19, com diferença do modelo -63,34%; isso não identifica o que está precificado. A recompra não modifica automaticamente o alvo nem prova desconto. Pares financeiros têm estruturas distintas; WACC e probabilidades ausentes permanecem indisponíveis.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F5"
+          }
+        ],
+        "texto": "A visão favorável perde força se safras e expansão consumirem a monetização; a cautela perde força com retorno após perdas sustentado por país e geração de capital disponível.",
+        "titulo": "Escala com retorno insuficiente"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-17",
+    "dados_simulados": false,
+    "data": "2026-12-17",
+    "ficha": [
+      {
+        "fato": "val.BR_NU.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 12,54"
+      },
+      {
+        "fato": "val.BR_NU.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 6,30"
+      },
+      {
+        "fato": "val.BR_NU.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-49,75%"
+      },
+      {
+        "fato": "val.BR_NU.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.BR_NU.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_NU.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 7,01"
+      },
+      {
+        "fato": "val.BR_NU.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_NU.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 5,63"
+      },
+      {
+        "fato": "val.BR_NU.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_NU.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,74%"
+      },
+      {
+        "fato": "val.BR_NU.wacc",
+        "rotulo": "WACC",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_NU.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.BR_NU.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-46,11%"
+      },
+      {
+        "fato": "val.BR_NU.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-73,28%"
+      },
+      {
+        "fato": "val.BR_NU.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "12,1x"
+      },
+      {
+        "fato": "val.BR_NU.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "4,2x"
+      },
+      {
+        "fato": "val.BR_NU.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 17,19"
+      },
+      {
+        "fato": "val.BR_NU.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-63,34%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F1",
+        "instituicao": "SEC / Nu Holdings",
+        "publicado_em": "2026-11-12",
+        "tipo": "Regulador",
+        "titulo": "Resultados trimestrais e perspectivas",
+        "url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005273/nupr3q26_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F2",
+        "instituicao": "SEC / Nu Holdings",
+        "publicado_em": "2026-11-12",
+        "tipo": "Regulador",
+        "titulo": "Apresentação de resultados e conciliação gerencial",
+        "url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005275/nu20261112_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F3",
+        "instituicao": "SEC / Nu Holdings",
+        "publicado_em": "2026-11-12",
+        "tipo": "Regulador",
+        "titulo": "Demonstrações intermediárias",
+        "url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005272/nufs3q26_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F4",
+        "instituicao": "SEC / Nu Holdings",
+        "publicado_em": "2026-12-08",
+        "tipo": "Regulador",
+        "titulo": "Autorização de nova recompra de ações",
+        "url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005470/nu20261208_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F5",
+        "instituicao": "Nu Holdings",
+        "publicado_em": "2026-12-08",
+        "tipo": "Relações com investidores",
+        "titulo": "Carta aos investidores no Investor Day",
+        "url": "https://nu.com/global/en/blog/news/nu-investor-day-letter-five-years-after-nyse-debut"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Safras maduras alteram margem após perdas.",
+      "Despesas do 4T26 mudam a eficiência recorrente.",
+      "Recompras executadas e capital por país mudam o equilíbrio com expansão."
+    ],
+    "governanca": "O conselho pode ajustar ou suspender a recompra, financiada com saldos derivados de lucros retidos e futuros. As demonstrações intermediárias tiveram revisão limitada, distinta de auditoria anual. Direitos de controle e transferibilidade de capital entre entidades não foram integralmente revalidados nesta atualização (SEC).",
+    "guidance": "reduzido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "Acompanhar atraso por idade e denominador, margem após perdas, despesas postergadas e recompras efetivas. Retorno incremental insuficiente ou capital local pressionado invalidariam a leitura favorável.",
+        "titulo": "Crédito e uso de capital"
+      }
+    ],
+    "issuer_id": "BR_NU",
+    "lacunas_de_dados": [
+      "WACC e probabilidades implícitas indisponíveis.",
+      "Retorno por país e perdas realizadas por safra sem conciliação integral nesta leitura.",
+      "Execução acumulada da nova recompra não confirmada nesta consulta.",
+      "Direitos de classe e sucessão permanente não integralmente revalidados."
+    ],
+    "modelo_de_cobertura": "2026-12-15",
+    "negocio": "Plataforma financeira digital com crédito, depósitos e serviços. Brasil, México e Colômbia sustentam a operação regional; as iniciativas internacionais ampliam a oportunidade e a necessidade de distinguir retorno, capital e regulação por entidade (Nu, Investor Day de 08/12/2026).",
+    "nome": "Nu Holdings",
+    "o_que_mudou": "Desde a nota de 24/11/2026, o Investor Day e a autorização de recompra de 08/12/2026 ampliam o teste de alocação de capital. O resultado trimestral permanece a base operacional; não tratamos ambições estratégicas como novo resultado ou guidance de lucro.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ABC",
+        "nome": "Banco ABC Brasil"
+      },
+      {
+        "issuer_id": "BR_B3",
+        "nome": "B3"
+      },
+      {
+        "issuer_id": "BR_BB",
+        "nome": "Banco do Brasil"
+      },
+      {
+        "issuer_id": "BR_BBSEG",
+        "nome": "BB Seguridade"
+      },
+      {
+        "issuer_id": "BR_BRADESCO",
+        "nome": "Banco Bradesco"
+      },
+      {
+        "issuer_id": "BR_BTG",
+        "nome": "BTG Pactual"
+      },
+      {
+        "issuer_id": "BR_CXSEG",
+        "nome": "Caixa Seguridade"
+      },
+      {
+        "issuer_id": "BR_INTER",
+        "nome": "Inter&Co"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A margem ajustada ao risco reportada recuou sequencialmente no 3T26, enquanto a medida sem efeitos não recorrentes melhorou. A divergência requer conciliação; o atraso longo maior impede extrapolar seleção de crédito a partir da expansão da carteira (SEC, 12/11/2026).",
+        "titulo": "Crédito após perdas"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "O conselho autorizou nova recompra em 08/12/2026 após utilização do programa anterior. A decisão permite retorno ao acionista, mas não obriga compras e pode ser suspensa. O teste econômico é remunerar capital sem reduzir a capacidade de financiar crescimento prudente.",
+        "titulo": "Recompra compete com expansão"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F5"
+          }
+        ],
+        "texto": "A carta de 08/12/2026 apresenta maior relacionamento como oportunidade. A hipótese exige retenção e retorno incremental; escala de clientes isolada não demonstra vantagem econômica duradoura.",
+        "titulo": "Profundidade do relacionamento"
+      }
+    ],
+    "publicada_em": "2026-12-18T01:40:49.892685+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A apresentação oferece ponte IFRS e gerencial. A análise deve preservar as bases de receitas, custos e tributos antes de comparar eficiência com pares.",
+        "titulo": "Conciliação antes de extrapolar"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e baixa convicção. A nova autorização de recompra acrescenta uma escolha de capital à expansão internacional; autorização não comprova execução nem retorno incremental. O modelo aponta Venda, alvo US$ 6,30 ante US$ 12,54, potencial -49,75%. A recuperação qualitativa exige crédito e despesas comparáveis, além de crescimento comercial.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Perdas tardias e despesas postergadas podem reduzir a recorrência da rentabilidade observada."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F4"
+          }
+        ],
+        "impacto": "médio",
+        "probabilidade": "média",
+        "texto": "Recompra e expansão disputam capital; autorização pode não se converter em aquisição de ações."
+      }
+    ],
+    "setor": "Financeiro",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Nu: recompra amplia o teste de disciplina de capital",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 divulgado em 12/11/2026 combina expansão do lucro com maior atraso longo. A eficiência exige considerar o deslocamento de despesas ao 4T26. A perspectiva reduzida refere-se ao índice de eficiência anual, com direção econômica favorável; não significa corte de lucro (SEC).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F5"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A carta do Investor Day defende aprofundar relações e ampliar serviços. A hipótese favorável depende de monetização depois de perdas e capital, ainda sujeita a confirmação por país.",
+        "vetor": "Relacionamento e crédito"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

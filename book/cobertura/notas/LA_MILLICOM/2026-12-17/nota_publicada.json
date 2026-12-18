@@ -1,0 +1,316 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-15",
+    "manifest_sha256": "86c119e7da3a40e5d7c3cb1765c7c1f343fbcc4e9e27322d7607394c7d9b2fc8",
+    "modelo_as_of": "2026-12-15"
+  },
+  "conviccao": 1,
+  "data": "2026-12-17",
+  "hashes": {
+    "contexto": "88a7b69c383e302aecfa9bcbf245fc27049b61290486a747ba7d67a382917faa",
+    "factbook": "acefc3f181bdf34cd4999457acde6f54b99974190e3f2c05f4b3c56bb4cfbad0",
+    "nota_json": "eeac3c2da91ac901749c0e94bb45feefaff858342333a57ca14bf4a400298da7"
+  },
+  "is_synthetic": false,
+  "issuer_id": "LA_MILLICOM",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-26",
+  "published_at": "2026-12-18T01:49:19.481506+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Avaliar a integração peruana e a troca centro-americana com capital total empregado e financiamento; a intenção de gerar caixa não equivale à sua realização.",
+        "titulo": "Retorno incremental"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [],
+    "cenarios": {
+      "base": "Reinvestimento e financiamento limitam avanço; alvo US$ 51,15.",
+      "otimista": "Integração rentável sustenta caixa; alvo US$ 73,41.",
+      "pessimista": "Integração consome retorno; alvo US$ 30,17."
+    },
+    "comentario_valuation": "Confiança C e dispersão 73,03% exigem cautela. Ke 13,24%, retorno esperado -35,16% e alpha relativo -22,81% são resultados do modelo. Consenso US$ 100,57 não prova percepção implícita. Pares diferem em geografia, participação minoritária e estrutura financeira; o novo perímetro exige conciliação antes de comparação direta.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A visão favorável perde suporte se reinvestimento e financiamento absorverem ganhos. A cautela enfraquece com caixa incremental persistente depois das obrigações.",
+        "titulo": "Escala sem remuneração"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-17",
+    "dados_simulados": false,
+    "data": "2026-12-17",
+    "ficha": [
+      {
+        "fato": "val.LA_MILLICOM.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 82,28"
+      },
+      {
+        "fato": "val.LA_MILLICOM.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 51,15"
+      },
+      {
+        "fato": "val.LA_MILLICOM.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-37,83%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.LA_MILLICOM.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.LA_MILLICOM.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 73,41"
+      },
+      {
+        "fato": "val.LA_MILLICOM.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.LA_MILLICOM.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 30,17"
+      },
+      {
+        "fato": "val.LA_MILLICOM.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.LA_MILLICOM.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,24%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.wacc",
+        "rotulo": "WACC",
+        "valor": "10,62%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-35,16%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-22,81%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "10,8x"
+      },
+      {
+        "fato": "val.LA_MILLICOM.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "6,2x"
+      },
+      {
+        "fato": "val.LA_MILLICOM.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 100,57"
+      },
+      {
+        "fato": "val.LA_MILLICOM.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-49,14%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F1",
+        "instituicao": "SEC / Millicom",
+        "publicado_em": "2026-11-05",
+        "tipo": "Regulador",
+        "titulo": "Resultado e demonstrações intermediárias",
+        "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F2",
+        "instituicao": "SEC / Millicom",
+        "publicado_em": "2026-12-08",
+        "tipo": "Regulador",
+        "titulo": "Acordo de troca de ativos centro-americanos",
+        "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326019020/dp258334_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-17",
+        "id": "F3",
+        "instituicao": "Millicom via GlobeNewswire / republicado por 6ix",
+        "publicado_em": "2026-12-01",
+        "tipo": "Imprensa",
+        "titulo": "Conclusão da aquisição da Entel Peru",
+        "url": "https://6ix.com/news/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Retorno incremental e caixa atribuível mudam.",
+      "Aprovações ou termos alteram a troca de ativos."
+    ],
+    "governanca": "Controle, incentivos e transmissão de caixa entre entidades exigem diligência específica. Não inferimos caixa livre da holding a partir de métricas gerenciais consolidadas, nem aprovação regulatória a partir do acordo anunciado.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Monitorar integração, investimento e financiamento por país, repatriação à holding e aprovações da troca de ativos. Rever se escala não se converter em retorno atribuível.",
+        "titulo": "Caixa e fechamento regulatório"
+      }
+    ],
+    "issuer_id": "LA_MILLICOM",
+    "lacunas_de_dados": [
+      "Probabilidades implícitas indisponíveis.",
+      "Retorno incremental por país e efeitos finais de financiamento sem conciliação integral.",
+      "Controle e incentivos não integralmente revalidados nesta atualização."
+    ],
+    "modelo_de_cobertura": "2026-12-15",
+    "negocio": "Operadora de conectividade móvel, fixa e empresarial sob a marca Tigo. Subsidiárias, participações e recursos disponíveis à holding têm perímetros diferentes.",
+    "nome": "Millicom (Tigo)",
+    "o_que_mudou": "Desde 30/11/2026, a aquisição peruana foi concluída e surgiu o acordo de troca de ativos na América Central. Separamos operação concluída e transação condicionada; mantemos baixa convicção enquanto retorno incremental e financiamento exigem conciliação.",
+    "pais": "Regional (América Latina)",
+    "pares": [
+      {
+        "issuer_id": "BR_TIM",
+        "nome": "TIM Brasil"
+      },
+      {
+        "issuer_id": "BR_VIVO",
+        "nome": "Telefônica Brasil (Vivo)"
+      },
+      {
+        "issuer_id": "MX_AMX",
+        "nome": "América Móvil"
+      },
+      {
+        "issuer_id": "MX_MEGACABLE",
+        "nome": "Megacable"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O comunicado de 01/12/2026 registra conclusão da compra da Entel Peru. O teste passa da condição de fechamento à geração de retorno após integração, rede e financiamento.",
+        "titulo": "Integração após conclusão"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Em 08/12/2026, a companhia acordou vender a operação da Costa Rica e receber ativos e clientes de fibra em outros mercados centro-americanos. A transação depende de aprovações regulatórias esperadas em 2027; não a tratamos como concluída.",
+        "titulo": "Troca de ativos ainda condicionada"
+      }
+    ],
+    "publicada_em": "2026-12-18T01:49:19.481506+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Crescimento reportado e lucro atribuível têm pontes distintas. O teste de recorrência deve separar aquisições, câmbio e custo financeiro.",
+        "titulo": "Orgânico e perímetro"
+      }
+    ],
+    "resumo": "Visão neutra, baixa convicção. A compra concluída no Peru e o acordo na América Central ampliam o teste de alocação de capital. O modelo indica Neutro, alvo US$ 51,15 ante US$ 82,28, potencial -37,83%. Sinergia esperada não comprova retorno realizado.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Aquisições e troca de ativos podem exigir capital antes de produzir sinergias; aprovações permanecem incertas."
+      }
+    ],
+    "setor": "Comunicações",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Millicom: novo perímetro exige integração e caixa atribuível",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 trouxe crescimento operacional com lucro atribuível menor. O documento de 05/11/2026 manteve metas anuais de caixa e alavancagem; esse estado é histórico ao release, não uma nova reafirmação após as transações de dezembro.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Escala só cria valor se o retorno adicional superar integração e financiamento, com caixa que possa chegar à holding.",
+        "vetor": "Sinergias e transmissão de caixa"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

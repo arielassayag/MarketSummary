@@ -1,12 +1,11 @@
 {
- "estado": "ocupada",
- "executor": "local-pc",
- "expira": "2026-12-18T23:38:56+00:00",
- "harness": "codex",
- "id": "2409f975-b159-4c26-8b7a-e60659945f98",
- "inicio": "2026-12-18T22:22:50+00:00",
- "renovada": "2026-12-18T22:53:56+00:00",
- "sessao": "codex:01a28b3f-94c4-7390-855f-9555abb75339",
- "tarefa": "cdp-diario",
+ "estado": "livre",
+ "id": null,
+ "liberada": "2026-12-18T22:54:19+00:00",
+ "ultima": {
+  "executor": "local-pc",
+  "inicio": "2026-12-18T22:22:50+00:00",
+  "tarefa": "cdp-diario"
+ },
  "versao": 1
 }

@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 8.37,
+  "high": 16.0,
+  "low": 8.5,
+  "mean": 11.53889,
+  "median": 10.9
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.27752,
+   "currency": "USD",
+   "growth": -0.0089,
+   "high": 0.27752,
+   "low": 0.27752,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.28
+  },
+  "+1y": {
+   "avg": 0.88892,
+   "currency": "USD",
+   "growth": -0.1865,
+   "high": 1.33,
+   "low": 0.67,
+   "numberOfAnalysts": 5,
+   "yearAgoEps": 1.09276
+  },
+  "0q": {
+   "avg": 0.66661,
+   "currency": "USD",
+   "growth": 5.3856,
+   "high": 0.66661,
+   "low": 0.66661,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": -0.152
+  },
+  "0y": {
+   "avg": 1.09276,
+   "currency": "USD",
+   "growth": 7.0709004,
+   "high": 1.23102,
+   "low": 0.87,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": -0.18
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 512092070,
+   "currency": "USD",
+   "growth": 0.2845,
+   "high": 512092070,
+   "low": 512092070,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 398680000
+  },
+  "+1y": {
+   "avg": 2354080000,
+   "currency": "USD",
+   "growth": 0.083100006,
+   "high": 2569000000,
+   "low": 2198175360,
+   "numberOfAnalysts": 9,
+   "yearAgoRevenue": 2173399340
+  },
+  "0q": {
+   "avg": 713590120,
+   "currency": "USD",
+   "growth": 0.71559995,
+   "high": 713590120,
+   "low": 713590120,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 415936000
+  },
+  "0y": {
+   "avg": 2173399340,
+   "currency": "USD",
+   "growth": 0.5223,
+   "high": 2236504120,
+   "low": 2058000000,
+   "numberOfAnalysts": 8,
+   "yearAgoRevenue": 1427734000
+  }
+ },
+ "ticker": "AGRO",
+ "url": "https://finance.yahoo.com/quote/AGRO"
+}

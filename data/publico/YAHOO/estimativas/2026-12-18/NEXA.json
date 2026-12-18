@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 9.76,
+  "high": 15.0,
+  "low": 11.0,
+  "mean": 12.86,
+  "median": 13.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.55,
+   "currency": "USD",
+   "growth": -0.17909999,
+   "high": 0.55,
+   "low": 0.55,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.67
+  },
+  "+1y": {
+   "avg": 2.866,
+   "currency": "USD",
+   "growth": 0.0247,
+   "high": 3.51,
+   "low": 2.298,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 2.797
+  },
+  "0q": {
+   "avg": 0.46,
+   "currency": "USD",
+   "growth": -0.2333,
+   "high": 0.46,
+   "low": 0.46,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.6
+  },
+  "0y": {
+   "avg": 2.797,
+   "currency": "USD",
+   "growth": 2.2906,
+   "high": 2.96,
+   "low": 2.63,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 0.85
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "USD",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 3767834520,
+   "currency": "USD",
+   "growth": 0.0052,
+   "high": 4006729700,
+   "low": 3504740840,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 3748299120.0
+  },
+  "0q": {
+   "avg": 992906220,
+   "currency": "USD",
+   "growth": 0.0995,
+   "high": 1055442360,
+   "low": 930370090,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 903025000.0
+  },
+  "0y": {
+   "avg": 3748299120,
+   "currency": "USD",
+   "growth": 0.2486,
+   "high": 3792331910,
+   "low": 3663736090,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 3002055000.0
+  }
+ },
+ "ticker": "NEXA",
+ "url": "https://finance.yahoo.com/quote/NEXA"
+}

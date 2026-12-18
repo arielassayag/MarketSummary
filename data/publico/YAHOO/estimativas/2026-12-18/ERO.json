@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 21.26,
+  "high": 43.2,
+  "low": 24.0,
+  "mean": 36.3,
+  "median": 39.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 1.04737,
+   "currency": "USD",
+   "growth": 0.5179,
+   "high": 1.55685,
+   "low": 0.56,
+   "numberOfAnalysts": 5,
+   "yearAgoEps": 0.69
+  },
+  "+1y": {
+   "avg": 4.42344,
+   "currency": "USD",
+   "growth": 0.12979999,
+   "high": 5.64,
+   "low": 2.4,
+   "numberOfAnalysts": 13,
+   "yearAgoEps": 3.91507
+  },
+  "0q": {
+   "avg": 1.09133,
+   "currency": "USD",
+   "growth": 0.0494,
+   "high": 1.54,
+   "low": 0.73,
+   "numberOfAnalysts": 7,
+   "yearAgoEps": 1.04
+  },
+  "0y": {
+   "avg": 3.91507,
+   "currency": "USD",
+   "growth": 0.84669995,
+   "high": 4.81,
+   "low": 3.4,
+   "numberOfAnalysts": 12,
+   "yearAgoEps": 2.12
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 417170500,
+   "currency": "CAD",
+   "growth": 0.165,
+   "high": 479995000,
+   "low": 354346000,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 358075700
+  },
+  "+1y": {
+   "avg": 1926290690,
+   "currency": "CAD",
+   "growth": 0.0875,
+   "high": 2121453000,
+   "low": 1604816000,
+   "numberOfAnalysts": 13,
+   "yearAgoRevenue": 1771282310
+  },
+  "0q": {
+   "avg": 437214000,
+   "currency": "CAD",
+   "growth": -0.0042,
+   "high": 437214000,
+   "low": 437214000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 439077450
+  },
+  "0y": {
+   "avg": 1771282310,
+   "currency": "CAD",
+   "growth": 0.64379996,
+   "high": 1889096000,
+   "low": 1682630000,
+   "numberOfAnalysts": 13,
+   "yearAgoRevenue": 1077536110
+  }
+ },
+ "ticker": "ERO",
+ "url": "https://finance.yahoo.com/quote/ERO"
+}

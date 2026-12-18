@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 346.12,
+  "high": 500.0,
+  "low": 219.0,
+  "mean": 442.92307,
+  "median": 458.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 7.37,
+   "currency": "USD",
+   "growth": -0.0291,
+   "high": 7.37,
+   "low": 7.37,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 7.59108
+  },
+  "+1y": {
+   "avg": 33.52599,
+   "currency": "USD",
+   "growth": 0.1568,
+   "high": 34.307,
+   "low": 32.01094,
+   "numberOfAnalysts": 9,
+   "yearAgoEps": 28.98215
+  },
+  "0q": {
+   "avg": 6.88087,
+   "currency": "USD",
+   "growth": 0.16049999,
+   "high": 7.147,
+   "low": 6.475,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 5.92933
+  },
+  "0y": {
+   "avg": 28.98215,
+   "currency": "USD",
+   "growth": 0.12060001,
+   "high": 30.252,
+   "low": 26.962,
+   "numberOfAnalysts": 9,
+   "yearAgoEps": 25.86258
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "USD",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 8555741850,
+   "currency": "USD",
+   "growth": 0.123500004,
+   "high": 8749435000,
+   "low": 7978618000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 7615224190.0
+  },
+  "0q": {
+   "avg": 2041699000,
+   "currency": "USD",
+   "growth": 0.1494,
+   "high": 2041699000,
+   "low": 2041699000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 1776297300.0
+  },
+  "0y": {
+   "avg": 7615224190,
+   "currency": "USD",
+   "growth": 0.1148,
+   "high": 7786146000,
+   "low": 7281021000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 6831225200.0
+  }
+ },
+ "ticker": "BAP",
+ "url": "https://finance.yahoo.com/quote/BAP"
+}

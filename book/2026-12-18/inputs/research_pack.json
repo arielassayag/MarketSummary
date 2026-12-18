@@ -1,0 +1,4330 @@
+{
+  "mind": "codex",
+  "notes": [
+    {
+      "note_id": "2026-12-18-AR_ADECOAGRO-short",
+      "issuer_id": "AR_ADECOAGRO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_ADECOAGRO.squeeze_score}}, dias para cobrir em {{fact:AR_ADECOAGRO.days_to_cover}} e aluguel em {{fact:AR_ADECOAGRO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_ADECOAGRO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_ADECOAGRO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_ADECOAGRO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_CEPU-short",
+      "issuer_id": "AR_CEPU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_CEPU.squeeze_score}}, dias para cobrir em {{fact:AR_CEPU.days_to_cover}} e aluguel em {{fact:AR_CEPU.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_CEPU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_CEPU.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_CEPU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_CRESUD-short",
+      "issuer_id": "AR_CRESUD",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_CRESUD.squeeze_score}}, dias para cobrir em {{fact:AR_CRESUD.days_to_cover}} e aluguel em {{fact:AR_CRESUD.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_CRESUD.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_CRESUD.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_CRESUD.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_GALICIA-short",
+      "issuer_id": "AR_GALICIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_GALICIA.squeeze_score}}, dias para cobrir em {{fact:AR_GALICIA.days_to_cover}} e aluguel em {{fact:AR_GALICIA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial: squeeze em {{fact:AR_GALICIA.squeeze_score}} e aluguel em {{fact:AR_GALICIA.borrow_fee}}; risco de recompra forçada permanece relevante."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_GALICIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_GALICIA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_GALICIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_IRSA-short",
+      "issuer_id": "AR_IRSA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_IRSA.squeeze_score}}, dias para cobrir em {{fact:AR_IRSA.days_to_cover}} e aluguel em {{fact:AR_IRSA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_IRSA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_IRSA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_IRSA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_LAR-short",
+      "issuer_id": "AR_LAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_LAR.squeeze_score}}, dias para cobrir em {{fact:AR_LAR.days_to_cover}} e aluguel em {{fact:AR_LAR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_LAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_LAR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_LAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_MACRO-short",
+      "issuer_id": "AR_MACRO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_MACRO.squeeze_score}}, dias para cobrir em {{fact:AR_MACRO.days_to_cover}} e aluguel em {{fact:AR_MACRO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_MACRO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_MACRO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_MACRO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_PAMPA-short",
+      "issuer_id": "AR_PAMPA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_PAMPA.squeeze_score}}, dias para cobrir em {{fact:AR_PAMPA.days_to_cover}} e aluguel em {{fact:AR_PAMPA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_PAMPA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_PAMPA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_PAMPA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_SUPERVIELLE-short",
+      "issuer_id": "AR_SUPERVIELLE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_SUPERVIELLE.squeeze_score}}, dias para cobrir em {{fact:AR_SUPERVIELLE.days_to_cover}} e aluguel em {{fact:AR_SUPERVIELLE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_SUPERVIELLE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_SUPERVIELLE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_SUPERVIELLE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_TEO-short",
+      "issuer_id": "AR_TEO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_TEO.squeeze_score}}, dias para cobrir em {{fact:AR_TEO.days_to_cover}} e aluguel em {{fact:AR_TEO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_TEO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_TEO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_TEO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR_TGS-short",
+      "issuer_id": "AR_TGS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:AR_TGS.squeeze_score}}, dias para cobrir em {{fact:AR_TGS.days_to_cover}} e aluguel em {{fact:AR_TGS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "AR_TGS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_TGS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "AR_TGS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ALPARGATAS-short",
+      "issuer_id": "BR_ALPARGATAS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_ALPARGATAS.squeeze_score}}, dias para cobrir em {{fact:BR_ALPARGATAS.days_to_cover}} e aluguel em {{fact:BR_ALPARGATAS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALPARGATAS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALPARGATAS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALPARGATAS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ALUPAR-short",
+      "issuer_id": "BR_ALUPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_ALUPAR.squeeze_score}}, dias para cobrir em {{fact:BR_ALUPAR.days_to_cover}} e aluguel em {{fact:BR_ALUPAR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALUPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALUPAR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ALUPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_AMBEV-short",
+      "issuer_id": "BR_AMBEV",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_AMBEV.squeeze_score}}, dias para cobrir em {{fact:BR_AMBEV.days_to_cover}} e aluguel em {{fact:BR_AMBEV.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AMBEV.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AMBEV.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AMBEV.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_AURA-short",
+      "issuer_id": "BR_AURA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_AURA.squeeze_score}}, dias para cobrir em {{fact:BR_AURA.days_to_cover}} e aluguel em {{fact:BR_AURA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AURA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AURA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AURA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_AUREN-short",
+      "issuer_id": "BR_AUREN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_AUREN.squeeze_score}}, dias para cobrir em {{fact:BR_AUREN.days_to_cover}} e aluguel em {{fact:BR_AUREN.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AUREN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AUREN.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AUREN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_AXIA-short",
+      "issuer_id": "BR_AXIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_AXIA.squeeze_score}}, dias para cobrir em {{fact:BR_AXIA.days_to_cover}} e aluguel em {{fact:BR_AXIA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_AXIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AXIA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_AXIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BANRISUL-short",
+      "issuer_id": "BR_BANRISUL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BANRISUL.squeeze_score}}, dias para cobrir em {{fact:BR_BANRISUL.days_to_cover}} e aluguel em {{fact:BR_BANRISUL.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BANRISUL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BANRISUL.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BANRISUL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BB-short",
+      "issuer_id": "BR_BB",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BB.squeeze_score}}, dias para cobrir em {{fact:BR_BB.days_to_cover}} e aluguel em {{fact:BR_BB.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BB.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BB.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BB.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BBSEG-short",
+      "issuer_id": "BR_BBSEG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BBSEG.squeeze_score}}, dias para cobrir em {{fact:BR_BBSEG.days_to_cover}} e aluguel em {{fact:BR_BBSEG.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BBSEG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BBSEG.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BBSEG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BRADESCO-short",
+      "issuer_id": "BR_BRADESCO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BRADESCO.squeeze_score}}, dias para cobrir em {{fact:BR_BRADESCO.days_to_cover}} e aluguel em {{fact:BR_BRADESCO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESCO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESCO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESCO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BRADESPAR-short",
+      "issuer_id": "BR_BRADESPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BRADESPAR.squeeze_score}}, dias para cobrir em {{fact:BR_BRADESPAR.days_to_cover}} e aluguel em {{fact:BR_BRADESPAR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESPAR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADESPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BRADSAUDE-short",
+      "issuer_id": "BR_BRADSAUDE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BRADSAUDE.squeeze_score}}, dias para cobrir em {{fact:BR_BRADSAUDE.days_to_cover}} e aluguel em {{fact:BR_BRADSAUDE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADSAUDE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADSAUDE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRADSAUDE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BRAVA-short",
+      "issuer_id": "BR_BRAVA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BRAVA.squeeze_score}}, dias para cobrir em {{fact:BR_BRAVA.days_to_cover}} e aluguel em {{fact:BR_BRAVA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRAVA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRAVA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BRAVA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BTG-short",
+      "issuer_id": "BR_BTG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_BTG.squeeze_score}}, dias para cobrir em {{fact:BR_BTG.days_to_cover}} e aluguel em {{fact:BR_BTG.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_BTG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BTG.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_BTG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_CBA-short",
+      "issuer_id": "BR_CBA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_CBA.squeeze_score}}, dias para cobrir em {{fact:BR_CBA.days_to_cover}} e aluguel em {{fact:BR_CBA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CBA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CBA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CBA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_CEMIG-short",
+      "issuer_id": "BR_CEMIG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_CEMIG.squeeze_score}}, dias para cobrir em {{fact:BR_CEMIG.days_to_cover}} e aluguel em {{fact:BR_CEMIG.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CEMIG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CEMIG.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CEMIG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_COMPASS-short",
+      "issuer_id": "BR_COMPASS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_COMPASS.squeeze_score}}, dias para cobrir em {{fact:BR_COMPASS.days_to_cover}} e aluguel em {{fact:BR_COMPASS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_COMPASS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_COMPASS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_COMPASS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_COSAN-short",
+      "issuer_id": "BR_COSAN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_COSAN.squeeze_score}}, dias para cobrir em {{fact:BR_COSAN.days_to_cover}} e aluguel em {{fact:BR_COSAN.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_COSAN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_COSAN.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_COSAN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_CURY-short",
+      "issuer_id": "BR_CURY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_CURY.squeeze_score}}, dias para cobrir em {{fact:BR_CURY.days_to_cover}} e aluguel em {{fact:BR_CURY.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CURY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CURY.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CURY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_CXSEG-short",
+      "issuer_id": "BR_CXSEG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_CXSEG.squeeze_score}}, dias para cobrir em {{fact:BR_CXSEG.days_to_cover}} e aluguel em {{fact:BR_CXSEG.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_CXSEG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CXSEG.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_CXSEG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_DIRECIONAL-short",
+      "issuer_id": "BR_DIRECIONAL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_DIRECIONAL.squeeze_score}}, dias para cobrir em {{fact:BR_DIRECIONAL.days_to_cover}} e aluguel em {{fact:BR_DIRECIONAL.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_DIRECIONAL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_DIRECIONAL.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_DIRECIONAL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_EMBRAER-short",
+      "issuer_id": "BR_EMBRAER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_EMBRAER.squeeze_score}}, dias para cobrir em {{fact:BR_EMBRAER.days_to_cover}} e aluguel em {{fact:BR_EMBRAER.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_EMBRAER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_EMBRAER.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_EMBRAER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ENERGISA-short",
+      "issuer_id": "BR_ENERGISA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_ENERGISA.squeeze_score}}, dias para cobrir em {{fact:BR_ENERGISA.days_to_cover}} e aluguel em {{fact:BR_ENERGISA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENERGISA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENERGISA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENERGISA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ENEVA-short",
+      "issuer_id": "BR_ENEVA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_ENEVA.squeeze_score}}, dias para cobrir em {{fact:BR_ENEVA.days_to_cover}} e aluguel em {{fact:BR_ENEVA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENEVA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENEVA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ENEVA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_EQUATORIAL-short",
+      "issuer_id": "BR_EQUATORIAL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_EQUATORIAL.squeeze_score}}, dias para cobrir em {{fact:BR_EQUATORIAL.days_to_cover}} e aluguel em {{fact:BR_EQUATORIAL.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_EQUATORIAL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_EQUATORIAL.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_EQUATORIAL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_FLEURY-short",
+      "issuer_id": "BR_FLEURY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_FLEURY.squeeze_score}}, dias para cobrir em {{fact:BR_FLEURY.days_to_cover}} e aluguel em {{fact:BR_FLEURY.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_FLEURY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_FLEURY.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_FLEURY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_GERDAU-short",
+      "issuer_id": "BR_GERDAU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_GERDAU.squeeze_score}}, dias para cobrir em {{fact:BR_GERDAU.days_to_cover}} e aluguel em {{fact:BR_GERDAU.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_GERDAU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_GERDAU.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_GERDAU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_GRENDENE-short",
+      "issuer_id": "BR_GRENDENE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_GRENDENE.squeeze_score}}, dias para cobrir em {{fact:BR_GRENDENE.days_to_cover}} e aluguel em {{fact:BR_GRENDENE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_GRENDENE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_GRENDENE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_GRENDENE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_HYPERA-short",
+      "issuer_id": "BR_HYPERA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_HYPERA.squeeze_score}}, dias para cobrir em {{fact:BR_HYPERA.days_to_cover}} e aluguel em {{fact:BR_HYPERA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_HYPERA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_HYPERA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_HYPERA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_INTER-short",
+      "issuer_id": "BR_INTER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_INTER.squeeze_score}}, dias para cobrir em {{fact:BR_INTER.days_to_cover}} e aluguel em {{fact:BR_INTER.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_INTER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_INTER.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_INTER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ISAENERGIA-short",
+      "issuer_id": "BR_ISAENERGIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_ISAENERGIA.squeeze_score}}, dias para cobrir em {{fact:BR_ISAENERGIA.days_to_cover}} e aluguel em {{fact:BR_ISAENERGIA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ISAENERGIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ISAENERGIA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ISAENERGIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ITAU-short",
+      "issuer_id": "BR_ITAU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_ITAU.squeeze_score}}, dias para cobrir em {{fact:BR_ITAU.days_to_cover}} e aluguel em {{fact:BR_ITAU.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial: squeeze em {{fact:BR_ITAU.squeeze_score}} e dias para cobrir em {{fact:BR_ITAU.days_to_cover}}; profundidade executável do aluguel não certificada."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ITAU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ITAU.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ITAU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_JBS-short",
+      "issuer_id": "BR_JBS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_JBS.squeeze_score}}, dias para cobrir em {{fact:BR_JBS.days_to_cover}} e aluguel em {{fact:BR_JBS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_JBS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_JBS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_JBS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_MAGALU-short",
+      "issuer_id": "BR_MAGALU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_MAGALU.squeeze_score}}, dias para cobrir em {{fact:BR_MAGALU.days_to_cover}} e aluguel em {{fact:BR_MAGALU.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MAGALU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MAGALU.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MAGALU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_MARCOPOLO-short",
+      "issuer_id": "BR_MARCOPOLO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_MARCOPOLO.squeeze_score}}, dias para cobrir em {{fact:BR_MARCOPOLO.days_to_cover}} e aluguel em {{fact:BR_MARCOPOLO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MARCOPOLO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MARCOPOLO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MARCOPOLO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_MOTIVA-short",
+      "issuer_id": "BR_MOTIVA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_MOTIVA.squeeze_score}}, dias para cobrir em {{fact:BR_MOTIVA.days_to_cover}} e aluguel em {{fact:BR_MOTIVA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOTIVA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOTIVA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOTIVA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_MOURADUBEUX-short",
+      "issuer_id": "BR_MOURADUBEUX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_MOURADUBEUX.squeeze_score}}, dias para cobrir em {{fact:BR_MOURADUBEUX.days_to_cover}} e aluguel em {{fact:BR_MOURADUBEUX.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOURADUBEUX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOURADUBEUX.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOURADUBEUX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_MOVIDA-short",
+      "issuer_id": "BR_MOVIDA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_MOVIDA.squeeze_score}}, dias para cobrir em {{fact:BR_MOVIDA.days_to_cover}} e aluguel em {{fact:BR_MOVIDA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial: squeeze em {{fact:BR_MOVIDA.squeeze_score}} e aluguel em {{fact:BR_MOVIDA.borrow_fee}}; combinação de concentração e volatilidade exige cautela."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOVIDA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOVIDA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MOVIDA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_MULTIPLAN-short",
+      "issuer_id": "BR_MULTIPLAN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_MULTIPLAN.squeeze_score}}, dias para cobrir em {{fact:BR_MULTIPLAN.days_to_cover}} e aluguel em {{fact:BR_MULTIPLAN.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_MULTIPLAN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MULTIPLAN.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_MULTIPLAN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_NU-short",
+      "issuer_id": "BR_NU",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_NU.squeeze_score}}, dias para cobrir em {{fact:BR_NU.days_to_cover}} e aluguel em {{fact:BR_NU.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_NU.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_NU.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_NU.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PAGS-short",
+      "issuer_id": "BR_PAGS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_PAGS.squeeze_score}}, dias para cobrir em {{fact:BR_PAGS.days_to_cover}} e aluguel em {{fact:BR_PAGS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PAGS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PAGS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PAGS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PATRIA-short",
+      "issuer_id": "BR_PATRIA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_PATRIA.squeeze_score}}, dias para cobrir em {{fact:BR_PATRIA.days_to_cover}} e aluguel em {{fact:BR_PATRIA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PATRIA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PATRIA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PATRIA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PETROBRAS-short",
+      "issuer_id": "BR_PETROBRAS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_PETROBRAS.squeeze_score}}, dias para cobrir em {{fact:BR_PETROBRAS.days_to_cover}} e aluguel em {{fact:BR_PETROBRAS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETROBRAS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETROBRAS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETROBRAS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PETZCOBASI-short",
+      "issuer_id": "BR_PETZCOBASI",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_PETZCOBASI.squeeze_score}}, dias para cobrir em {{fact:BR_PETZCOBASI.days_to_cover}} e aluguel em {{fact:BR_PETZCOBASI.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETZCOBASI.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETZCOBASI.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PETZCOBASI.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PICPAY-short",
+      "issuer_id": "BR_PICPAY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_PICPAY.squeeze_score}}, dias para cobrir em {{fact:BR_PICPAY.days_to_cover}} e aluguel em {{fact:BR_PICPAY.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PICPAY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PICPAY.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PICPAY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PINE-short",
+      "issuer_id": "BR_PINE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_PINE.squeeze_score}}, dias para cobrir em {{fact:BR_PINE.days_to_cover}} e aluguel em {{fact:BR_PINE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PINE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PINE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PINE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PORTO-short",
+      "issuer_id": "BR_PORTO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_PORTO.squeeze_score}}, dias para cobrir em {{fact:BR_PORTO.days_to_cover}} e aluguel em {{fact:BR_PORTO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_PORTO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PORTO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_PORTO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_REDEDOR-short",
+      "issuer_id": "BR_REDEDOR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_REDEDOR.squeeze_score}}, dias para cobrir em {{fact:BR_REDEDOR.days_to_cover}} e aluguel em {{fact:BR_REDEDOR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_REDEDOR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_REDEDOR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_REDEDOR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_RENNER-short",
+      "issuer_id": "BR_RENNER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_RENNER.squeeze_score}}, dias para cobrir em {{fact:BR_RENNER.days_to_cover}} e aluguel em {{fact:BR_RENNER.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_RENNER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RENNER.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RENNER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_RIACHUELO-short",
+      "issuer_id": "BR_RIACHUELO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_RIACHUELO.squeeze_score}}, dias para cobrir em {{fact:BR_RIACHUELO.days_to_cover}} e aluguel em {{fact:BR_RIACHUELO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_RIACHUELO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RIACHUELO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RIACHUELO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_RUMO-short",
+      "issuer_id": "BR_RUMO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_RUMO.squeeze_score}}, dias para cobrir em {{fact:BR_RUMO.days_to_cover}} e aluguel em {{fact:BR_RUMO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_RUMO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RUMO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_RUMO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_SABESP-short",
+      "issuer_id": "BR_SABESP",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_SABESP.squeeze_score}}, dias para cobrir em {{fact:BR_SABESP.days_to_cover}} e aluguel em {{fact:BR_SABESP.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SABESP.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SABESP.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SABESP.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_SANEPAR-short",
+      "issuer_id": "BR_SANEPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_SANEPAR.squeeze_score}}, dias para cobrir em {{fact:BR_SANEPAR.days_to_cover}} e aluguel em {{fact:BR_SANEPAR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANEPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANEPAR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANEPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_SANTANDER-short",
+      "issuer_id": "BR_SANTANDER",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_SANTANDER.squeeze_score}}, dias para cobrir em {{fact:BR_SANTANDER.days_to_cover}} e aluguel em {{fact:BR_SANTANDER.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANTANDER.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANTANDER.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SANTANDER.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_SMARTFIT-short",
+      "issuer_id": "BR_SMARTFIT",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_SMARTFIT.squeeze_score}}, dias para cobrir em {{fact:BR_SMARTFIT.days_to_cover}} e aluguel em {{fact:BR_SMARTFIT.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SMARTFIT.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SMARTFIT.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SMARTFIT.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_STONE-short",
+      "issuer_id": "BR_STONE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_STONE.squeeze_score}}, dias para cobrir em {{fact:BR_STONE.days_to_cover}} e aluguel em {{fact:BR_STONE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_STONE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_STONE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_STONE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_SUZANO-short",
+      "issuer_id": "BR_SUZANO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_SUZANO.squeeze_score}}, dias para cobrir em {{fact:BR_SUZANO.days_to_cover}} e aluguel em {{fact:BR_SUZANO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_SUZANO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SUZANO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_SUZANO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_TENDA-short",
+      "issuer_id": "BR_TENDA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_TENDA.squeeze_score}}, dias para cobrir em {{fact:BR_TENDA.days_to_cover}} e aluguel em {{fact:BR_TENDA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_TENDA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_TENDA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_TENDA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_TIM-short",
+      "issuer_id": "BR_TIM",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_TIM.squeeze_score}}, dias para cobrir em {{fact:BR_TIM.days_to_cover}} e aluguel em {{fact:BR_TIM.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_TIM.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_TIM.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_TIM.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ULTRAPAR-short",
+      "issuer_id": "BR_ULTRAPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_ULTRAPAR.squeeze_score}}, dias para cobrir em {{fact:BR_ULTRAPAR.days_to_cover}} e aluguel em {{fact:BR_ULTRAPAR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_ULTRAPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ULTRAPAR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_ULTRAPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_UNIPAR-short",
+      "issuer_id": "BR_UNIPAR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_UNIPAR.squeeze_score}}, dias para cobrir em {{fact:BR_UNIPAR.days_to_cover}} e aluguel em {{fact:BR_UNIPAR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_UNIPAR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_UNIPAR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_UNIPAR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_USIMINAS-short",
+      "issuer_id": "BR_USIMINAS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_USIMINAS.squeeze_score}}, dias para cobrir em {{fact:BR_USIMINAS.days_to_cover}} e aluguel em {{fact:BR_USIMINAS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_USIMINAS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_USIMINAS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_USIMINAS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_VALE-short",
+      "issuer_id": "BR_VALE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_VALE.squeeze_score}}, dias para cobrir em {{fact:BR_VALE.days_to_cover}} e aluguel em {{fact:BR_VALE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VALE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VALE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VALE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_VAMOS-short",
+      "issuer_id": "BR_VAMOS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_VAMOS.squeeze_score}}, dias para cobrir em {{fact:BR_VAMOS.days_to_cover}} e aluguel em {{fact:BR_VAMOS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VAMOS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VAMOS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VAMOS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_VIBRA-short",
+      "issuer_id": "BR_VIBRA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_VIBRA.squeeze_score}}, dias para cobrir em {{fact:BR_VIBRA.days_to_cover}} e aluguel em {{fact:BR_VIBRA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIBRA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIBRA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIBRA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_VIVARA-short",
+      "issuer_id": "BR_VIVARA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_VIVARA.squeeze_score}}, dias para cobrir em {{fact:BR_VIVARA.days_to_cover}} e aluguel em {{fact:BR_VIVARA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial: aluguel em {{fact:BR_VIVARA.borrow_fee}}; custo e renovação do empréstimo podem absorver a tese relativa."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVARA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVARA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVARA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_VIVO-short",
+      "issuer_id": "BR_VIVO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_VIVO.squeeze_score}}, dias para cobrir em {{fact:BR_VIVO.days_to_cover}} e aluguel em {{fact:BR_VIVO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VIVO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_VTEX-short",
+      "issuer_id": "BR_VTEX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_VTEX.squeeze_score}}, dias para cobrir em {{fact:BR_VTEX.days_to_cover}} e aluguel em {{fact:BR_VTEX.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_VTEX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VTEX.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_VTEX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_WEG-short",
+      "issuer_id": "BR_WEG",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:BR_WEG.squeeze_score}}, dias para cobrir em {{fact:BR_WEG.days_to_cover}} e aluguel em {{fact:BR_WEG.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "BR_WEG.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_WEG.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "BR_WEG.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-CL_BCHILE-short",
+      "issuer_id": "CL_BCHILE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:CL_BCHILE.squeeze_score}}, dias para cobrir em {{fact:CL_BCHILE.days_to_cover}} e aluguel em {{fact:CL_BCHILE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CL_BCHILE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_BCHILE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_BCHILE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-CL_ENELCHILE-short",
+      "issuer_id": "CL_ENELCHILE",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:CL_ENELCHILE.squeeze_score}}, dias para cobrir em {{fact:CL_ENELCHILE.days_to_cover}} e aluguel em {{fact:CL_ENELCHILE.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CL_ENELCHILE.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_ENELCHILE.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_ENELCHILE.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-CL_SQM-short",
+      "issuer_id": "CL_SQM",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:CL_SQM.squeeze_score}}, dias para cobrir em {{fact:CL_SQM.days_to_cover}} e aluguel em {{fact:CL_SQM.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CL_SQM.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_SQM.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CL_SQM.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-CO_GEOPARK-short",
+      "issuer_id": "CO_GEOPARK",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:CO_GEOPARK.squeeze_score}}, dias para cobrir em {{fact:CO_GEOPARK.days_to_cover}} e aluguel em {{fact:CO_GEOPARK.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "CO_GEOPARK.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CO_GEOPARK.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "CO_GEOPARK.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_ARCOS-short",
+      "issuer_id": "LA_ARCOS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:LA_ARCOS.squeeze_score}}, dias para cobrir em {{fact:LA_ARCOS.days_to_cover}} e aluguel em {{fact:LA_ARCOS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_ARCOS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_ARCOS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_ARCOS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_COPA-short",
+      "issuer_id": "LA_COPA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:LA_COPA.squeeze_score}}, dias para cobrir em {{fact:LA_COPA.days_to_cover}} e aluguel em {{fact:LA_COPA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_COPA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_COPA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_COPA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_DLOCAL-short",
+      "issuer_id": "LA_DLOCAL",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:LA_DLOCAL.squeeze_score}}, dias para cobrir em {{fact:LA_DLOCAL.days_to_cover}} e aluguel em {{fact:LA_DLOCAL.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_DLOCAL.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_DLOCAL.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_DLOCAL.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_FORTUNA-short",
+      "issuer_id": "LA_FORTUNA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:LA_FORTUNA.squeeze_score}}, dias para cobrir em {{fact:LA_FORTUNA.days_to_cover}} e aluguel em {{fact:LA_FORTUNA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_FORTUNA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_FORTUNA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_FORTUNA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_LILA-short",
+      "issuer_id": "LA_LILA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:LA_LILA.squeeze_score}}, dias para cobrir em {{fact:LA_LILA.days_to_cover}} e aluguel em {{fact:LA_LILA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial a venda: notícia de nova recompra em 2026-12-18 ainda sem reconciliação primária nesta consulta; risco assimétrico de anúncio exige revisão antes de assumir a exposição."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_LILA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_LILA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_LILA.borrow_fee"
+        },
+        {
+          "kind": "news",
+          "ref_id": "rss_71ba97ba9ba4",
+          "note": "Título recebido; anúncio não confirmado em fonte primária nesta consulta"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_MELI-short",
+      "issuer_id": "LA_MELI",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:LA_MELI.squeeze_score}}, dias para cobrir em {{fact:LA_MELI.days_to_cover}} e aluguel em {{fact:LA_MELI.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_MELI.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_MELI.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_MELI.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_MILLICOM-short",
+      "issuer_id": "LA_MILLICOM",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:LA_MILLICOM.squeeze_score}}, dias para cobrir em {{fact:LA_MILLICOM.days_to_cover}} e aluguel em {{fact:LA_MILLICOM.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "LA_MILLICOM.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_MILLICOM.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "LA_MILLICOM.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_AEROMEXICO-short",
+      "issuer_id": "MX_AEROMEXICO",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_AEROMEXICO.squeeze_score}}, dias para cobrir em {{fact:MX_AEROMEXICO.days_to_cover}} e aluguel em {{fact:MX_AEROMEXICO.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_AEROMEXICO.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_AEROMEXICO.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_AEROMEXICO.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_AMX-short",
+      "issuer_id": "MX_AMX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_AMX.squeeze_score}}, dias para cobrir em {{fact:MX_AMX.days_to_cover}} e aluguel em {{fact:MX_AMX.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_AMX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_AMX.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_AMX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_ASUR-short",
+      "issuer_id": "MX_ASUR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_ASUR.squeeze_score}}, dias para cobrir em {{fact:MX_ASUR.days_to_cover}} e aluguel em {{fact:MX_ASUR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_ASUR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_ASUR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_ASUR.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_CEMEX-short",
+      "issuer_id": "MX_CEMEX",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_CEMEX.squeeze_score}}, dias para cobrir em {{fact:MX_CEMEX.days_to_cover}} e aluguel em {{fact:MX_CEMEX.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_CEMEX.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_CEMEX.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_CEMEX.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_ENDEAVOUR-short",
+      "issuer_id": "MX_ENDEAVOUR",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_ENDEAVOUR.squeeze_score}}, dias para cobrir em {{fact:MX_ENDEAVOUR.days_to_cover}} e aluguel em {{fact:MX_ENDEAVOUR.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto a venda: aquisição proposta pela First Majestic em 2026-12-16 e squeeze em {{fact:MX_ENDEAVOUR.squeeze_score}}; preço passou a depender das condições da combinação."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_ENDEAVOUR.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_ENDEAVOUR.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_ENDEAVOUR.borrow_fee"
+        },
+        {
+          "kind": "source",
+          "ref_id": "https://www.firstmajestic.com/investors/news-releases/first-majestic-announces-acquisition-of-endeavour-silver-to-create-the-leading-primary-silver-producer",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_FEMSA-short",
+      "issuer_id": "MX_FEMSA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_FEMSA.squeeze_score}}, dias para cobrir em {{fact:MX_FEMSA.days_to_cover}} e aluguel em {{fact:MX_FEMSA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_FEMSA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_FEMSA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_FEMSA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_FIRSTMAJ-short",
+      "issuer_id": "MX_FIRSTMAJ",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_FIRSTMAJ.squeeze_score}}, dias para cobrir em {{fact:MX_FIRSTMAJ.days_to_cover}} e aluguel em {{fact:MX_FIRSTMAJ.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto a venda enquanto os efeitos de aquisição, diluição e integração propostos em 2026-12-16 não forem conciliados na tese. A avaliação dos ativos existentes não encerra o risco do evento."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_FIRSTMAJ.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_FIRSTMAJ.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_FIRSTMAJ.borrow_fee"
+        },
+        {
+          "kind": "source",
+          "ref_id": "https://www.firstmajestic.com/investors/news-releases/first-majestic-announces-acquisition-of-endeavour-silver-to-create-the-leading-primary-silver-producer",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_GAP-short",
+      "issuer_id": "MX_GAP",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_GAP.squeeze_score}}, dias para cobrir em {{fact:MX_GAP.days_to_cover}} e aluguel em {{fact:MX_GAP.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_GAP.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_GAP.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_GAP.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_GENOMMA-short",
+      "issuer_id": "MX_GENOMMA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_GENOMMA.squeeze_score}}, dias para cobrir em {{fact:MX_GENOMMA.days_to_cover}} e aluguel em {{fact:MX_GENOMMA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "veto",
+        "rationale": "Veto prudencial: aluguel em {{fact:MX_GENOMMA.borrow_fee}}; ausência de taxa observável e de confirmação de disponibilidade impede concluir viabilidade da venda."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_GENOMMA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_GENOMMA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_GENOMMA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_VISTA-short",
+      "issuer_id": "MX_VISTA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_VISTA.squeeze_score}}, dias para cobrir em {{fact:MX_VISTA.days_to_cover}} e aluguel em {{fact:MX_VISTA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_VISTA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_VISTA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_VISTA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_VOLARIS-short",
+      "issuer_id": "MX_VOLARIS",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:MX_VOLARIS.squeeze_score}}, dias para cobrir em {{fact:MX_VOLARIS.days_to_cover}} e aluguel em {{fact:MX_VOLARIS.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "MX_VOLARIS.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_VOLARIS.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "MX_VOLARIS.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-PE_BVN-short",
+      "issuer_id": "PE_BVN",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:PE_BVN.squeeze_score}}, dias para cobrir em {{fact:PE_BVN.days_to_cover}} e aluguel em {{fact:PE_BVN.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_BVN.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_BVN.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_BVN.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-PE_CREDICORP-short",
+      "issuer_id": "PE_CREDICORP",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:PE_CREDICORP.squeeze_score}}, dias para cobrir em {{fact:PE_CREDICORP.days_to_cover}} e aluguel em {{fact:PE_CREDICORP.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_CREDICORP.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_CREDICORP.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_CREDICORP.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-PE_HUDBAY-short",
+      "issuer_id": "PE_HUDBAY",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:PE_HUDBAY.squeeze_score}}, dias para cobrir em {{fact:PE_HUDBAY.days_to_cover}} e aluguel em {{fact:PE_HUDBAY.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_HUDBAY.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_HUDBAY.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_HUDBAY.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-PE_NEXA-short",
+      "issuer_id": "PE_NEXA",
+      "role": "short_risk",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0,
+      "horizon_weeks": 1,
+      "thesis": "Sentinela de risco com squeeze em {{fact:PE_NEXA.squeeze_score}}, dias para cobrir em {{fact:PE_NEXA.days_to_cover}} e aluguel em {{fact:PE_NEXA.borrow_fee}}. Revisão documental de controle, free float e eventos ainda incompleta; nenhuma conclusão de ausência de risco.",
+      "bull_points": [],
+      "bear_points": [],
+      "catalysts": [],
+      "key_risks": [
+        "Disponibilidade e renovação do aluguel não são comprovadas pela taxa observada ou estimada.",
+        "Eventos, controle e recompras podem gerar reprecificação antes da convergência da avaliação."
+      ],
+      "squeeze": {
+        "verdict": "caution",
+        "rationale": "Cautela: indicadores quantitativos não certificam disponibilidade executável, dispersão de controle ou ausência de catalisador. A diligência documental permanece incompleta."
+      },
+      "evidence": [
+        {
+          "kind": "fact",
+          "ref_id": "PE_NEXA.squeeze_score"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_NEXA.days_to_cover"
+        },
+        {
+          "kind": "fact",
+          "ref_id": "PE_NEXA.borrow_fee"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_INTER-fundamental",
+      "issuer_id": "BR_INTER",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Capital subordinado amplia capacidade regulatória, sem demonstrar geração orgânica de capital principal. Exigir margem após perdas e safras maduras; nota publicada de 2026-12-07 relida, sem reconciliação integral das condições contratuais.",
+      "bull_points": [
+        "Relacionamento e seguros podem ampliar retorno atribuível."
+      ],
+      "bear_points": [
+        "Perdas maduras e custo dos instrumentos podem consumir monetização."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/1864163/000186416326000095/a20261203-6xkissuanceofs.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_MELI-fundamental",
+      "issuer_id": "LA_MELI",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Licença argentina não comprova implantação ou retorno incremental. Exigir retenção depois de incentivos, perdas e funding; releitura da nota de 2026-12-16, com avaliação da combinação econômica ainda incompleta.",
+      "bull_points": [
+        "Integração comercial e financeira pode favorecer retenção."
+      ],
+      "bear_points": [
+        "Subsídios e capital regulatório podem anteceder receita."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_NU-fundamental",
+      "issuer_id": "BR_NU",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Recompra autorizada em 2026-12-08 não obriga execução. Crédito após perdas e competição entre expansão e retorno de capital continuam centrais; comunicado SEC confrontado nesta consulta.",
+      "bull_points": [
+        "Relacionamento e monetização podem sustentar retorno."
+      ],
+      "bear_points": [
+        "Perdas tardias e despesas postergadas limitam recorrência."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005470/nu20261208_6k.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_PETROBRAS-fundamental",
+      "issuer_id": "BR_PETROBRAS",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Proventos definidos não comprovam caixa recorrente após investimento e arrendamentos. Nota de 2026-12-16 relida; notícias do dia sobre Pescada exigem conciliação antes de inferir impacto.",
+      "bull_points": [
+        "Integração pode oferecer flexibilidade industrial."
+      ],
+      "bear_points": [
+        "Reinvestimento e obrigações podem limitar distribuição."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1599431&numSequencia=1124137&numVersao=1",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_ITAU-fundamental",
+      "issuer_id": "BR_ITAU",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Releitura da nota de 2026-12-17: separar perímetro colombiano, vendas de carteira e retorno recorrente. Não transformar revisão tributária em melhora operacional uniforme.",
+      "bull_points": [
+        "Diversificação pode amortecer o ciclo."
+      ],
+      "bear_points": [
+        "Mudanças de perímetro podem favorecer indicadores sem melhorar safras retidas."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/1132597/000113259726000275/call_3q26xeng.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_BRADESCO-fundamental",
+      "issuer_id": "BR_BRADESCO",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Releitura da nota de 2026-12-17: recuperação exige margem após provisões e retorno no capital ampliado, distinguindo crédito, serviços e tesouraria.",
+      "bull_points": [
+        "Melhora de crédito pode sustentar recuperação."
+      ],
+      "bear_points": [
+        "Perdas em pequenas empresas podem absorver avanço comercial."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_EMBRAER-fundamental",
+      "issuer_id": "BR_EMBRAER",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Releitura da nota de 2026-12-17: incentivos aprovados não demonstram outorga ou diluição efetiva; adiantamentos exigem entrega e investimento antes de inferir caixa recorrente.",
+      "bull_points": [
+        "Carteira de pedidos oferece visibilidade comercial."
+      ],
+      "bear_points": [
+        "Giro e atrasos podem consumir recebimentos antecipados."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/1355444/000129281426005422/embj20261130_6k.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_VALE-fundamental",
+      "issuer_id": "BR_VALE",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Releitura da nota de 2026-12-17: metas do Vale Day exigem produtividade realizada e caixa após reparação. Base do múltiplo de lucro ainda requer conciliação.",
+      "bull_points": [
+        "Expansão em cobre pode ampliar opções de crescimento."
+      ],
+      "bear_points": [
+        "Custos, realização mineral e obrigações podem absorver ganhos."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://vale.com/pt/w/vale-day-2026-atualizacao-de-projecoes",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_AMBEV-fundamental",
+      "issuer_id": "BR_AMBEV",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Releitura da nota de 2026-12-17: distribuição aprovada não é pagamento; acompanhar conversão após giro, manutenção e esforço comercial.",
+      "bull_points": [
+        "Marcas e canais podem sustentar receita por unidade."
+      ],
+      "bear_points": [
+        "Elasticidade e campanhas permanentes podem limitar retorno."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://ri.ambev.com.br/informacoes-aos-acionistas/dividendos-e-jcp/",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-BR_JBS-fundamental",
+      "issuer_id": "BR_JBS",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Releitura da nota de 2026-12-17: alvo disponível não resolve direitos e unidade econômica. Exigir caixa após juros, investimento e arrendamentos; não transferir automaticamente valor de BDR à ação americana.",
+      "bull_points": [
+        "Diversificação pode amortecer ciclos de proteínas."
+      ],
+      "bear_points": [
+        "Giro e financiamento podem consumir melhora regional."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000009/a991earningsrelease3q26.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-LA_MILLICOM-fundamental",
+      "issuer_id": "LA_MILLICOM",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Releitura da nota de 2026-12-17: aquisição peruana concluída e troca centro-americana condicionada têm estados distintos. Exigir retorno incremental e caixa transmissível à holding.",
+      "bull_points": [
+        "Integração pode ampliar escala e eficiência."
+      ],
+      "bear_points": [
+        "Integração e financiamento podem anteceder sinergias."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.sec.gov/Archives/edgar/data/912958/000095010326019020/dp258334_6k.htm",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX_FIRSTMAJ-fundamental",
+      "issuer_id": "MX_FIRSTMAJ",
+      "role": "fundamental",
+      "provider": "codex",
+      "stance": 0,
+      "confidence": 0.2,
+      "horizon_weeks": 8,
+      "thesis": "Acordo com Endeavour em 2026-12-16 confirmado no comunicado da companhia. Aprovações e capital comprometido ainda condicionam retorno; a avaliação corrente não é conciliação da combinação proposta.",
+      "bull_points": [
+        "Diversificação pode ampliar flexibilidade operacional."
+      ],
+      "bear_points": [
+        "Diluição, integração e retomadas concorrem por capital."
+      ],
+      "key_risks": [
+        "Revisão documental integral não concluída; sem inclinação discricionária."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.firstmajestic.com/investors/news-releases/first-majestic-announces-acquisition-of-endeavour-silver-to-create-the-leading-primary-silver-producer",
+          "note": "Documento referido na nota publicada relida; consulta direta nova somente quando explicitada no texto"
+        }
+      ],
+      "created_at": "2026-12-18T14:36:25.366Z"
+    }
+  ],
+  "macro": [
+    {
+      "note_id": "2026-12-18-BR-macro",
+      "scope": "BR",
+      "stance": 0,
+      "regime": "neutro",
+      "summary": "Política monetária permanece restritiva e a comunicação do Copom enfatiza choques de oferta e desaceleração. Convicção baixa para direção da bolsa; separar demanda de inflação de custos.",
+      "key_events": [],
+      "risks": [
+        "Choques de oferta, câmbio e condições financeiras podem frustrar o cenário."
+      ],
+      "portfolio_implications": [
+        "Convicção baixa; postura defensiva e seleção submetida aos limites do mandato."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?numero=46470&tipo=Comunicado",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-MX-macro",
+      "scope": "MX",
+      "stance": 0,
+      "regime": "neutro",
+      "summary": "O comunicado de 2026-12-17 informa manutenção da taxa e ambiente externo volátil. Leitura do resultado indexado; PDF não acessível nesta consulta. Não presumir novo ciclo de cortes.",
+      "key_events": [],
+      "risks": [
+        "Choques de oferta, câmbio e condições financeiras podem frustrar o cenário."
+      ],
+      "portfolio_implications": [
+        "Convicção baixa; postura defensiva e seleção submetida aos limites do mandato."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-CL-macro",
+      "scope": "CL",
+      "stance": 0,
+      "regime": "neutro",
+      "summary": "O comunicado de 2026-12-15 registra aperto monetário com atividade fraca e pressão inflacionária. Julgamento: cautela com demanda doméstica e sensibilidade ao dólar.",
+      "key_events": [],
+      "risks": [
+        "Choques de oferta, câmbio e condições financeiras podem frustrar o cenário."
+      ],
+      "portfolio_implications": [
+        "Convicção baixa; postura defensiva e seleção submetida aos limites do mandato."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/comunicados-rpm/comunicado-rpm-diciembre-2026",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-CO-macro",
+      "scope": "CO",
+      "stance": 0,
+      "regime": "neutro",
+      "summary": "O calendário oficial mantém decisão monetária em 2026-12-18. Resultado ainda não recebido nesta análise; não antecipar deliberação ou reação de mercado.",
+      "key_events": [
+        {
+          "description": "Decisão monetária colombiana; resultado pendente nesta análise.",
+          "expected_date": "2026-12-18",
+          "direction": "uncertain"
+        }
+      ],
+      "risks": [
+        "Choques de oferta, câmbio e condições financeiras podem frustrar o cenário."
+      ],
+      "portfolio_implications": [
+        "Convicção baixa; postura defensiva e seleção submetida aos limites do mandato."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.banrep.gov.co/es/calendario-junta-directiva",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-PE-macro",
+      "scope": "PE",
+      "stance": 0,
+      "regime": "neutro",
+      "summary": "Publicação do perfil oficial do banco central informa manutenção da taxa em dezembro; documento integral não acessível nesta consulta. Não inferir dissipação dos choques de oferta ou direção dos ativos.",
+      "key_events": [],
+      "risks": [
+        "Choques de oferta, câmbio e condições financeiras podem frustrar o cenário."
+      ],
+      "portfolio_implications": [
+        "Convicção baixa; postura defensiva e seleção submetida aos limites do mandato."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://es.linkedin.com/posts/bcrpoficial_programa-monetario-de-diciembre-2026-bcrp-activity-7536929180748365824-zm7X",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-AR-macro",
+      "scope": "AR",
+      "stance": 0,
+      "regime": "neutro",
+      "summary": "O informe monetário de novembro descreve reforma institucional e evolução de crédito e moeda. A intenção de preservar estabilidade não comprova eliminação de risco cambial ou fiscal.",
+      "key_events": [],
+      "risks": [
+        "Choques de oferta, câmbio e condições financeiras podem frustrar o cenário."
+      ],
+      "portfolio_implications": [
+        "Convicção baixa; postura defensiva e seleção submetida aos limites do mandato."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.bcra.gob.ar/publicaciones/informe-monetario-mensual-noviembre-de-2026/",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-18T14:36:25.366Z"
+    },
+    {
+      "note_id": "2026-12-18-GLOBAL-macro",
+      "scope": "GLOBAL",
+      "stance": 0,
+      "regime": "neutro",
+      "summary": "O Fed elevou a faixa de juros em 2026-12-09 e descreve inflação elevada. Julgamento: custo de capital e volatilidade externa justificam postura defensiva, sem aposta direcional regional.",
+      "key_events": [],
+      "risks": [
+        "Choques de oferta, câmbio e condições financeiras podem frustrar o cenário."
+      ],
+      "portfolio_implications": [
+        "Convicção baixa; postura defensiva e seleção submetida aos limites do mandato."
+      ],
+      "evidence": [
+        {
+          "kind": "source",
+          "ref_id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "note": "Fonte pública consultada nesta análise"
+        }
+      ],
+      "provider": "codex",
+      "created_at": "2026-12-18T14:36:25.366Z"
+    }
+  ],
+  "views": []
+}

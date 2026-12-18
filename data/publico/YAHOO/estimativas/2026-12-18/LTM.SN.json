@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 25.6,
+  "high": 36.533157,
+  "low": 32.473923,
+  "mean": 33.661247,
+  "median": 33.48873
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.001,
+   "currency": "USD",
+   "growth": null,
+   "high": 0.001,
+   "low": 0.001,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": null
+  },
+  "+1y": {
+   "avg": 0.003,
+   "currency": "USD",
+   "growth": 0.5,
+   "high": 0.003,
+   "low": 0.003,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.002
+  },
+  "0q": {
+   "avg": 0.0,
+   "currency": "USD",
+   "growth": null,
+   "high": 0.0,
+   "low": 0.0,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": null
+  },
+  "0y": {
+   "avg": 0.002,
+   "currency": "USD",
+   "growth": -0.2857,
+   "high": 0.002,
+   "low": 0.002,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.0028
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 4694427000,
+   "currency": "USD",
+   "growth": 0.131,
+   "high": 4766778000,
+   "low": 4622076000,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 4150792000
+  },
+  "+1y": {
+   "avg": 18679088010,
+   "currency": "USD",
+   "growth": 0.0573,
+   "high": 19523119470,
+   "low": 17265000000,
+   "numberOfAnalysts": 11,
+   "yearAgoRevenue": 17667173030
+  },
+  "0q": {
+   "avg": 4799171160,
+   "currency": "USD",
+   "growth": 0.21530001,
+   "high": 4864075480,
+   "low": 4742585000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 3949048000
+  },
+  "0y": {
+   "avg": 17667173030,
+   "currency": "USD",
+   "growth": 0.2188,
+   "high": 17764931480,
+   "low": 17517000000,
+   "numberOfAnalysts": 10,
+   "yearAgoRevenue": 14494990000
+  }
+ },
+ "ticker": "LTM.SN",
+ "url": "https://finance.yahoo.com/quote/LTM.SN"
+}

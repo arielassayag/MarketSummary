@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 12.55,
+  "high": 19.0,
+  "low": 12.0,
+  "mean": 15.28182,
+  "median": 16.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.5095,
+   "currency": "USD",
+   "growth": 0.3763,
+   "high": 0.69,
+   "low": 0.329,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.37019
+  },
+  "+1y": {
+   "avg": 2.03586,
+   "currency": "USD",
+   "growth": -0.24260001,
+   "high": 2.91386,
+   "low": 1.321,
+   "numberOfAnalysts": 8,
+   "yearAgoEps": 2.68786
+  },
+  "0q": {
+   "avg": 0.7739,
+   "currency": "USD",
+   "growth": 2.9553,
+   "high": 1.01869,
+   "low": 0.593,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 0.19566
+  },
+  "0y": {
+   "avg": 2.68786,
+   "currency": "USD",
+   "growth": 1.2997,
+   "high": 3.47861,
+   "low": 2.08936,
+   "numberOfAnalysts": 7,
+   "yearAgoEps": 1.16879
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 24621261716000,
+   "currency": "COP",
+   "growth": -0.1399,
+   "high": 24621261716000,
+   "low": 24621261716000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 28625000000000
+  },
+  "+1y": {
+   "avg": 125113880049590,
+   "currency": "COP",
+   "growth": -0.074200004,
+   "high": 157165576155000,
+   "low": 99807826451000,
+   "numberOfAnalysts": 11,
+   "yearAgoRevenue": 135134539534850
+  },
+  "0q": {
+   "avg": 34053137835000,
+   "currency": "COP",
+   "growth": 0.1816,
+   "high": 34053137835000,
+   "low": 34053137835000,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 28819000000000
+  },
+  "0y": {
+   "avg": 135134539534850,
+   "currency": "COP",
+   "growth": 0.129,
+   "high": 146711650255000,
+   "low": 107710256400000,
+   "numberOfAnalysts": 9,
+   "yearAgoRevenue": 119694000000000
+  }
+ },
+ "ticker": "EC",
+ "url": "https://finance.yahoo.com/quote/EC"
+}

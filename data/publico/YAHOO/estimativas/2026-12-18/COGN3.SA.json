@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 1.75,
+  "high": 4.5,
+  "low": 1.2,
+  "mean": 2.99231,
+  "median": 3.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.13,
+   "currency": "BRL",
+   "growth": 0.625,
+   "high": 0.13,
+   "low": 0.13,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.08
+  },
+  "+1y": {
+   "avg": 0.46358,
+   "currency": "BRL",
+   "growth": 0.2934,
+   "high": 0.54,
+   "low": 0.39771,
+   "numberOfAnalysts": 6,
+   "yearAgoEps": 0.35841
+  },
+  "0q": {
+   "avg": 0.16376,
+   "currency": "BRL",
+   "growth": -0.0081,
+   "high": 0.16751,
+   "low": 0.16,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.1651
+  },
+  "0y": {
+   "avg": 0.35841,
+   "currency": "BRL",
+   "growth": -0.2356,
+   "high": 0.37,
+   "low": 0.35,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 0.4689
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 2103567500,
+   "currency": "BRL",
+   "growth": -0.0198,
+   "high": 2256135000,
+   "low": 1951000000,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 2146128000
+  },
+  "+1y": {
+   "avg": 8290772380,
+   "currency": "BRL",
+   "growth": 0.060599998,
+   "high": 8808000000,
+   "low": 8041000000,
+   "numberOfAnalysts": 13,
+   "yearAgoRevenue": 7816945340
+  },
+  "0q": {
+   "avg": 2221501300,
+   "currency": "BRL",
+   "growth": 0.0093,
+   "high": 2273845700,
+   "low": 2157302000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 2201066000
+  },
+  "0y": {
+   "avg": 7816945340,
+   "currency": "BRL",
+   "growth": 0.1141,
+   "high": 7979000000,
+   "low": 7685000000,
+   "numberOfAnalysts": 11,
+   "yearAgoRevenue": 7016663000
+  }
+ },
+ "ticker": "COGN3.SA",
+ "url": "https://finance.yahoo.com/quote/COGN3.SA"
+}

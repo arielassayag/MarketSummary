@@ -1,0 +1,77 @@
+{
+  "acknowledged_soft_checks": [],
+  "approval_hash": "acbb2a0032c12c829edd059a5313a6a4b8505c923f2755cb3a56887c6a6562ca",
+  "approver": "CDP — Cabra da Peste (PM autônomo)",
+  "audit_head_hash": "16f85ad7ac67aac6244e326a9d6648bb827e688bb4d9276f46c0527c733e6cc0",
+  "co_sign_reasons": [],
+  "co_signed_at": null,
+  "co_signer": null,
+  "config_hash": "2ddf7d89ac769dea9781ac51fb825fa55931bf19250fa64e2f7447aa91f34ff0",
+  "conviction": null,
+  "decided_at": "2026-12-18T14:38:20.795787Z",
+  "decision": "APPROVE",
+  "journal": {
+    "ai_vs_quant_vs_pm": "Abstenção do agente PM: carteira só-quant com as restrições vigentes.",
+    "alternatives_considered": "O que mudou na visão: Modelos atualizados com base em 2026-12-17 e barra intradiária provisória. Aquisição proposta da Endeavour pela First Majestic acrescenta risco de evento; recompra noticiada da Liberty Latin America exige conciliação. Reavaliamos squeeze e aluguel pelos indicadores atuais, sem transportar automaticamente vetos anteriores. A situação operacional da Ero Copper ainda requer confirmação primária de retomada.",
+    "bias_checklist": {},
+    "catalysts": [],
+    "horizon_weeks": 8,
+    "key_variables": [
+      "Regime: neutro",
+      "Postura: defensiva → defensiva",
+      "Escada de drawdown: normal"
+    ],
+    "mental_state": "Mente: codex",
+    "positions": [
+      {
+        "ai_vs_pm_divergence": "",
+        "invalidation_criteria": "Safras maduras e margem após perdas deixam de sustentar retorno atribuível.",
+        "issuer_id": "BR_INTER",
+        "premortem": "Perdas tardias absorvem ganhos iniciais de relacionamento.",
+        "probability_correct": null,
+        "thesis": "Monetização deve remunerar perdas e capital principal; captação subordinada não demonstra geração orgânica.",
+        "variant_perception": ""
+      },
+      {
+        "ai_vs_pm_divergence": "",
+        "invalidation_criteria": "Retenção e contribuição líquida persistentes após incentivos e funding enfraquecem a cautela.",
+        "issuer_id": "LA_MELI",
+        "premortem": "Monetização melhora antes da confirmação integral e reprecifica a posição vendida.",
+        "probability_correct": null,
+        "thesis": "Licença bancária exige implantação rentável e capital compatível.",
+        "variant_perception": ""
+      },
+      {
+        "ai_vs_pm_divergence": "",
+        "invalidation_criteria": "Encerramento definitivo da proposta e nova avaliação de risco de venda.",
+        "issuer_id": "MX_ENDEAVOUR",
+        "premortem": "Convergência ao valor de troca produz perda antes de a tese operacional se realizar.",
+        "probability_correct": null,
+        "thesis": "Aquisição proposta altera a dinâmica de preço e exige diligência própria.",
+        "variant_perception": ""
+      },
+      {
+        "ai_vs_pm_divergence": "",
+        "invalidation_criteria": "Diligência do anúncio e de sua execução elimina o impedimento específico.",
+        "issuer_id": "LA_LILA",
+        "premortem": "Recompras ou expectativa de execução provocam reprecificação assimétrica.",
+        "probability_correct": null,
+        "thesis": "Anúncio de recompra recebido exige conciliação primária antes de assumir exposição vendida.",
+        "variant_perception": ""
+      }
+    ],
+    "premortem": "BR_INTER: Perdas tardias absorvem ganhos iniciais de relacionamento. | LA_MELI: Monetização melhora antes da confirmação integral e reprecifica a posição vendida. | MX_ENDEAVOUR: Convergência ao valor de troca produz perda antes de a tese operacional se realizar. | LA_LILA: Recompras ou expectativa de execução provocam reprecificação assimétrica.",
+    "situation": "Leitura neutra, baixa convicção e postura defensiva. Drawdown em -0,98% e vol realizada em 4,24%. A revisão integral de documentos dos candidatos e posições permanece incompleta; adotamos abstenção direcional. A seleção quantitativa permanece sujeita ao mandato, aos custos e às exclusões prudenciais.",
+    "sizing_rationale": "Postura solicitada defensiva; efetiva defensiva (escada de drawdown: normal); vol-alvo 4,00% e gross máximo 2,00x (calculados por código). "
+  },
+  "mind": "codex",
+  "mode": "AUTONOMOUS",
+  "pm_decision_hash": "7394130279029123c09de95bce5353b7c792da026989a17cea2b6835c1488947",
+  "proposal_hash": "f410c86ee818da455b5b709b8f2cae0a6f0a8391bb61e04e924ebb4f500b0751",
+  "proposal_id": "CDP-2026-12-18-cdp-restricoes",
+  "rationale": "Postura defensiva; regime neutro. Leitura neutra, baixa convicção e postura defensiva. Drawdown em -0,98% e vol realizada em 4,24%. A revisão integral de documentos dos candidatos e posições permanece incompleta; adotamos abstenção direcional. A seleção quantitativa permanece sujeita ao mandato, aos custos e às exclusões prudenciais. Caminho: cdp-restricoes.",
+  "research_hash": "df7c93ebda1b5339a4a449c8a12ee589179665a8b23d0bf390825936beca2cc5",
+  "risk_gate_hash": "cd779fe3367198366b45123029a2d59d9f339b15a70d77e7c78e202ccc217346",
+  "snapshot_hash": "cc6277852f708ea9468a4fff6a6ed93329b796cb21ffc8856d8a0813a5e82898",
+  "week": "2026-12-18"
+}

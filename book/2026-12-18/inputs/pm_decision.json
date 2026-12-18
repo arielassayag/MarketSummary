@@ -1,0 +1,83 @@
+{
+  "mind": "codex",
+  "market_view": "Leitura neutra, baixa convicção e postura defensiva. Drawdown em {{fact:cdp.drawdown}} e vol realizada em {{fact:cdp.realized_vol_21d}}. A revisão integral de documentos dos candidatos e posições permanece incompleta; adotamos abstenção direcional. A seleção quantitativa permanece sujeita ao mandato, aos custos e às exclusões prudenciais.",
+  "what_changed": "Modelos atualizados com base em 2026-12-17 e barra intradiária provisória. Aquisição proposta da Endeavour pela First Majestic acrescenta risco de evento; recompra noticiada da Liberty Latin America exige conciliação. Reavaliamos squeeze e aluguel pelos indicadores atuais, sem transportar automaticamente vetos anteriores. A situação operacional da Ero Copper ainda requer confirmação primária de retomada.",
+  "evaluation_last_week": "A decisão anterior adotou abstenção e postura defensiva. A avaliação classifica as restrições prudenciais como sem inclinação; retornos residuais desses nomes não comprovam acerto direcional. Sem nova evidência documental integral, mantemos abstenção.",
+  "regime": "neutral",
+  "risk_posture": "defensiva",
+  "abstain": true,
+  "views": [],
+  "exclusions": [
+    {
+      "issuer_id": "AR_GALICIA",
+      "no_short": true,
+      "reason": "Veto prudencial: squeeze em {{fact:AR_GALICIA.squeeze_score}} e aluguel em {{fact:AR_GALICIA.borrow_fee}}; risco de recompra forçada permanece relevante."
+    },
+    {
+      "issuer_id": "BR_ITAU",
+      "no_short": true,
+      "reason": "Veto prudencial: squeeze em {{fact:BR_ITAU.squeeze_score}} e dias para cobrir em {{fact:BR_ITAU.days_to_cover}}; profundidade executável do aluguel não certificada."
+    },
+    {
+      "issuer_id": "BR_MOVIDA",
+      "no_short": true,
+      "reason": "Veto prudencial: squeeze em {{fact:BR_MOVIDA.squeeze_score}} e aluguel em {{fact:BR_MOVIDA.borrow_fee}}; combinação de concentração e volatilidade exige cautela."
+    },
+    {
+      "issuer_id": "BR_VIVARA",
+      "no_short": true,
+      "reason": "Veto prudencial: aluguel em {{fact:BR_VIVARA.borrow_fee}}; custo e renovação do empréstimo podem absorver a tese relativa."
+    },
+    {
+      "issuer_id": "MX_GENOMMA",
+      "no_short": true,
+      "reason": "Veto prudencial: aluguel em {{fact:MX_GENOMMA.borrow_fee}}; ausência de taxa observável e de confirmação de disponibilidade impede concluir viabilidade da venda."
+    },
+    {
+      "issuer_id": "MX_ENDEAVOUR",
+      "no_short": true,
+      "reason": "Veto a venda: aquisição proposta pela First Majestic em 2026-12-16 e squeeze em {{fact:MX_ENDEAVOUR.squeeze_score}}; preço passou a depender das condições da combinação."
+    },
+    {
+      "issuer_id": "MX_FIRSTMAJ",
+      "no_short": true,
+      "reason": "Veto a venda enquanto os efeitos de aquisição, diluição e integração propostos em 2026-12-16 não forem conciliados na tese. A avaliação dos ativos existentes não encerra o risco do evento."
+    },
+    {
+      "issuer_id": "LA_LILA",
+      "no_short": true,
+      "reason": "Veto prudencial a venda: notícia de nova recompra em 2026-12-18 ainda sem reconciliação primária nesta consulta; risco assimétrico de anúncio exige revisão antes de assumir a exposição."
+    },
+    {
+      "issuer_id": "BR_ERO",
+      "no_long": true,
+      "reason": "Ero Copper: situação operacional de Tucumã e autorização de retomada ainda sem reconciliação primária atual. Preservar restrição prudencial a novas compras até resolver a lacuna."
+    }
+  ],
+  "position_journal": [
+    {
+      "issuer_id": "BR_INTER",
+      "thesis": "Monetização deve remunerar perdas e capital principal; captação subordinada não demonstra geração orgânica.",
+      "invalidation_criteria": "Safras maduras e margem após perdas deixam de sustentar retorno atribuível.",
+      "premortem": "Perdas tardias absorvem ganhos iniciais de relacionamento."
+    },
+    {
+      "issuer_id": "LA_MELI",
+      "thesis": "Licença bancária exige implantação rentável e capital compatível.",
+      "invalidation_criteria": "Retenção e contribuição líquida persistentes após incentivos e funding enfraquecem a cautela.",
+      "premortem": "Monetização melhora antes da confirmação integral e reprecifica a posição vendida."
+    },
+    {
+      "issuer_id": "MX_ENDEAVOUR",
+      "thesis": "Aquisição proposta altera a dinâmica de preço e exige diligência própria.",
+      "invalidation_criteria": "Encerramento definitivo da proposta e nova avaliação de risco de venda.",
+      "premortem": "Convergência ao valor de troca produz perda antes de a tese operacional se realizar."
+    },
+    {
+      "issuer_id": "LA_LILA",
+      "thesis": "Anúncio de recompra recebido exige conciliação primária antes de assumir exposição vendida.",
+      "invalidation_criteria": "Diligência do anúncio e de sua execução elimina o impedimento específico.",
+      "premortem": "Recompras ou expectativa de execução provocam reprecificação assimétrica."
+    }
+  ]
+}

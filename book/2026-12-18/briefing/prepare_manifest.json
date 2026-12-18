@@ -1,0 +1,33 @@
+{
+  "captured_at": "2026-12-18 14:29:26.785165+00:00",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "corte_temporal": {
+      "base_preco": "2026-12-17",
+      "coleta_fim": "2026-12-18T14:24:30.815039+00:00",
+      "coleta_inicio": "2026-12-18T14:07:50.291092+00:00",
+      "conhecimento_ate": "2026-12-18T14:24:30.815039+00:00",
+      "data_modelo": "2026-12-18",
+      "metodo": "base_preco_conhecimento_explicitos"
+    },
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72"
+  },
+  "cobertura_metodo": "base_preco_conhecimento_explicitos",
+  "config_hash": "2ddf7d89ac769dea9781ac51fb825fa55931bf19250fa64e2f7447aa91f34ff0",
+  "intraday": true,
+  "intraday_sha256": "23428d5edf0b53ce7374d48e94f4fef866c60f7b3689c4f1ca810535798bfc64",
+  "live": true,
+  "n_quotes": 292,
+  "prepared_at": "2026-12-18 14:29:26.785160+00:00",
+  "previous_session": "2026-12-17",
+  "slow_failures": [],
+  "slow_hashes": {
+    "fundamentals.parquet": "bea052219fb5fb5d52db4b9d0e4254d50163ecfe31a2e39e7f588ad4d79e8a9a",
+    "lending.parquet": "fca719c12258a1c147c67af379c484f2cf5b97908462c993ac113f67a2581790",
+    "news.jsonl": "f62a1a4caedffb09cd8fc6be1c8a9ffa8e92ed168038a2c68db2cd0722e7525d",
+    "short_interest.parquet": "13aeca34bf95d78f78f75d06bb7c06ed78f2230f2f68c15513e110088d0c25e6"
+  },
+  "snapshot_hash": "cc6277852f708ea9468a4fff6a6ed93329b796cb21ffc8856d8a0813a5e82898",
+  "store_content_hash": "6923e00cf193c5a5fc9b5a1201fe32ee8102a503ea06d3e1ccfebd0f65a6fe45",
+  "week": "2026-12-18"
+}

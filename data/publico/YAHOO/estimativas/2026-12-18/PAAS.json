@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 33.78,
+  "high": 80.0,
+  "low": 36.0,
+  "mean": 53.88571,
+  "median": 53.0
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.54667,
+   "currency": "USD",
+   "growth": -0.4985,
+   "high": 0.75,
+   "low": 0.41,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 1.09
+  },
+  "+1y": {
+   "avg": 3.31,
+   "currency": "USD",
+   "growth": 0.0844,
+   "high": 6.45,
+   "low": 2.02,
+   "numberOfAnalysts": 9,
+   "yearAgoEps": 3.0525
+  },
+  "0q": {
+   "avg": 0.55182,
+   "currency": "USD",
+   "growth": -0.5029,
+   "high": 0.8491,
+   "low": 0.36,
+   "numberOfAnalysts": 5,
+   "yearAgoEps": 1.11
+  },
+  "0y": {
+   "avg": 3.0525,
+   "currency": "USD",
+   "growth": 0.2018,
+   "high": 3.36,
+   "low": 2.81,
+   "numberOfAnalysts": 8,
+   "yearAgoEps": 2.54
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 0,
+   "currency": "USD",
+   "growth": null,
+   "high": 0,
+   "low": 0,
+   "numberOfAnalysts": 0,
+   "yearAgoRevenue": null
+  },
+  "+1y": {
+   "avg": 4489451200,
+   "currency": "USD",
+   "growth": 0.0552,
+   "high": 6406000000,
+   "low": 3815707210,
+   "numberOfAnalysts": 6,
+   "yearAgoRevenue": 4254717550.0
+  },
+  "0q": {
+   "avg": 919587740,
+   "currency": "USD",
+   "growth": -0.22,
+   "high": 919587740,
+   "low": 919587740,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 1179000000.0
+  },
+  "0y": {
+   "avg": 4254717550,
+   "currency": "USD",
+   "growth": 0.1757,
+   "high": 4381000000,
+   "low": 4166000000,
+   "numberOfAnalysts": 5,
+   "yearAgoRevenue": 3619000000.0
+  }
+ },
+ "ticker": "PAAS",
+ "url": "https://finance.yahoo.com/quote/PAAS"
+}

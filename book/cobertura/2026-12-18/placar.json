@@ -1,0 +1,311 @@
+{
+ "as_of": "2026-12-18",
+ "distribuicao_ratings": {
+  "Compra": 37,
+  "Em revisão": 32,
+  "Neutro": 124,
+  "Sem preço-alvo": 4,
+  "Venda": 36
+ },
+ "em_maturacao": true,
+ "erro_abs_mediano": null,
+ "exibir_ranking": false,
+ "exibir_taxas": false,
+ "ic_resumo": {
+  "dp": 0.0633374,
+  "icir_anual": 0.137805,
+  "media": 0.00121038,
+  "p_ic_positivo": 0.527466,
+  "semanas": 13,
+  "t_newey_west": 0.0717158
+ },
+ "ic_semanal": [
+  {
+   "ate": "2026-10-09",
+   "data": "2026-10-07",
+   "ic": 0.0772133,
+   "n": 199
+  },
+  {
+   "ate": "2026-10-14",
+   "data": "2026-10-09",
+   "ic": -0.00900226,
+   "n": 193
+  },
+  {
+   "ate": "2026-10-16",
+   "data": "2026-10-14",
+   "ic": 0.0465253,
+   "n": 192
+  },
+  {
+   "ate": "2026-10-23",
+   "data": "2026-10-16",
+   "ic": 0.0566556,
+   "n": 190
+  },
+  {
+   "ate": "2026-10-28",
+   "data": "2026-10-23",
+   "ic": -0.0298332,
+   "n": 194
+  },
+  {
+   "ate": "2026-11-02",
+   "data": "2026-10-28",
+   "ic": -0.0723563,
+   "n": 190
+  },
+  {
+   "ate": "2026-11-06",
+   "data": "2026-11-02",
+   "ic": -0.0444907,
+   "n": 192
+  },
+  {
+   "ate": "2026-11-12",
+   "data": "2026-11-06",
+   "ic": -0.0347216,
+   "n": 189
+  },
+  {
+   "ate": "2026-11-20",
+   "data": "2026-11-12",
+   "ic": -0.0155153,
+   "n": 196
+  },
+  {
+   "ate": "2026-11-27",
+   "data": "2026-11-20",
+   "ic": -0.0650989,
+   "n": 196
+  },
+  {
+   "ate": "2026-12-04",
+   "data": "2026-11-27",
+   "ic": -0.0770283,
+   "n": 195
+  },
+  {
+   "ate": "2026-12-15",
+   "data": "2026-12-04",
+   "ic": 0.0816102,
+   "n": 198
+  },
+  {
+   "ate": "2026-12-18",
+   "data": "2026-12-15",
+   "ic": 0.101777,
+   "n": 197
+  }
+ ],
+ "metodo": "amostragem semanal dos preços de referência registrados no livro, reescalados por desdobramentos; IC entre snapshots completos consecutivos contra o retorno total em dólar menos a média do grupo país × setor",
+ "n_previsoes": 2842,
+ "n_vencidas": 0,
+ "obsoletos": 0,
+ "primeiro_vencimento": "2027-10-07",
+ "referencias_literatura": {
+  "erro_abs": [
+   0.36,
+   0.45
+  ],
+  "tpmet12": [
+   0.24,
+   0.38
+  ],
+  "tpmetany": [
+   0.45,
+   0.64
+  ]
+ },
+ "tempo_ate_alvo_km": [
+  {
+   "dias": 1.0,
+   "sobrevivencia": 0.999243
+  },
+  {
+   "dias": 2.0,
+   "sobrevivencia": 0.994322
+  },
+  {
+   "dias": 3.0,
+   "sobrevivencia": 0.993187
+  },
+  {
+   "dias": 4.0,
+   "sobrevivencia": 0.991141
+  },
+  {
+   "dias": 5.0,
+   "sobrevivencia": 0.97437
+  },
+  {
+   "dias": 6.0,
+   "sobrevivencia": 0.971507
+  },
+  {
+   "dias": 7.0,
+   "sobrevivencia": 0.960462
+  },
+  {
+   "dias": 8.0,
+   "sobrevivencia": 0.956372
+  },
+  {
+   "dias": 9.0,
+   "sobrevivencia": 0.953917
+  },
+  {
+   "dias": 10.0,
+   "sobrevivencia": 0.950236
+  },
+  {
+   "dias": 11.0,
+   "sobrevivencia": 0.947781
+  },
+  {
+   "dias": 12.0,
+   "sobrevivencia": 0.93796
+  },
+  {
+   "dias": 13.0,
+   "sobrevivencia": 0.937551
+  },
+  {
+   "dias": 14.0,
+   "sobrevivencia": 0.918726
+  },
+  {
+   "dias": 15.0,
+   "sobrevivencia": 0.916489
+  },
+  {
+   "dias": 16.0,
+   "sobrevivencia": 0.9147
+  },
+  {
+   "dias": 17.0,
+   "sobrevivencia": 0.912461
+  },
+  {
+   "dias": 18.0,
+   "sobrevivencia": 0.906186
+  },
+  {
+   "dias": 19.0,
+   "sobrevivencia": 0.89408
+  },
+  {
+   "dias": 20.0,
+   "sobrevivencia": 0.893632
+  },
+  {
+   "dias": 21.0,
+   "sobrevivencia": 0.876593
+  },
+  {
+   "dias": 22.0,
+   "sobrevivencia": 0.875108
+  },
+  {
+   "dias": 23.0,
+   "sobrevivencia": 0.873128
+  },
+  {
+   "dias": 24.0,
+   "sobrevivencia": 0.871145
+  },
+  {
+   "dias": 25.0,
+   "sobrevivencia": 0.86668
+  },
+  {
+   "dias": 26.0,
+   "sobrevivencia": 0.864198
+  },
+  {
+   "dias": 28.0,
+   "sobrevivencia": 0.861716
+  },
+  {
+   "dias": 30.0,
+   "sobrevivencia": 0.858389
+  },
+  {
+   "dias": 32.0,
+   "sobrevivencia": 0.85728
+  },
+  {
+   "dias": 33.0,
+   "sobrevivencia": 0.856723
+  },
+  {
+   "dias": 35.0,
+   "sobrevivencia": 0.854495
+  },
+  {
+   "dias": 36.0,
+   "sobrevivencia": 0.853927
+  },
+  {
+   "dias": 37.0,
+   "sobrevivencia": 0.850069
+  },
+  {
+   "dias": 39.0,
+   "sobrevivencia": 0.847497
+  },
+  {
+   "dias": 41.0,
+   "sobrevivencia": 0.84621
+  },
+  {
+   "dias": 42.0,
+   "sobrevivencia": 0.842992
+  },
+  {
+   "dias": 43.0,
+   "sobrevivencia": 0.840788
+  },
+  {
+   "dias": 44.0,
+   "sobrevivencia": 0.836374
+  },
+  {
+   "dias": 48.0,
+   "sobrevivencia": 0.833713
+  },
+  {
+   "dias": 49.0,
+   "sobrevivencia": 0.83105
+  },
+  {
+   "dias": 51.0,
+   "sobrevivencia": 0.829274
+  },
+  {
+   "dias": 55.0,
+   "sobrevivencia": 0.82817
+  },
+  {
+   "dias": 56.0,
+   "sobrevivencia": 0.827065
+  },
+  {
+   "dias": 69.0,
+   "sobrevivencia": 0.824174
+  }
+ ],
+ "tpmet12": {
+  "ic90": null,
+  "k": 0,
+  "n": 0,
+  "taxa": null
+ },
+ "tpmetany": {
+  "ic90": null,
+  "k": 0,
+  "n": 0,
+  "taxa": null
+ }
+}

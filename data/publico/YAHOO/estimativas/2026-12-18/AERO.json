@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 17.54,
+  "high": 30.0,
+  "low": 19.0,
+  "mean": 25.6,
+  "median": 26.4
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.04967,
+   "currency": "USD",
+   "growth": -0.2904,
+   "high": 0.3,
+   "low": -0.19098,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": 0.07
+  },
+  "+1y": {
+   "avg": 1.32556,
+   "currency": "USD",
+   "growth": 2.152,
+   "high": 1.62106,
+   "low": 1.1,
+   "numberOfAnalysts": 6,
+   "yearAgoEps": 0.42055
+  },
+  "0q": {
+   "avg": 0.26428,
+   "currency": "USD",
+   "growth": -0.8218,
+   "high": 0.29857,
+   "low": 0.23,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 1.483
+  },
+  "0y": {
+   "avg": 0.42055,
+   "currency": "USD",
+   "growth": -0.85,
+   "high": 1.09,
+   "low": 0.15477,
+   "numberOfAnalysts": 4,
+   "yearAgoEps": 2.80299
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 28969227000,
+   "currency": "MXN",
+   "growth": 0.2465,
+   "high": 30215448000,
+   "low": 28083206000,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 23240388240
+  },
+  "+1y": {
+   "avg": 123177362000,
+   "currency": "MXN",
+   "growth": 0.0507,
+   "high": 131727583000,
+   "low": 114436107000,
+   "numberOfAnalysts": 10,
+   "yearAgoRevenue": 117231318870
+  },
+  "0q": {
+   "avg": 32067647250,
+   "currency": "MXN",
+   "growth": 0.2985,
+   "high": 33323920000,
+   "low": 30590965000,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 24696212000
+  },
+  "0y": {
+   "avg": 117231318870,
+   "currency": "MXN",
+   "growth": 0.2733,
+   "high": 121689761000,
+   "low": 111506618000,
+   "numberOfAnalysts": 10,
+   "yearAgoRevenue": 92069814000
+  }
+ },
+ "ticker": "AERO",
+ "url": "https://finance.yahoo.com/quote/AERO"
+}

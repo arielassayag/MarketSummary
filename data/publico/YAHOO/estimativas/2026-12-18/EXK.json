@@ -1,0 +1,89 @@
+{
+ "analyst_price_targets": {
+  "current": 8.26,
+  "high": 16.75,
+  "low": 11.0,
+  "mean": 13.875,
+  "median": 13.875
+ },
+ "earnings_estimate": {
+  "+1q": {
+   "avg": 0.27,
+   "currency": "USD",
+   "growth": 0.2857,
+   "high": 0.27,
+   "low": 0.27,
+   "numberOfAnalysts": 1,
+   "yearAgoEps": 0.21
+  },
+  "+1y": {
+   "avg": 0.65,
+   "currency": "USD",
+   "growth": 0.23809999,
+   "high": 0.84,
+   "low": 0.46,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": 0.525
+  },
+  "0q": {
+   "avg": 0.135,
+   "currency": "USD",
+   "growth": 2.6875,
+   "high": 0.17,
+   "low": 0.1,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": -0.08
+  },
+  "0y": {
+   "avg": 0.525,
+   "currency": "USD",
+   "growth": 27.25,
+   "high": 0.53,
+   "low": 0.52,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": -0.02
+  }
+ },
+ "fonte": "YAHOO",
+ "parte": "estimativas",
+ "revenue_estimate": {
+  "+1q": {
+   "avg": 292463180,
+   "currency": "CAD",
+   "growth": 0.0238,
+   "high": 292463180,
+   "low": 292463180,
+   "numberOfAnalysts": 1,
+   "yearAgoRevenue": 285655440
+  },
+  "+1y": {
+   "avg": 1130075700,
+   "currency": "CAD",
+   "growth": 0.0041,
+   "high": 1217975000,
+   "low": 973621430,
+   "numberOfAnalysts": 3,
+   "yearAgoRevenue": 1125423350
+  },
+  "0q": {
+   "avg": 271647710,
+   "currency": "CAD",
+   "growth": 0.1504,
+   "high": 291791430,
+   "low": 251503990,
+   "numberOfAnalysts": 2,
+   "yearAgoRevenue": 236132330
+  },
+  "0y": {
+   "avg": 1125423350,
+   "currency": "CAD",
+   "growth": 0.9007,
+   "high": 1169550130,
+   "low": 1087899000,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 592109350
+  }
+ },
+ "ticker": "EXK",
+ "url": "https://finance.yahoo.com/quote/EXK"
+}

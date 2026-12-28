@@ -1,0 +1,16 @@
+{
+  "mind": "codex",
+  "headline": "CDP registra {{fact:day.ret}}; comprado compensa perdas do vendido",
+  "paragraphs": [
+    "A carteira simulada encerrou 21/12/2026 com retorno de {{fact:day.ret}} e P&L de {{fact:day.pnl_usd}}, levando o PL a {{fact:nav}}. No mês, o resultado ficou em {{fact:mtd.ret}} e, desde o início do mandato, em {{fact:itd.ret}}. DADOS SIMULADOS, com preços reais e execução hipotética.",
+    "O lado comprado contribuiu {{fact:attr.long}} e o vendido {{fact:attr.short}}. Na decomposição das ações, a parcela específica respondeu por {{fact:attr.specific}} e a fatorial por {{fact:attr.factor}}, esta estimada. O financiamento contribuiu {{fact:attr.financing}} e o aluguel {{fact:attr.borrow}}. Brasil respondeu por {{fact:attr.country.BR}} e México por {{fact:attr.country.MX}}, na atribuição em dólar.",
+    "Entre as posições compradas, {{fact:top.contrib.1.name}} contribuiu {{fact:top.contrib.1.contrib}}, {{fact:top.contrib.2.name}} contribuiu {{fact:top.contrib.2.contrib}} e {{fact:top.contrib.3.name}} contribuiu {{fact:top.contrib.3.contrib}}. Entre as vendidas, {{fact:top.detract.1.name}} contribuiu {{fact:top.detract.1.contrib}}, {{fact:top.detract.2.name}} contribuiu {{fact:top.detract.2.contrib}} e {{fact:top.detract.3.name}} contribuiu {{fact:top.detract.3.contrib}}. A atribuição mede o efeito das exposições e não estabelece causalidade econômica individual.",
+    "A sessão ocorreu em ambiente de liquidez reduzida na semana de Natal, com recuperação das bolsas brasileiras e americanas, conforme a cobertura pública do Money Times de 21/12/2026. Como referência em dólar, o ETF latino-americano ILF variou {{fact:mkt.ILF.ret_1d}} e o ETF de emergentes EEM {{fact:mkt.EEM.ret_1d}}. Esse contexto não permite atribuir os resultados dos emissores a notícias específicas.",
+    "A vol ex-ante encerrou em {{fact:risk.ex_ante_vol}}, na banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}}. A exposição bruta ficou em {{fact:risk.gross}} e a líquida em {{fact:risk.net}}. O VaR diário foi de {{fact:risk.var_1d}} e o drawdown de {{fact:dd.current}}. Direcional permanece vendida e apresentou risco de squeeze alto, exigindo reavaliação na gestão de risco. As lacunas do Merval e as revisões históricas de preços não aplicadas limitam comparações retrospectivas."
+  ],
+  "risk_flags": [
+    "Direcional vendida com risco de squeeze alto; shorts nessa condição: {{fact:risk.squeeze_high_shorts}}.",
+    "Atribuição fatorial estimada; Merval sem barra de referência e câmbio sem fixing oficial.",
+    "Fundamentos sem reconstrução histórica, dados de aluguel defasados e revisões retrospectivas não aplicadas; ver alertas integrais."
+  ]
+}

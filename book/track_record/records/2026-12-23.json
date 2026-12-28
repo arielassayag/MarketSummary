@@ -1,0 +1,2633 @@
+{
+  "alerts": [
+    "Retornos fatoriais do dia estimados por regressão cross-section com as exposições da sessão anterior. Macro observado descontado antes da regressão estrutural.",
+    "Exposição líquida +1,42% fora do limite ±1,00% (net neutral).",
+    "Short DIRR3.SA (BR_DIRECIONAL) com risco de squeeze HIGH (era MEDIUM na decisão): reavaliar/reduzir.",
+    "Limitação de dados: Viés de sobrevivência: o universo foi definido na data de criação (não é point-in-time); emissores deslistados antes dessa data não aparecem no histórico.",
+    "Limitação de dados: Fundamentos (Yahoo Ticker.info) são retrato atual, NÃO point-in-time; múltiplos podem misturar moedas/classes — ver coluna fundamentals_quality.",
+    "Limitação de dados: Adj Close do Yahoo é ajustado retroativamente por proventos/desdobramentos e muda a cada novo evento; o hash é por snapshot.",
+    "Limitação de dados: Câmbio do Yahoo (=X) usa barras diárias carimbadas em Europe/London, normalizadas para a data do pregão; não é fixing oficial (PTAX/FIX/TRM).",
+    "Limitação de dados: Short interest de ADRs refere-se ao float do ADS (não ao float total da companhia) e é publicado pela FINRA com defasagem (liquidação + 7 dias úteis).",
+    "Limitação de dados: Saldo de aluguel B3 (BTC) inclui arbitragem/ETF/hedge (limite superior do short); taxas sem contratos no dia são a última taxa calculada (rate_stale).",
+    "Limitação de dados: Notícias (Google News RSS) são conteúdo NÃO confiável: usadas apenas como dado citado.",
+    "Limitação de dados: Notícias indisponíveis para 10 emissores.",
+    "Limitação de dados: Volume zero com preço válido tratado como AUSENTE (NaN + volume_suspeito): 4547 observações em 108 linhas; maiores: EISA.SN (635), AMXB.MX (625), SGML (362), PCAR3.SA (252), GRUPOSURA.CL (186), GRUPOARGOS.CL (165), CIBEST.CL (159), ERO (156).",
+    "Limitação de dados: Retornos diários > 35% em módulo (revisar eventos corporativos): BBAR (2), BMA (2), BMA.BA (1), CAAP (2), CEPU (2), CIBEST.CL (2), COLBUN.SN (1), CRESY (1), DLO (1), GGAL (2), GGAL.BA (1), GRUPOARGOS.CL (1), GRUPOSURA.CL (1), GTE (3), HAPV3.SA (1), IRS (1), JBSS32.SA (1), LOMA (1), LTM.SN (15), NAT…",
+    "Limitação de dados: QA paridade ADR: SID vs CSNA3.SA desvio mediano -3.7% (último -1.8%; referência +0.0%; tolerância 3%).",
+    "Limitação de dados: Argentina: CCL implícito nas paridades ADR ≈ +5.9% vs câmbio oficial (ARS=X); preços locais em ARS embutem o CCL.",
+    "Limitação de dados: Revisões de fechamento do Yahoo em datas anteriores NÃO aplicadas (182): ANDINA-B.SN@2026-12-14 (1.0460), BCI.SN@2026-12-14 (1.0203), BSANTANDER.SN@2026-12-14 (1.0121), CENCOMALLS.SN@2026-12-14 (1.0023), CENCOSUD.SN@2026-12-14 (1.0226), CHILE.SN@2026-12-14 (1.0079), CMPC.SN@2026-12-14 (1.0058), COL…",
+    "Limitação de dados: Revisões de volume em datas anteriores NÃO aplicadas: 681.",
+    "Limitação de dados: Benchmarks sem barra no pregão: ^MERV.",
+    "Limitação de dados: QA paridade ADR: BAK vs BRKM5.SA desvio -7.7% no pregão (mediana +0.7%; tolerância 3%).",
+    "Limitação de dados: QA paridade ADR: SID vs CSNA3.SA desvio +2.9% no pregão (mediana -3.6%; tolerância 3%).",
+    "Limitação de dados: EMBJ em 17/11/2026: predecessor selado reconciliado com Nasdaq e eventos Yahoo consultados retrospectivamente."
+  ],
+  "approval_hash": "acbb2a0032c12c829edd059a5313a6a4b8505c923f2755cb3a56887c6a6562ca",
+  "attribution": [
+    {
+      "contribution": 0.002002860323912087,
+      "group": "component",
+      "name": "equity",
+      "pnl_usd": 2006.2120359217029
+    },
+    {
+      "contribution": 8.192997509094157e-05,
+      "group": "component",
+      "name": "factor",
+      "pnl_usd": 82.06708184680534
+    },
+    {
+      "contribution": 0.001920930348821145,
+      "group": "component",
+      "name": "specific",
+      "pnl_usd": 1924.1449540748974
+    },
+    {
+      "contribution": 0.00012027777565850151,
+      "group": "component",
+      "name": "financing",
+      "pnl_usd": 120.47905602755745
+    },
+    {
+      "contribution": -5.261868341757524e-06,
+      "group": "component",
+      "name": "borrow",
+      "pnl_usd": -5.270673882065816
+    },
+    {
+      "contribution": 0.0,
+      "group": "component",
+      "name": "costs",
+      "pnl_usd": 0.0
+    },
+    {
+      "contribution": 3.405046434853722e-05,
+      "group": "factor_group",
+      "name": "market",
+      "pnl_usd": 34.107446529934215
+    },
+    {
+      "contribution": -7.202807730799603e-06,
+      "group": "factor_group",
+      "name": "country",
+      "pnl_usd": -7.214861360743763
+    },
+    {
+      "contribution": 0.0002853306379550087,
+      "group": "factor_group",
+      "name": "sector",
+      "pnl_usd": 285.80812812969907
+    },
+    {
+      "contribution": -6.435512065622845e-06,
+      "group": "factor_group",
+      "name": "style",
+      "pnl_usd": -6.44628165490516
+    },
+    {
+      "contribution": -0.00022381280741618184,
+      "group": "factor_group",
+      "name": "macro",
+      "pnl_usd": -224.18734979717897
+    },
+    {
+      "contribution": -1.5236345370802174e-05,
+      "group": "factor",
+      "name": "beta",
+      "pnl_usd": -15.261842826192487
+    },
+    {
+      "contribution": 1.31928693678395e-05,
+      "group": "factor",
+      "name": "country:AR",
+      "pnl_usd": 13.214947142396994
+    },
+    {
+      "contribution": 1.1386534007721202e-05,
+      "group": "factor",
+      "name": "country:BR",
+      "pnl_usd": 11.4055889474621
+    },
+    {
+      "contribution": -7.447402295842876e-05,
+      "group": "factor",
+      "name": "country:CL",
+      "pnl_usd": -74.59865245663892
+    },
+    {
+      "contribution": 0.0,
+      "group": "factor",
+      "name": "country:CO",
+      "pnl_usd": 0.0
+    },
+    {
+      "contribution": 3.551301385800242e-05,
+      "group": "factor",
+      "name": "country:LATAM",
+      "pnl_usd": 35.57244356142429
+    },
+    {
+      "contribution": 3.189502185709501e-06,
+      "group": "factor",
+      "name": "country:MX",
+      "pnl_usd": 3.194839698591906
+    },
+    {
+      "contribution": 3.9892958083565375e-06,
+      "group": "factor",
+      "name": "country:PE",
+      "pnl_usd": 3.99597174601986
+    },
+    {
+      "contribution": -2.6624993810681994e-05,
+      "group": "factor",
+      "name": "fx_sens",
+      "pnl_usd": -26.669549744236516
+    },
+    {
+      "contribution": 7.255967142190445e-05,
+      "group": "factor",
+      "name": "liquidity",
+      "pnl_usd": 72.68109732425772
+    },
+    {
+      "contribution": -0.00023763311546383902,
+      "group": "factor",
+      "name": "macro:BZ=F",
+      "pnl_usd": -238.03078561460964
+    },
+    {
+      "contribution": 3.7913165121167886e-05,
+      "group": "factor",
+      "name": "macro:DX-Y.NYB",
+      "pnl_usd": 37.976611388160165
+    },
+    {
+      "contribution": -3.5551684953348176e-05,
+      "group": "factor",
+      "name": "macro:GC=F",
+      "pnl_usd": -35.61117937140499
+    },
+    {
+      "contribution": 1.1458827879837485e-05,
+      "group": "factor",
+      "name": "macro:HG=F",
+      "pnl_usd": 11.478003800675518
+    },
+    {
+      "contribution": 3.405046434853722e-05,
+      "group": "factor",
+      "name": "market",
+      "pnl_usd": 34.107446529934215
+    },
+    {
+      "contribution": 1.9898799701331172e-05,
+      "group": "factor",
+      "name": "momentum",
+      "pnl_usd": 19.93209960005083
+    },
+    {
+      "contribution": -3.6075926708279575e-05,
+      "group": "factor",
+      "name": "resvol",
+      "pnl_usd": -36.136298425349686
+    },
+    {
+      "contribution": 2.2178650215236518e-05,
+      "group": "factor",
+      "name": "sector:Communication Services",
+      "pnl_usd": 22.21576535871207
+    },
+    {
+      "contribution": -1.7828115858157963e-05,
+      "group": "factor",
+      "name": "sector:Consumer Discretionary",
+      "pnl_usd": -17.857950544739552
+    },
+    {
+      "contribution": -2.7368408977619196e-05,
+      "group": "factor",
+      "name": "sector:Consumer Staples",
+      "pnl_usd": -27.41420898871293
+    },
+    {
+      "contribution": 7.289137286295932e-05,
+      "group": "factor",
+      "name": "sector:Energy",
+      "pnl_usd": 73.0133538552958
+    },
+    {
+      "contribution": -2.2860543695409916e-05,
+      "group": "factor",
+      "name": "sector:Financials",
+      "pnl_usd": -22.898799962177733
+    },
+    {
+      "contribution": 7.489038564789283e-06,
+      "group": "factor",
+      "name": "sector:Health Care",
+      "pnl_usd": 7.501571191352603
+    },
+    {
+      "contribution": 0.00013552178281845315,
+      "group": "factor",
+      "name": "sector:Industrials",
+      "pnl_usd": 135.7485734646176
+    },
+    {
+      "contribution": -4.682188484963387e-06,
+      "group": "factor",
+      "name": "sector:Information Technology",
+      "pnl_usd": -4.6900239526637435
+    },
+    {
+      "contribution": -9.900618929440097e-06,
+      "group": "factor",
+      "name": "sector:Materials",
+      "pnl_usd": -9.917187245748655
+    },
+    {
+      "contribution": 9.24425361810412e-05,
+      "group": "factor",
+      "name": "sector:Real Estate",
+      "pnl_usd": 92.59723531558302
+    },
+    {
+      "contribution": 3.744713325811976e-05,
+      "group": "factor",
+      "name": "sector:Utilities",
+      "pnl_usd": 37.50979963818054
+    },
+    {
+      "contribution": -3.885560059089826e-05,
+      "group": "factor",
+      "name": "size",
+      "pnl_usd": -38.92062398847947
+    },
+    {
+      "contribution": 1.7898883291803527e-05,
+      "group": "factor",
+      "name": "value",
+      "pnl_usd": 17.928836405044432
+    },
+    {
+      "contribution": -1.490539809310968e-05,
+      "group": "issuer",
+      "name": "AR_ADECOAGRO",
+      "pnl_usd": -14.930341720581017
+    },
+    {
+      "contribution": 6.846554174285303e-05,
+      "group": "issuer",
+      "name": "AR_CEPU",
+      "pnl_usd": 68.58011627197254
+    },
+    {
+      "contribution": 3.9134339245245416e-05,
+      "group": "issuer",
+      "name": "AR_GLOBANT",
+      "pnl_usd": 39.19982910156274
+    },
+    {
+      "contribution": 9.847511150534109e-05,
+      "group": "issuer",
+      "name": "AR_IRSA",
+      "pnl_usd": 98.63990592956536
+    },
+    {
+      "contribution": -5.928073926588705e-05,
+      "group": "issuer",
+      "name": "AR_LAR",
+      "pnl_usd": -59.37994337081849
+    },
+    {
+      "contribution": 0.00017176261812589875,
+      "group": "issuer",
+      "name": "AR_MACRO",
+      "pnl_usd": 172.05005645752
+    },
+    {
+      "contribution": 2.389990003906045e-05,
+      "group": "issuer",
+      "name": "AR_PAMPA",
+      "pnl_usd": 23.93989562988282
+    },
+    {
+      "contribution": 0.0002983911602729892,
+      "group": "issuer",
+      "name": "AR_TEO",
+      "pnl_usd": 298.89050674438806
+    },
+    {
+      "contribution": 4.684171330658527e-05,
+      "group": "issuer",
+      "name": "AR_TGS",
+      "pnl_usd": 46.920101165771584
+    },
+    {
+      "contribution": -0.00015514046367277138,
+      "group": "issuer",
+      "name": "AR_YPF",
+      "pnl_usd": -155.40008544921847
+    },
+    {
+      "contribution": 0.00032644115491788864,
+      "group": "issuer",
+      "name": "BR_ALPARGATAS",
+      "pnl_usd": 326.9874420085601
+    },
+    {
+      "contribution": -0.00018847490823303573,
+      "group": "issuer",
+      "name": "BR_ALUPAR",
+      "pnl_usd": -188.79031395848446
+    },
+    {
+      "contribution": 9.267257473599922e-06,
+      "group": "issuer",
+      "name": "BR_AMBEV",
+      "pnl_usd": 9.282765883147823
+    },
+    {
+      "contribution": -0.00011201226631302328,
+      "group": "issuer",
+      "name": "BR_AURA",
+      "pnl_usd": -112.19971466064064
+    },
+    {
+      "contribution": 8.319063269695479e-05,
+      "group": "issuer",
+      "name": "BR_AUREN",
+      "pnl_usd": 83.32984911627719
+    },
+    {
+      "contribution": 0.00015307612599940837,
+      "group": "issuer",
+      "name": "BR_AXIA",
+      "pnl_usd": 153.33229318379574
+    },
+    {
+      "contribution": -0.00025495849469090365,
+      "group": "issuer",
+      "name": "BR_BANRISUL",
+      "pnl_usd": -255.38515821726477
+    },
+    {
+      "contribution": 8.811294989352462e-05,
+      "group": "issuer",
+      "name": "BR_BB",
+      "pnl_usd": 88.26040362698517
+    },
+    {
+      "contribution": 0.00011526138827789655,
+      "group": "issuer",
+      "name": "BR_BBSEG",
+      "pnl_usd": 115.45427390987186
+    },
+    {
+      "contribution": -6.673419939648287e-05,
+      "group": "issuer",
+      "name": "BR_BRADESCO",
+      "pnl_usd": -66.84587658879572
+    },
+    {
+      "contribution": -7.87778291083117e-05,
+      "group": "issuer",
+      "name": "BR_BRADESPAR",
+      "pnl_usd": -78.90966086550488
+    },
+    {
+      "contribution": -2.0636730370748754e-05,
+      "group": "issuer",
+      "name": "BR_BRADSAUDE",
+      "pnl_usd": -20.671265168905695
+    },
+    {
+      "contribution": 0.000270529760354823,
+      "group": "issuer",
+      "name": "BR_BRAVA",
+      "pnl_usd": 270.98248181318644
+    },
+    {
+      "contribution": -8.759465923208334e-05,
+      "group": "issuer",
+      "name": "BR_BTG",
+      "pnl_usd": -87.74124562546345
+    },
+    {
+      "contribution": 2.7981399076544355e-05,
+      "group": "issuer",
+      "name": "BR_CEMIG",
+      "pnl_usd": 28.028224903693165
+    },
+    {
+      "contribution": -4.550777460606706e-05,
+      "group": "issuer",
+      "name": "BR_COMPASS",
+      "pnl_usd": -45.58393016861779
+    },
+    {
+      "contribution": 0.00015978054686099046,
+      "group": "issuer",
+      "name": "BR_COSAN",
+      "pnl_usd": 160.04793364349507
+    },
+    {
+      "contribution": 4.504278152019167e-05,
+      "group": "issuer",
+      "name": "BR_CURY",
+      "pnl_usd": 45.11815893416573
+    },
+    {
+      "contribution": 7.550757416460251e-05,
+      "group": "issuer",
+      "name": "BR_CXSEG",
+      "pnl_usd": 75.63393327218628
+    },
+    {
+      "contribution": -5.2866281502619756e-05,
+      "group": "issuer",
+      "name": "BR_DIRECIONAL",
+      "pnl_usd": -52.95475125185817
+    },
+    {
+      "contribution": -0.00039944675565984315,
+      "group": "issuer",
+      "name": "BR_EMBRAER",
+      "pnl_usd": -400.11521489894386
+    },
+    {
+      "contribution": -1.782948788121068e-05,
+      "group": "issuer",
+      "name": "BR_ENERGISA",
+      "pnl_usd": -17.859324863821644
+    },
+    {
+      "contribution": 2.7855516036855235e-05,
+      "group": "issuer",
+      "name": "BR_ENEVA",
+      "pnl_usd": 27.90213120343481
+    },
+    {
+      "contribution": 1.0979828932665952e-05,
+      "group": "issuer",
+      "name": "BR_EQUATORIAL",
+      "pnl_usd": 10.998203266641106
+    },
+    {
+      "contribution": 0.00010281996294927219,
+      "group": "issuer",
+      "name": "BR_FLEURY",
+      "pnl_usd": 102.99202832024736
+    },
+    {
+      "contribution": 2.9790118890099498e-05,
+      "group": "issuer",
+      "name": "BR_GERDAU",
+      "pnl_usd": 29.839971542358747
+    },
+    {
+      "contribution": -0.00011997862873891733,
+      "group": "issuer",
+      "name": "BR_HYPERA",
+      "pnl_usd": -120.17940849676685
+    },
+    {
+      "contribution": 3.1188522198844374e-05,
+      "group": "issuer",
+      "name": "BR_INTER",
+      "pnl_usd": 31.240715026855398
+    },
+    {
+      "contribution": -4.893049316004781e-05,
+      "group": "issuer",
+      "name": "BR_ISAENERGIA",
+      "pnl_usd": -49.01237651437011
+    },
+    {
+      "contribution": 0.00022570267829139995,
+      "group": "issuer",
+      "name": "BR_ITAU",
+      "pnl_usd": 226.08038330078082
+    },
+    {
+      "contribution": 0.00016121041638335405,
+      "group": "issuer",
+      "name": "BR_JBS",
+      "pnl_usd": 161.48019599914468
+    },
+    {
+      "contribution": -0.00035526688507917556,
+      "group": "issuer",
+      "name": "BR_MAGALU",
+      "pnl_usd": -355.86141095355754
+    },
+    {
+      "contribution": 3.3688954626404185e-05,
+      "group": "issuer",
+      "name": "BR_MARCOPOLO",
+      "pnl_usd": 33.74533183477195
+    },
+    {
+      "contribution": -0.00010955916615832859,
+      "group": "issuer",
+      "name": "BR_MOTIVA",
+      "pnl_usd": -109.7425093343815
+    },
+    {
+      "contribution": 1.5615166689871787e-05,
+      "group": "issuer",
+      "name": "BR_MOURADUBEUX",
+      "pnl_usd": 15.641298088602765
+    },
+    {
+      "contribution": 0.00016178868392684685,
+      "group": "issuer",
+      "name": "BR_MOVIDA",
+      "pnl_usd": 162.0594312517918
+    },
+    {
+      "contribution": 7.844968513263915e-05,
+      "group": "issuer",
+      "name": "BR_MULTIPLAN",
+      "pnl_usd": 78.58096775313466
+    },
+    {
+      "contribution": -0.00010158989605417294,
+      "group": "issuer",
+      "name": "BR_NU",
+      "pnl_usd": -101.7599029541026
+    },
+    {
+      "contribution": 0.00014834122116661518,
+      "group": "issuer",
+      "name": "BR_PAGS",
+      "pnl_usd": 148.58946466446136
+    },
+    {
+      "contribution": -0.000137968324371104,
+      "group": "issuer",
+      "name": "BR_PATRIA",
+      "pnl_usd": -138.19920921325715
+    },
+    {
+      "contribution": 0.0001531604235004812,
+      "group": "issuer",
+      "name": "BR_PETROBRAS",
+      "pnl_usd": 153.4167317535908
+    },
+    {
+      "contribution": -0.0003811112536987352,
+      "group": "issuer",
+      "name": "BR_PICPAY",
+      "pnl_usd": -381.7490291595456
+    },
+    {
+      "contribution": 0.00034703262706611875,
+      "group": "issuer",
+      "name": "BR_PINE",
+      "pnl_usd": 347.6133732170007
+    },
+    {
+      "contribution": 3.8365755262104853e-05,
+      "group": "issuer",
+      "name": "BR_PORTO",
+      "pnl_usd": 38.4299589218083
+    },
+    {
+      "contribution": -3.165189983739754e-05,
+      "group": "issuer",
+      "name": "BR_REDEDOR",
+      "pnl_usd": -31.70486811059442
+    },
+    {
+      "contribution": 5.5868341973263374e-05,
+      "group": "issuer",
+      "name": "BR_RENNER",
+      "pnl_usd": 55.96183555866896
+    },
+    {
+      "contribution": 8.792418104597703e-05,
+      "group": "issuer",
+      "name": "BR_RIACHUELO",
+      "pnl_usd": 88.07131888181566
+    },
+    {
+      "contribution": -1.704348837200774e-05,
+      "group": "issuer",
+      "name": "BR_RUMO",
+      "pnl_usd": -17.07201001377187
+    },
+    {
+      "contribution": 1.2453854535567259e-05,
+      "group": "issuer",
+      "name": "BR_SABESP",
+      "pnl_usd": 12.474695596381395
+    },
+    {
+      "contribution": 0.000170831971499889,
+      "group": "issuer",
+      "name": "BR_SANEPAR",
+      "pnl_usd": 171.11785242911137
+    },
+    {
+      "contribution": -2.9238369475929662e-05,
+      "group": "issuer",
+      "name": "BR_SMARTFIT",
+      "pnl_usd": -29.287298796134404
+    },
+    {
+      "contribution": 2.5038075796370235e-05,
+      "group": "issuer",
+      "name": "BR_STONE",
+      "pnl_usd": 25.079976081848184
+    },
+    {
+      "contribution": 0.00014583517749470974,
+      "group": "issuer",
+      "name": "BR_SUZANO",
+      "pnl_usd": 146.07922722199115
+    },
+    {
+      "contribution": 0.00022896316361359112,
+      "group": "issuer",
+      "name": "BR_TENDA",
+      "pnl_usd": 229.34632492348436
+    },
+    {
+      "contribution": -4.8063908328880404e-05,
+      "group": "issuer",
+      "name": "BR_TIM",
+      "pnl_usd": -48.144341485826835
+    },
+    {
+      "contribution": 0.00019778344158114197,
+      "group": "issuer",
+      "name": "BR_ULTRAPAR",
+      "pnl_usd": 198.11442478977426
+    },
+    {
+      "contribution": -7.822589151118755e-06,
+      "group": "issuer",
+      "name": "BR_USIMINAS",
+      "pnl_usd": -7.835679962140906
+    },
+    {
+      "contribution": -3.218610700458407e-05,
+      "group": "issuer",
+      "name": "BR_VALE",
+      "pnl_usd": -32.23996925353977
+    },
+    {
+      "contribution": 0.00028710947805209955,
+      "group": "issuer",
+      "name": "BR_VAMOS",
+      "pnl_usd": 287.5899450493099
+    },
+    {
+      "contribution": 1.5657096196853203e-05,
+      "group": "issuer",
+      "name": "BR_VIBRA",
+      "pnl_usd": 15.683297763049394
+    },
+    {
+      "contribution": 4.477334897207087e-05,
+      "group": "issuer",
+      "name": "BR_VIVARA",
+      "pnl_usd": 44.848275500730296
+    },
+    {
+      "contribution": -1.5586718963588157e-05,
+      "group": "issuer",
+      "name": "BR_VIVO",
+      "pnl_usd": -15.612802756110808
+    },
+    {
+      "contribution": -0.00022292710712754223,
+      "group": "issuer",
+      "name": "BR_VTEX",
+      "pnl_usd": -223.30016732215876
+    },
+    {
+      "contribution": 3.188712236722709e-06,
+      "group": "issuer",
+      "name": "BR_WEG",
+      "pnl_usd": 3.194048427654964
+    },
+    {
+      "contribution": -1.9876847311418417e-05,
+      "group": "issuer",
+      "name": "CL_BCHILE",
+      "pnl_usd": -19.910110473632773
+    },
+    {
+      "contribution": 9.104789109961388e-05,
+      "group": "issuer",
+      "name": "CL_SQM",
+      "pnl_usd": 91.2002563476571
+    },
+    {
+      "contribution": -0.000177635936225984,
+      "group": "issuer",
+      "name": "LA_ARCOS",
+      "pnl_usd": -177.9332033362661
+    },
+    {
+      "contribution": 8.050541391285638e-05,
+      "group": "issuer",
+      "name": "LA_COPA",
+      "pnl_usd": 80.6401367187502
+    },
+    {
+      "contribution": -8.060520819167728e-05,
+      "group": "issuer",
+      "name": "LA_DLOCAL",
+      "pnl_usd": -80.7400979995726
+    },
+    {
+      "contribution": 0.000195842437680306,
+      "group": "issuer",
+      "name": "LA_FORTUNA",
+      "pnl_usd": 196.17017269134433
+    },
+    {
+      "contribution": -5.067496296555993e-05,
+      "group": "issuer",
+      "name": "LA_MELI",
+      "pnl_usd": -50.75976562500188
+    },
+    {
+      "contribution": 3.382417196212677e-05,
+      "group": "issuer",
+      "name": "LA_MILLICOM",
+      "pnl_usd": 33.88077545165985
+    },
+    {
+      "contribution": -8.510745759013546e-05,
+      "group": "issuer",
+      "name": "LA_PAAS",
+      "pnl_usd": -85.24988174438481
+    },
+    {
+      "contribution": 0.00044781136489026123,
+      "group": "issuer",
+      "name": "MX_AEROMEXICO",
+      "pnl_usd": 448.56076049804557
+    },
+    {
+      "contribution": 6.469157626634742e-05,
+      "group": "issuer",
+      "name": "MX_AMX",
+      "pnl_usd": 64.7998352050783
+    },
+    {
+      "contribution": -7.173990566835278e-05,
+      "group": "issuer",
+      "name": "MX_ASUR",
+      "pnl_usd": -71.85995972330939
+    },
+    {
+      "contribution": 2.8093630431353646e-05,
+      "group": "issuer",
+      "name": "MX_CEMEX",
+      "pnl_usd": 28.140644073486495
+    },
+    {
+      "contribution": 5.390073541004568e-07,
+      "group": "issuer",
+      "name": "MX_FEMSA",
+      "pnl_usd": 0.5399093627929457
+    },
+    {
+      "contribution": 5.7683566665238086e-05,
+      "group": "issuer",
+      "name": "MX_FIRSTMAJ",
+      "pnl_usd": 57.7800979614254
+    },
+    {
+      "contribution": -1.9903368983523063e-05,
+      "group": "issuer",
+      "name": "MX_GAP",
+      "pnl_usd": -19.936676528765954
+    },
+    {
+      "contribution": 0.00014312765385698668,
+      "group": "issuer",
+      "name": "MX_GENOMMA",
+      "pnl_usd": 143.36717264449933
+    },
+    {
+      "contribution": -0.00016807932123140437,
+      "group": "issuer",
+      "name": "MX_VISTA",
+      "pnl_usd": -168.36059570312543
+    },
+    {
+      "contribution": -0.00020894941847014837,
+      "group": "issuer",
+      "name": "MX_VOLARIS",
+      "pnl_usd": -209.2990875244141
+    },
+    {
+      "contribution": 0.00014901070313514664,
+      "group": "issuer",
+      "name": "PE_BVN",
+      "pnl_usd": 149.26006698608353
+    },
+    {
+      "contribution": -2.835282116653249e-05,
+      "group": "issuer",
+      "name": "PE_CREDICORP",
+      "pnl_usd": -28.400268554688218
+    },
+    {
+      "contribution": 3.180682647896359e-05,
+      "group": "issuer",
+      "name": "PE_HUDBAY",
+      "pnl_usd": 31.860054016113605
+    },
+    {
+      "contribution": -0.00013968620799507692,
+      "group": "issuer",
+      "name": "PE_NEXA",
+      "pnl_usd": -139.91996765136705
+    },
+    {
+      "contribution": 0.0003495644619748006,
+      "group": "country",
+      "name": "AR",
+      "pnl_usd": 350.1494450569196
+    },
+    {
+      "contribution": 0.0011611687898068343,
+      "group": "country",
+      "name": "BR",
+      "pnl_usd": 1163.1119624442476
+    },
+    {
+      "contribution": 7.117104378819547e-05,
+      "group": "country",
+      "name": "CL",
+      "pnl_usd": 71.29014587402433
+    },
+    {
+      "contribution": -3.307678417368669e-05,
+      "group": "country",
+      "name": "LATAM",
+      "pnl_usd": -33.13213693764673
+    },
+    {
+      "contribution": 0.0004413541063422634,
+      "group": "country",
+      "name": "MX",
+      "pnl_usd": 442.0926959688387
+    },
+    {
+      "contribution": 8.050541391285638e-05,
+      "group": "country",
+      "name": "PA",
+      "pnl_usd": 80.6401367187502
+    },
+    {
+      "contribution": 1.2778500452500833e-05,
+      "group": "country",
+      "name": "PE",
+      "pnl_usd": 12.799884796141868
+    },
+    {
+      "contribution": -8.060520819167728e-05,
+      "group": "country",
+      "name": "UY",
+      "pnl_usd": -80.7400979995726
+    },
+    {
+      "contribution": 0.0003332562812089949,
+      "group": "sector",
+      "name": "Communication Services",
+      "pnl_usd": 333.8139731591886
+    },
+    {
+      "contribution": 0.00013894570348358559,
+      "group": "sector",
+      "name": "Consumer Discretionary",
+      "pnl_usd": 139.17822393320978
+    },
+    {
+      "contribution": 0.0002992389369749314,
+      "group": "sector",
+      "name": "Consumer Staples",
+      "pnl_usd": 299.73970216900375
+    },
+    {
+      "contribution": 0.0005205331968966992,
+      "group": "sector",
+      "name": "Energy",
+      "pnl_usd": 521.4042897765236
+    },
+    {
+      "contribution": 0.00010752170613026551,
+      "group": "sector",
+      "name": "Financials",
+      "pnl_usd": 107.70163969299509
+    },
+    {
+      "contribution": -6.944729599779141e-05,
+      "group": "sector",
+      "name": "Health Care",
+      "pnl_usd": -69.5635134560196
+    },
+    {
+      "contribution": 0.00018745050433298719,
+      "group": "sector",
+      "name": "Industrials",
+      "pnl_usd": 187.76419575673773
+    },
+    {
+      "contribution": -0.00018379276788229684,
+      "group": "sector",
+      "name": "Information Technology",
+      "pnl_usd": -184.10033822059603
+    },
+    {
+      "contribution": 0.00021423715544729386,
+      "group": "sector",
+      "name": "Materials",
+      "pnl_usd": 214.59567333206385
+    },
+    {
+      "contribution": 0.00017692479663798023,
+      "group": "sector",
+      "name": "Real Estate",
+      "pnl_usd": 177.22087368270002
+    },
+    {
+      "contribution": 0.0002779921066794371,
+      "group": "sector",
+      "name": "Utilities",
+      "pnl_usd": 278.4573160958961
+    },
+    {
+      "contribution": 0.0030741687742034513,
+      "group": "side",
+      "name": "LONG",
+      "pnl_usd": 3079.3132809256967
+    },
+    {
+      "contribution": -0.0010713084502913643,
+      "group": "side",
+      "name": "SHORT",
+      "pnl_usd": -1073.1012450039937
+    }
+  ],
+  "data_notice": "Dados reais de mercado (Yahoo Finance, B3, FINRA, BCB); carteira simulada com execução hipotética no leilão de fechamento e custos do modelo.",
+  "date": "2026-12-23",
+  "fund_name": "CDP — Cabra da Peste",
+  "input_hashes": {
+    "approval": "acbb2a0032c12c829edd059a5313a6a4b8505c923f2755cb3a56887c6a6562ca",
+    "base_snapshot_manifest": "6bf7cc5b57e0a1eb5bd73080fb213eab399c7b04359ae68b2f75dc93a185d263",
+    "book_entry": "037bd4d2bfed9af84a8c5834c4888a77be346df160289dc1a50bf05d3bc1bd5e",
+    "config": "2ddf7d89ac769dea9781ac51fb825fa55931bf19250fa64e2f7447aa91f34ff0",
+    "corporate_actions_v1": "90ea1d66afe35549d59d7c5ab284cc8503d5604947e359463d1c336f4f94ef3e",
+    "daily_increment_manifest": "65d14be389fa3f2710d023a4be95115c5bbaf57de310b0e061ebf610a2abd240",
+    "market_data": "d0f5cb23c537c4e888c4f877626c1ed6019ac51543638f94d8776a7c66179a2e",
+    "proposal": "f410c86ee818da455b5b709b8f2cae0a6f0a8391bb61e04e924ebb4f500b0751",
+    "risco_diario_v1": "093515b627688d8388c830f5fd8f99c5efa7e16ba0dbdfd7fb0021ede4dd4aa8",
+    "risk_model": "4c9345b140c3c8e265eb183da946565ac772698073505859c9c99fa211ba67cc",
+    "risk_model_prev": "8c05f63092ab2c9afe7b32317772b8d5c9e25588a048db5afa5b7a7171481593",
+    "shadow_record": "892ee948c23c2661307c35ee5a53845b7f5afc6a0eecf679c5903b8c52cc88ac",
+    "universe": "a8f28ee5d20395a6e245c50ebb635eb56ada88922c01876351278cb99f5a29db"
+  },
+  "is_synthetic": false,
+  "live_book_week": "2026-12-18",
+  "nav_end_usd": 1003794.8831002123,
+  "nav_start_usd": 1001673.4626821452,
+  "pnl_components": {
+    "borrow": -5.270673882065816,
+    "costs": 0.0,
+    "equity": 2006.2120359217029,
+    "factor": 82.06708184680534,
+    "financing": 120.47905602755745,
+    "specific": 1924.1449540748974
+  },
+  "pnl_usd": 2121.4204180671945,
+  "positions": [
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 162.0594312517918,
+      "day_return_usd": 0.007930260795794286,
+      "issuer_id": "BR_MOVIDA",
+      "market_value_usd": 20597.633421168743,
+      "price_local": 6.369999885559082,
+      "price_usd": 1.125799746420582,
+      "repriced": true,
+      "shares": 18296.0,
+      "side": "LONG",
+      "ticker": "MOVI3.SA",
+      "weight": 0.020519763318132406
+    },
+    {
+      "currency": "MXN",
+      "day_pnl_usd": 143.36717264449933,
+      "day_return_usd": 0.007451817449161124,
+      "issuer_id": "MX_GENOMMA",
+      "market_value_usd": 19382.589499627113,
+      "price_local": 13.34000015258789,
+      "price_usd": 0.6688896034080652,
+      "repriced": true,
+      "shares": 28411.0,
+      "side": "LONG",
+      "ticker": "LABB.MX",
+      "weight": 0.019309312914371653
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 226.08038330078082,
+      "day_return_usd": 0.01313870858991173,
+      "issuer_id": "BR_ITAU",
+      "market_value_usd": 17433.280143737793,
+      "price_local": 6.940000057220459,
+      "price_usd": 6.940000057220459,
+      "repriced": true,
+      "shares": 2512.0,
+      "side": "LONG",
+      "ticker": "ITUB",
+      "weight": 0.01736737299346979
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 287.5899450493099,
+      "day_return_usd": 0.021167725274479965,
+      "issuer_id": "BR_VAMOS",
+      "market_value_usd": 13873.836994279083,
+      "price_local": 2.940000057220459,
+      "price_usd": 0.5195999024111113,
+      "repriced": true,
+      "shares": 26701.0,
+      "side": "LONG",
+      "ticker": "VAMO3.SA",
+      "weight": 0.013821386448424454
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 347.6133732170007,
+      "day_return_usd": 0.02630462251858412,
+      "issuer_id": "BR_PINE",
+      "market_value_usd": 13562.529229599775,
+      "price_local": 11.5,
+      "price_usd": 2.032448558309572,
+      "repriced": true,
+      "shares": 6673.0,
+      "side": "LONG",
+      "ticker": "PINE4.SA",
+      "weight": 0.01351125559408314
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 298.89050674438806,
+      "day_return_usd": 0.022613104460009303,
+      "issuer_id": "AR_TEO",
+      "market_value_usd": 13516.470042228702,
+      "price_local": 12.210000038146973,
+      "price_usd": 12.210000038146973,
+      "repriced": true,
+      "shares": 1107.0,
+      "side": "LONG",
+      "ticker": "TEO",
+      "weight": 0.013465370535146777
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -400.11521489894386,
+      "day_return_usd": 0.030960575119014733,
+      "issuer_id": "BR_EMBRAER",
+      "market_value_usd": -13323.493199993583,
+      "price_local": 115.47000122070312,
+      "price_usd": 20.40755108774109,
+      "repriced": true,
+      "shares": -652.0,
+      "side": "SHORT",
+      "ticker": "EMBJ3.SA",
+      "weight": -0.013273123248889337
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 153.4167317535908,
+      "day_return_usd": 0.01175745890171176,
+      "issuer_id": "BR_PETROBRAS",
+      "market_value_usd": 13201.8766954329,
+      "price_local": 16.350000381469727,
+      "price_usd": 16.350000381469727,
+      "repriced": true,
+      "shares": 787.0,
+      "side": "LONG",
+      "ticker": "PBR",
+      "weight": 0.013151966519951777
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -71.85995972330939,
+      "day_return_usd": 0.005520179181968343,
+      "issuer_id": "MX_ASUR",
+      "market_value_usd": -13089.546044631537,
+      "price_local": 251.3699951171875,
+      "price_usd": 251.3699951171875,
+      "repriced": true,
+      "shares": -51.0,
+      "side": "SHORT",
+      "ticker": "ASR",
+      "weight": -0.013040060539265335
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -177.9332033362661,
+      "day_return_usd": 0.013824908758195198,
+      "issuer_id": "LA_ARCOS",
+      "market_value_usd": -13048.412600228487,
+      "price_local": 6.599999904632568,
+      "price_usd": 6.599999904632568,
+      "repriced": true,
+      "shares": -1956.0,
+      "side": "SHORT",
+      "ticker": "ARCO",
+      "weight": -0.012999082601346372
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 148.58946466446136,
+      "day_return_usd": 0.011538419685891643,
+      "issuer_id": "BR_PAGS",
+      "market_value_usd": 13026.38977956772,
+      "price_local": 7.889999866485596,
+      "price_usd": 7.889999866485596,
+      "repriced": true,
+      "shares": 1651.0,
+      "side": "LONG",
+      "ticker": "PAGS",
+      "weight": 0.012977143038760889
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 270.98248181318644,
+      "day_return_usd": -0.020458636999632906,
+      "issuer_id": "BR_BRAVA",
+      "market_value_usd": -12974.400473955018,
+      "price_local": 10.75,
+      "price_usd": 1.8998975653763388,
+      "repriced": true,
+      "shares": -6829.0,
+      "side": "SHORT",
+      "ticker": "BRAV3.SA",
+      "weight": -0.012925350280610804
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 28.140644073486495,
+      "day_return_usd": -0.0021786990303688247,
+      "issuer_id": "MX_CEMEX",
+      "market_value_usd": -12888.11978530884,
+      "price_local": 9.15999984741211,
+      "price_usd": 9.15999984741211,
+      "repriced": true,
+      "shares": -1407.0,
+      "side": "SHORT",
+      "ticker": "CX",
+      "weight": -0.01283939577924923
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -14.930341720581017,
+      "day_return_usd": 0.00116011937524374,
+      "issuer_id": "AR_ADECOAGRO",
+      "market_value_usd": -12884.59017086029,
+      "price_local": 8.630000114440918,
+      "price_usd": 8.630000114440918,
+      "repriced": true,
+      "shares": -1493.0,
+      "side": "SHORT",
+      "ticker": "AGRO",
+      "weight": -0.012835879508636603
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -48.144341485826835,
+      "day_return_usd": 0.0037511848308069418,
+      "issuer_id": "BR_TIM",
+      "market_value_usd": -12882.580301675556,
+      "price_local": 21.829999923706055,
+      "price_usd": 3.858117554159516,
+      "repriced": true,
+      "shares": -3311.0,
+      "side": "SHORT",
+      "ticker": "TIMS3.SA",
+      "weight": -0.012833877237835495
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 146.07922722199115,
+      "day_return_usd": 0.01149225860001546,
+      "issuer_id": "BR_SUZANO",
+      "market_value_usd": 12857.177393930026,
+      "price_local": 48.369998931884766,
+      "price_usd": 8.548655182134324,
+      "repriced": true,
+      "shares": 1504.0,
+      "side": "LONG",
+      "ticker": "SUZB3.SA",
+      "weight": 0.012808570366707527
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 153.33229318379574,
+      "day_return_usd": 0.012081045695725212,
+      "issuer_id": "BR_AXIA",
+      "market_value_usd": 12845.30425038376,
+      "price_local": 49.849998474121094,
+      "price_usd": 8.810222393953197,
+      "repriced": true,
+      "shares": 1458.0,
+      "side": "LONG",
+      "ticker": "AXIA3.SA",
+      "weight": 0.012796742110012698
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 83.32984911627719,
+      "day_return_usd": -0.006463245244991533,
+      "issuer_id": "BR_AUREN",
+      "market_value_usd": -12809.550732949017,
+      "price_local": 11.979999542236328,
+      "price_usd": 2.117281112884135,
+      "repriced": true,
+      "shares": -6050.0,
+      "side": "SHORT",
+      "ticker": "AURE3.SA",
+      "weight": -0.012761123760052277
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 115.45427390987186,
+      "day_return_usd": 0.00909910866139585,
+      "issuer_id": "BR_BBSEG",
+      "market_value_usd": 12803.979953320826,
+      "price_local": 36.2599983215332,
+      "price_usd": 6.408398375035448,
+      "repriced": true,
+      "shares": 1998.0,
+      "side": "LONG",
+      "ticker": "BBSE3.SA",
+      "weight": 0.012755574040959283
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -381.7490291595456,
+      "day_return_usd": -0.02895745627435331,
+      "issuer_id": "BR_PICPAY",
+      "market_value_usd": 12801.35053396225,
+      "price_local": 5.03000020980835,
+      "price_usd": 5.03000020980835,
+      "repriced": true,
+      "shares": 2545.0,
+      "side": "LONG",
+      "ticker": "PICS",
+      "weight": 0.012752954562216319
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -138.19920921325715,
+      "day_return_usd": 0.01095283970886718,
+      "issuer_id": "BR_PATRIA",
+      "market_value_usd": -12755.859367370605,
+      "price_local": 9.229999542236328,
+      "price_usd": 9.229999542236328,
+      "repriced": true,
+      "shares": -1382.0,
+      "side": "SHORT",
+      "ticker": "PAX",
+      "weight": -0.01270763537663615
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 448.56076049804557,
+      "day_return_usd": 0.03658542934009601,
+      "issuer_id": "MX_AEROMEXICO",
+      "market_value_usd": 12709.200271606443,
+      "price_local": 17.850000381469727,
+      "price_usd": 17.850000381469727,
+      "repriced": true,
+      "shares": 712.0,
+      "side": "LONG",
+      "ticker": "AERO",
+      "weight": 0.012661152677282217
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -78.90966086550488,
+      "day_return_usd": 0.006271147907458641,
+      "issuer_id": "BR_BRADESPAR",
+      "market_value_usd": -12661.87884449025,
+      "price_local": 14.960000038146973,
+      "price_usd": 2.6439504791167785,
+      "repriced": true,
+      "shares": -4789.0,
+      "side": "SHORT",
+      "ticker": "BRAP4.SA",
+      "weight": -0.012614010150544043
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 3.194048427654964,
+      "day_return_usd": 0.00025275338676000736,
+      "issuer_id": "BR_WEG",
+      "market_value_usd": 12640.20939607067,
+      "price_local": 47.09000015258789,
+      "price_usd": 8.322435036602155,
+      "repriced": true,
+      "shares": 1516.0,
+      "side": "LONG",
+      "ticker": "WEGE3.SA",
+      "weight": 0.012592422624263123
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -355.86141095355754,
+      "day_return_usd": 0.029010702504531416,
+      "issuer_id": "BR_MAGALU",
+      "market_value_usd": -12622.417551673441,
+      "price_local": 8.960000038146973,
+      "price_usd": 1.583542535650915,
+      "repriced": true,
+      "shares": -7971.0,
+      "side": "SHORT",
+      "ticker": "MGLU3.SA",
+      "weight": -0.012574698042581376
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 31.240715026855398,
+      "day_return_usd": -0.0024691922002160194,
+      "issuer_id": "BR_INTER",
+      "market_value_usd": -12620.959880828857,
+      "price_local": 4.039999961853027,
+      "price_usd": 4.039999961853027,
+      "repriced": true,
+      "shares": -3124.0,
+      "side": "SHORT",
+      "ticker": "INTR",
+      "weight": -0.012573245882514489
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 102.99202832024736,
+      "day_return_usd": -0.008134598448870434,
+      "issuer_id": "BR_FLEURY",
+      "market_value_usd": -12557.992895225521,
+      "price_local": 21.8700008392334,
+      "price_usd": 3.8651871022546995,
+      "repriced": true,
+      "shares": -3249.0,
+      "side": "SHORT",
+      "ticker": "FLRY3.SA",
+      "weight": -0.012510516945892634
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 38.4299589218083,
+      "day_return_usd": 0.003073603287617299,
+      "issuer_id": "BR_PORTO",
+      "market_value_usd": 12541.656734033617,
+      "price_local": 40.31999969482422,
+      "price_usd": 7.125941326155466,
+      "repriced": true,
+      "shares": 1760.0,
+      "side": "LONG",
+      "ticker": "PSSA3.SA",
+      "weight": 0.012494242544152857
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 196.17017269134433,
+      "day_return_usd": 0.015892433935321693,
+      "issuer_id": "LA_FORTUNA",
+      "market_value_usd": 12539.7906332016,
+      "price_local": 8.3100004196167,
+      "price_usd": 8.3100004196167,
+      "repriced": true,
+      "shares": 1509.0,
+      "side": "LONG",
+      "ticker": "FSM",
+      "weight": 0.012492383498182973
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -112.19971466064064,
+      "day_return_usd": 0.009032040815365239,
+      "issuer_id": "BR_AURA",
+      "market_value_usd": -12534.609771728512,
+      "price_local": 67.02999877929688,
+      "price_usd": 67.02999877929688,
+      "repriced": true,
+      "shares": -187.0,
+      "side": "SHORT",
+      "ticker": "AUGO",
+      "weight": -0.012487222223145302
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -168.36059570312543,
+      "day_return_usd": -0.013253984310500844,
+      "issuer_id": "MX_VISTA",
+      "market_value_usd": 12534.279739379886,
+      "price_local": 51.369998931884766,
+      "price_usd": 51.369998931884766,
+      "repriced": true,
+      "shares": 244.0,
+      "side": "LONG",
+      "ticker": "VIST",
+      "weight": 0.012486893438495987
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 160.04793364349507,
+      "day_return_usd": -0.012670001659205177,
+      "issuer_id": "BR_COSAN",
+      "market_value_usd": -12471.98937372457,
+      "price_local": 3.109999895095825,
+      "price_usd": 0.5496447654896025,
+      "repriced": true,
+      "shares": -22691.0,
+      "side": "SHORT",
+      "ticker": "CSAN3.SA",
+      "weight": -0.012424838563835803
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -209.2990875244141,
+      "day_return_usd": 0.01711483917180967,
+      "issuer_id": "MX_VOLARIS",
+      "market_value_usd": -12438.399543762207,
+      "price_local": 8.319999694824219,
+      "price_usd": 8.319999694824219,
+      "repriced": true,
+      "shares": -1495.0,
+      "side": "SHORT",
+      "ticker": "VLRS",
+      "weight": -0.012391375721448501
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 229.34632492348436,
+      "day_return_usd": 0.019048702020993957,
+      "issuer_id": "BR_TENDA",
+      "market_value_usd": 12269.34383607764,
+      "price_local": 16.06999969482422,
+      "price_usd": 2.840125887980934,
+      "repriced": true,
+      "shares": 4320.0,
+      "side": "LONG",
+      "ticker": "TEND3.SA",
+      "weight": 0.01222295913502156
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 88.26040362698517,
+      "day_return_usd": -0.0072707937123656086,
+      "issuer_id": "BR_BB",
+      "market_value_usd": -12050.772433582883,
+      "price_local": 14.4399995803833,
+      "price_usd": 2.5520483764470314,
+      "repriced": true,
+      "shares": -4722.0,
+      "side": "SHORT",
+      "ticker": "BBAS3.SA",
+      "weight": -0.012005214049671354
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 91.2002563476571,
+      "day_return_usd": 0.007761459869711329,
+      "issuer_id": "CL_SQM",
+      "market_value_usd": 11841.600036621094,
+      "price_local": 49.34000015258789,
+      "price_usd": 49.34000015258789,
+      "repriced": true,
+      "shares": 240.0,
+      "side": "LONG",
+      "ticker": "SQM",
+      "weight": 0.011796832436571512
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -59.37994337081849,
+      "day_return_usd": 0.005305034755357818,
+      "issuer_id": "AR_LAR",
+      "market_value_usd": -11252.50988674164,
+      "price_local": 3.7899999618530273,
+      "price_usd": 3.7899999618530273,
+      "repriced": true,
+      "shares": -2969.0,
+      "side": "SHORT",
+      "ticker": "LAR",
+      "weight": -0.011209969363450385
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -101.7599029541026,
+      "day_return_usd": 0.009146332820563874,
+      "issuer_id": "BR_NU",
+      "market_value_usd": -11227.519805908201,
+      "price_local": 13.239999771118164,
+      "price_usd": 13.239999771118164,
+      "repriced": true,
+      "shares": -848.0,
+      "side": "SHORT",
+      "ticker": "NU",
+      "weight": -0.011185073758527338
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 172.05005645752,
+      "day_return_usd": -0.015293541920297637,
+      "issuer_id": "AR_MACRO",
+      "market_value_usd": -11077.800197601326,
+      "price_local": 59.880001068115234,
+      "price_usd": 59.880001068115234,
+      "repriced": true,
+      "shares": -185.0,
+      "side": "SHORT",
+      "ticker": "BMA",
+      "weight": -0.011035920170650432
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 64.7998352050783,
+      "day_return_usd": 0.005935877159202407,
+      "issuer_id": "MX_AMX",
+      "market_value_usd": 10981.44003295899,
+      "price_local": 25.420000076293945,
+      "price_usd": 25.420000076293945,
+      "repriced": true,
+      "shares": 432.0,
+      "side": "LONG",
+      "ticker": "AMX",
+      "weight": 0.010939924299118662
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 33.88077545165985,
+      "day_return_usd": 0.003174675945348593,
+      "issuer_id": "LA_MILLICOM",
+      "market_value_usd": 10706.080406188963,
+      "price_local": 88.4800033569336,
+      "price_usd": 88.4800033569336,
+      "repriced": true,
+      "shares": 121.0,
+      "side": "LONG",
+      "ticker": "TIGO",
+      "weight": 0.010665605679442518
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 88.07131888181566,
+      "day_return_usd": 0.008356392974662175,
+      "issuer_id": "BR_RIACHUELO",
+      "market_value_usd": 10627.465426945066,
+      "price_local": 5.260000228881836,
+      "price_usd": 0.9296243375564265,
+      "repriced": true,
+      "shares": 11432.0,
+      "side": "LONG",
+      "ticker": "RIAA3.SA",
+      "weight": 0.010587287906989748
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -49.01237651437011,
+      "day_return_usd": -0.004683055377013301,
+      "issuer_id": "BR_ISAENERGIA",
+      "market_value_usd": 10416.884899641393,
+      "price_local": 25.899999618530273,
+      "price_usd": 4.577427555208723,
+      "repriced": true,
+      "shares": 2217.0,
+      "side": "LONG",
+      "ticker": "ISAE4.SA",
+      "weight": 0.010377503487036045
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -87.74124562546345,
+      "day_return_usd": 0.008614260317489908,
+      "issuer_id": "BR_BTG",
+      "market_value_usd": -10273.322176737864,
+      "price_local": 54.88999938964844,
+      "price_usd": 9.700965228269935,
+      "repriced": true,
+      "shares": -1059.0,
+      "side": "SHORT",
+      "ticker": "BPAC11.SA",
+      "weight": -0.010234483508233068
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 161.48019599914468,
+      "day_return_usd": 0.016188393271424184,
+      "issuer_id": "BR_JBS",
+      "market_value_usd": 10136.540307998659,
+      "price_local": 13.8100004196167,
+      "price_usd": 13.8100004196167,
+      "repriced": true,
+      "shares": 734.0,
+      "side": "LONG",
+      "ticker": "JBS",
+      "weight": 0.010098218748328381
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 75.63393327218628,
+      "day_return_usd": 0.007561435642193803,
+      "issuer_id": "BR_CXSEG",
+      "market_value_usd": 10078.222972070454,
+      "price_local": 18.81999969482422,
+      "price_usd": 3.326146195402788,
+      "repriced": true,
+      "shares": 3030.0,
+      "side": "LONG",
+      "ticker": "CXSE3.SA",
+      "weight": 0.010040121883211782
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -120.17940849676685,
+      "day_return_usd": -0.011991085493293419,
+      "issuer_id": "BR_HYPERA",
+      "market_value_usd": 9902.21669267213,
+      "price_local": 22.34000015258789,
+      "price_usd": 3.948252269805467,
+      "repriced": true,
+      "shares": 2508.0,
+      "side": "LONG",
+      "ticker": "HYPE3.SA",
+      "weight": 0.009864781001960494
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 68.58011627197254,
+      "day_return_usd": 0.007228928029453741,
+      "issuer_id": "AR_CEPU",
+      "market_value_usd": 9555.479970932007,
+      "price_local": 12.539999961853027,
+      "price_usd": 12.539999961853027,
+      "repriced": true,
+      "shares": 762.0,
+      "side": "LONG",
+      "ticker": "CEPU",
+      "weight": 0.009519355131020379
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 198.11442478977426,
+      "day_return_usd": -0.020439463663249557,
+      "issuer_id": "BR_ULTRAPAR",
+      "market_value_usd": -9494.62644423737,
+      "price_local": 31.719999313354492,
+      "price_usd": 5.606023206435474,
+      "repriced": true,
+      "shares": -1640.0,
+      "side": "SHORT",
+      "ticker": "UGPA3.SA",
+      "weight": -0.009458731663298874
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 171.11785242911137,
+      "day_return_usd": -0.017856433472015043,
+      "issuer_id": "BR_SANEPAR",
+      "market_value_usd": -9411.862572933582,
+      "price_local": 34.04999923706055,
+      "price_usd": 6.017814944330933,
+      "repriced": true,
+      "shares": -1564.0,
+      "side": "SHORT",
+      "ticker": "SAPR11.SA",
+      "weight": -0.009376280683823693
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 149.26006698608353,
+      "day_return_usd": 0.01645692909482177,
+      "issuer_id": "PE_BVN",
+      "market_value_usd": 9218.999999999998,
+      "price_local": 21.0,
+      "price_usd": 21.0,
+      "repriced": true,
+      "shares": 439.0,
+      "side": "LONG",
+      "ticker": "BVN",
+      "weight": 0.009184147234868534
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -188.79031395848446,
+      "day_return_usd": -0.02025535359285413,
+      "issuer_id": "BR_ALUPAR",
+      "market_value_usd": 9131.724042556507,
+      "price_local": 32.63999938964844,
+      "price_usd": 5.768619104584023,
+      "repriced": true,
+      "shares": 1583.0,
+      "side": "LONG",
+      "ticker": "ALUP11.SA",
+      "weight": 0.00909720122735957
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -50.75976562500188,
+      "day_return_usd": 0.005606707403153166,
+      "issuer_id": "LA_MELI",
+      "market_value_usd": -9104.159912109373,
+      "price_local": 1517.3599853515625,
+      "price_usd": 1517.3599853515625,
+      "repriced": true,
+      "shares": -6.0,
+      "side": "SHORT",
+      "ticker": "MELI",
+      "weight": -0.009069741304111104
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 15.641298088602765,
+      "day_return_usd": 0.0018043818056125982,
+      "issuer_id": "BR_MOURADUBEUX",
+      "market_value_usd": 8684.149282346654,
+      "price_local": 16.190000534057617,
+      "price_usd": 2.8613341951718785,
+      "repriced": true,
+      "shares": 3035.0,
+      "side": "LONG",
+      "ticker": "MDNE3.SA",
+      "weight": 0.008651318539825318
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -17.859324863821644,
+      "day_return_usd": 0.002071145713445688,
+      "issuer_id": "BR_ENERGISA",
+      "market_value_usd": -8640.77984073122,
+      "price_local": 49.939998626708984,
+      "price_usd": 8.826128540072753,
+      "repriced": true,
+      "shares": -979.0,
+      "side": "SHORT",
+      "ticker": "ENGI11.SA",
+      "weight": -0.00860811305796284
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -20.671265168905695,
+      "day_return_usd": -0.002469543831138288,
+      "issuer_id": "BR_BRADSAUDE",
+      "market_value_usd": 8349.807893072106,
+      "price_local": 14.75,
+      "price_usd": 2.606836194353581,
+      "repriced": true,
+      "shares": 3189.0,
+      "side": "LONG",
+      "ticker": "SAUD3.SA",
+      "weight": 0.00831824114034512
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -66.84587658879572,
+      "day_return_usd": 0.00819813939197922,
+      "issuer_id": "BR_BRADESCO",
+      "market_value_usd": -8220.632167926493,
+      "price_local": 14.220000267028809,
+      "price_usd": 2.5131668732073416,
+      "repriced": true,
+      "shares": -3267.0,
+      "side": "SHORT",
+      "ticker": "BBDC4.SA",
+      "weight": -0.008189553768731254
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -7.835679962140906,
+      "day_return_usd": -0.0009597174222342186,
+      "issuer_id": "BR_USIMINAS",
+      "market_value_usd": 8156.734203430694,
+      "price_local": 4.570000171661377,
+      "price_usd": 0.807677413945014,
+      "repriced": true,
+      "shares": 10099.0,
+      "side": "LONG",
+      "ticker": "USIM5.SA",
+      "weight": 0.008125897372816533
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -32.23996925353977,
+      "day_return_usd": 0.004127963218285791,
+      "issuer_id": "BR_VALE",
+      "market_value_usd": -7842.3796310424805,
+      "price_local": 9.729999542236328,
+      "price_usd": 9.729999542236328,
+      "repriced": true,
+      "shares": -806.0,
+      "side": "SHORT",
+      "ticker": "VALE",
+      "weight": -0.007812731229333781
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 10.998203266641106,
+      "day_return_usd": -0.0014330040361441032,
+      "issuer_id": "BR_EQUATORIAL",
+      "market_value_usd": -7663.930121593376,
+      "price_local": 34.97999954223633,
+      "price_usd": 6.182178229503279,
+      "repriced": true,
+      "shares": -1232.0,
+      "side": "SHORT",
+      "ticker": "EQTL3.SA",
+      "weight": -0.007634956354751869
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -31.70486811059442,
+      "day_return_usd": 0.004530659859784514,
+      "issuer_id": "BR_REDEDOR",
+      "market_value_usd": -7029.552663310642,
+      "price_local": 36.63999938964844,
+      "price_usd": 6.475557733561266,
+      "repriced": true,
+      "shares": -1080.0,
+      "side": "SHORT",
+      "ticker": "RDOR3.SA",
+      "weight": -0.007002977183545632
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -28.400268554688218,
+      "day_return_usd": 0.004100766526337729,
+      "issuer_id": "PE_CREDICORP",
+      "market_value_usd": -6954.000244140629,
+      "price_local": 347.70001220703125,
+      "price_usd": 347.70001220703125,
+      "repriced": true,
+      "shares": -20.0,
+      "side": "SHORT",
+      "ticker": "BAP",
+      "weight": -0.006927710393046889
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -45.58393016861779,
+      "day_return_usd": 0.006640982232084536,
+      "issuer_id": "BR_COMPASS",
+      "market_value_usd": -6909.618281651811,
+      "price_local": 21.600000381469727,
+      "price_usd": 3.81746866389603,
+      "repriced": true,
+      "shares": -1810.0,
+      "side": "SHORT",
+      "ticker": "PASS3.SA",
+      "weight": -0.006883496218183053
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 78.58096775313466,
+      "day_return_usd": 0.011582438906348358,
+      "issuer_id": "BR_MULTIPLAN",
+      "market_value_usd": 6863.073283103425,
+      "price_local": 28.15999984741211,
+      "price_usd": 4.976847921032218,
+      "repriced": true,
+      "shares": 1379.0,
+      "side": "LONG",
+      "ticker": "MULT3.SA",
+      "weight": 0.0068371271846962185
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -19.910110473632773,
+      "day_return_usd": 0.0029578008715644977,
+      "issuer_id": "CL_BCHILE",
+      "market_value_usd": -6751.299861907957,
+      "price_local": 37.29999923706055,
+      "price_usd": 37.29999923706055,
+      "repriced": true,
+      "shares": -181.0,
+      "side": "SHORT",
+      "ticker": "BCH",
+      "weight": -0.006725776326988859
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 326.9874420085601,
+      "day_return_usd": -0.046952900644587015,
+      "issuer_id": "BR_ALPARGATAS",
+      "market_value_usd": -6637.171055540132,
+      "price_local": 9.789999961853027,
+      "price_usd": 1.7302322876799086,
+      "repriced": true,
+      "shares": -3836.0,
+      "side": "SHORT",
+      "ticker": "ALPA4.SA",
+      "weight": -0.006612078988728538
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -19.936676528765954,
+      "day_return_usd": 0.0030562841430741283,
+      "issuer_id": "MX_GAP",
+      "market_value_usd": -6543.111746472648,
+      "price_local": 223.1699981689453,
+      "price_usd": 223.1699981689453,
+      "repriced": true,
+      "shares": -28.0,
+      "side": "SHORT",
+      "ticker": "PAC",
+      "weight": -0.006518375274303352
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 27.90213120343481,
+      "day_return_usd": -0.004249812340292536,
+      "issuer_id": "BR_ENEVA",
+      "market_value_usd": -6537.595111791104,
+      "price_local": 27.059999465942383,
+      "price_usd": 4.782439730644555,
+      "repriced": true,
+      "shares": -1367.0,
+      "side": "SHORT",
+      "ticker": "ENEV3.SA",
+      "weight": -0.006512879495460063
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -109.7425093343815,
+      "day_return_usd": 0.018692396409695666,
+      "issuer_id": "BR_MOTIVA",
+      "market_value_usd": -5980.713086304306,
+      "price_local": 15.859999656677246,
+      "price_usd": 2.803011603217737,
+      "repriced": true,
+      "shares": -2115.0,
+      "side": "SHORT",
+      "ticker": "MOTV3.SA",
+      "weight": -0.0059581027827447395
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -15.612802756110808,
+      "day_return_usd": 0.00268692851995489,
+      "issuer_id": "BR_VIVO",
+      "market_value_usd": -5826.2633802314385,
+      "price_local": 36.099998474121094,
+      "price_usd": 6.380120856843927,
+      "repriced": true,
+      "shares": -909.0,
+      "side": "SHORT",
+      "ticker": "VIVT3.SA",
+      "weight": -0.005804236979408653
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 45.11815893416573,
+      "day_return_usd": 0.00816059405322811,
+      "issuer_id": "BR_CURY",
+      "market_value_usd": 5573.901803835386,
+      "price_local": 26.75,
+      "price_usd": 4.727652081285308,
+      "repriced": true,
+      "shares": 1179.0,
+      "side": "LONG",
+      "ticker": "CURY3.SA",
+      "weight": 0.0055528294651397666
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -155.40008544921847,
+      "day_return_usd": -0.02868218574854753,
+      "issuer_id": "AR_YPF",
+      "market_value_usd": 5262.600021362305,
+      "price_local": 37.59000015258789,
+      "price_usd": 37.59000015258789,
+      "repriced": true,
+      "shares": 140.0,
+      "side": "LONG",
+      "ticker": "YPF",
+      "weight": 0.005242704570388731
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -85.24988174438481,
+      "day_return_usd": 0.016496677700760465,
+      "issuer_id": "LA_PAAS",
+      "market_value_usd": -5252.949905395508,
+      "price_local": 33.88999938964844,
+      "price_usd": 33.88999938964844,
+      "repriced": true,
+      "shares": -155.0,
+      "side": "SHORT",
+      "ticker": "PAAS",
+      "weight": -0.005233090937036673
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 33.74533183477195,
+      "day_return_usd": 0.006563758168783851,
+      "issuer_id": "BR_MARCOPOLO",
+      "market_value_usd": 5174.905467084601,
+      "price_local": 3.109999895095825,
+      "price_usd": 0.5496447654896025,
+      "repriced": true,
+      "shares": 9415.0,
+      "side": "LONG",
+      "ticker": "POMO4.SA",
+      "weight": 0.005155341548566125
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 80.6401367187502,
+      "day_return_usd": 0.016050982627139776,
+      "issuer_id": "LA_COPA",
+      "market_value_usd": 5104.640136718748,
+      "price_local": 159.52000427246094,
+      "price_usd": 159.52000427246094,
+      "repriced": true,
+      "shares": 32.0,
+      "side": "LONG",
+      "ticker": "CPA",
+      "weight": 0.0050853418588398345
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 15.683297763049394,
+      "day_return_usd": -0.0031458511449207194,
+      "issuer_id": "BR_VIBRA",
+      "market_value_usd": -4969.707631611213,
+      "price_local": 32.099998474121094,
+      "price_usd": 5.673182227866684,
+      "repriced": true,
+      "shares": -876.0,
+      "side": "SHORT",
+      "ticker": "VBBR3.SA",
+      "weight": -0.004950919470980278
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -255.38515821726477,
+      "day_return_usd": 0.05441526596533497,
+      "issuer_id": "BR_BANRISUL",
+      "market_value_usd": -4948.648228546773,
+      "price_local": 12.09000015258789,
+      "price_usd": 2.1367220330512837,
+      "repriced": true,
+      "shares": -2316.0,
+      "side": "SHORT",
+      "ticker": "BRSR6.SA",
+      "weight": -0.004929939683755821
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -223.30016732215876,
+      "day_return_usd": -0.04416406988477084,
+      "issuer_id": "BR_VTEX",
+      "market_value_usd": 4832.849954366687,
+      "price_local": 3.0299999713897705,
+      "price_usd": 3.0299999713897705,
+      "repriced": true,
+      "shares": 1595.0,
+      "side": "LONG",
+      "ticker": "VTEX",
+      "weight": 0.004814579189167082
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -80.7400979995726,
+      "day_return_usd": 0.01732285593172289,
+      "issuer_id": "LA_DLOCAL",
+      "market_value_usd": -4741.640027999878,
+      "price_local": 12.920000076293945,
+      "price_usd": 12.920000076293945,
+      "repriced": true,
+      "shares": -367.0,
+      "side": "SHORT",
+      "ticker": "DLO",
+      "weight": -0.004723714085247537
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 39.19982910156274,
+      "day_return_usd": -0.00860581484826195,
+      "issuer_id": "AR_GLOBANT",
+      "market_value_usd": -4515.8399658203125,
+      "price_local": 40.31999969482422,
+      "price_usd": 40.31999969482422,
+      "repriced": true,
+      "shares": -112.0,
+      "side": "SHORT",
+      "ticker": "GLOB",
+      "weight": -0.00449876766842363
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": -139.91996765136705,
+      "day_return_usd": 0.03340080160765546,
+      "issuer_id": "PE_NEXA",
+      "market_value_usd": -4329.040016174316,
+      "price_local": 10.210000038146973,
+      "price_usd": 10.210000038146973,
+      "repriced": true,
+      "shares": -424.0,
+      "side": "SHORT",
+      "ticker": "NEXA",
+      "weight": -0.004312673922788002
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 12.474695596381395,
+      "day_return_usd": 0.0030390132243725,
+      "issuer_id": "BR_SABESP",
+      "market_value_usd": 4117.325407115476,
+      "price_local": 27.56999969482422,
+      "price_usd": 4.872574446290506,
+      "repriced": true,
+      "shares": 845.0,
+      "side": "LONG",
+      "ticker": "SBSP3.SA",
+      "weight": 0.0041017597085164954
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -29.287298796134404,
+      "day_return_usd": 0.007502183523721007,
+      "issuer_id": "BR_SMARTFIT",
+      "market_value_usd": -3933.1239222980084,
+      "price_local": 19.8700008392334,
+      "price_usd": 3.5117177877660786,
+      "repriced": true,
+      "shares": -1120.0,
+      "side": "SHORT",
+      "ticker": "SMFT3.SA",
+      "weight": -0.00391825460411851
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 57.7800979614254,
+      "day_return_usd": 0.016071456092961345,
+      "issuer_id": "MX_FIRSTMAJ",
+      "market_value_usd": 3652.9800367355338,
+      "price_local": 11.380000114440918,
+      "price_usd": 11.380000114440918,
+      "repriced": true,
+      "shares": 321.0,
+      "side": "LONG",
+      "ticker": "AG",
+      "weight": 0.0036391698127144607
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -52.95475125185817,
+      "day_return_usd": 0.015254287905827502,
+      "issuer_id": "BR_DIRECIONAL",
+      "market_value_usd": -3524.421369606963,
+      "price_local": 9.380000114440918,
+      "price_usd": 1.6577711051773096,
+      "repriced": true,
+      "shares": -2126.0,
+      "side": "SHORT",
+      "ticker": "DIRR3.SA",
+      "weight": -0.0035110971663073398
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 28.028224903693165,
+      "day_return_usd": -0.008291709659797086,
+      "issuer_id": "BR_CEMIG",
+      "market_value_usd": -3352.2426786458973,
+      "price_local": 10.869999885559082,
+      "price_usd": 1.9211057040199797,
+      "repriced": true,
+      "shares": -1727.0,
+      "side": "SHORT",
+      "ticker": "CMIG4.SA",
+      "weight": -0.0033395694031558747
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 31.860054016113605,
+      "day_return_usd": 0.009687852847949818,
+      "issuer_id": "PE_HUDBAY",
+      "market_value_usd": 3320.520040512085,
+      "price_local": 18.760000228881836,
+      "price_usd": 18.760000228881836,
+      "repriced": true,
+      "shares": 177.0,
+      "side": "LONG",
+      "ticker": "HBM",
+      "weight": 0.0033079666936104376
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 0.5399093627929457,
+      "day_return_usd": -0.00016468986466777746,
+      "issuer_id": "MX_FEMSA",
+      "market_value_usd": -3277.800041198731,
+      "price_local": 121.4000015258789,
+      "price_usd": 121.4000015258789,
+      "repriced": true,
+      "shares": -27.0,
+      "side": "SHORT",
+      "ticker": "FMX",
+      "weight": -0.003265408198809773
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 98.63990592956536,
+      "day_return_usd": 0.031088053458469433,
+      "issuer_id": "AR_IRSA",
+      "market_value_usd": 3271.559885025025,
+      "price_local": 11.9399995803833,
+      "price_usd": 11.9399995803833,
+      "repriced": true,
+      "shares": 274.0,
+      "side": "LONG",
+      "ticker": "IRS",
+      "weight": 0.003259191633773664
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 29.839971542358747,
+      "day_return_usd": 0.009216580748085068,
+      "issuer_id": "BR_GERDAU",
+      "market_value_usd": 3267.4800853729253,
+      "price_local": 4.380000114440918,
+      "price_usd": 4.380000114440918,
+      "repriced": true,
+      "shares": 746.0,
+      "side": "LONG",
+      "ticker": "GGB",
+      "weight": 0.00325512725795268
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 25.079976081848184,
+      "day_return_usd": 0.008042887730928872,
+      "issuer_id": "BR_STONE",
+      "market_value_usd": 3143.359992027278,
+      "price_local": 7.519999980926514,
+      "price_usd": 7.519999980926514,
+      "repriced": true,
+      "shares": 418.0,
+      "side": "LONG",
+      "ticker": "STNE",
+      "weight": 0.0031314764051387036
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 23.93989562988282,
+      "day_return_usd": -0.008634830884366673,
+      "issuer_id": "AR_PAMPA",
+      "market_value_usd": -2748.540069580079,
+      "price_local": 72.33000183105469,
+      "price_usd": 72.33000183105469,
+      "repriced": true,
+      "shares": -38.0,
+      "side": "SHORT",
+      "ticker": "PAM",
+      "weight": -0.002738149113782325
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": -17.07201001377187,
+      "day_return_usd": 0.006390356708928957,
+      "issuer_id": "BR_RUMO",
+      "market_value_usd": -2688.598935876599,
+      "price_local": 15.829999923706055,
+      "price_usd": 2.7977096106936523,
+      "repriced": true,
+      "shares": -961.0,
+      "side": "SHORT",
+      "ticker": "RAIL3.SA",
+      "weight": -0.0026784345897170577
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 9.282765883147823,
+      "day_return_usd": 0.003548899841145703,
+      "issuer_id": "BR_AMBEV",
+      "market_value_usd": 2624.9570025928087,
+      "price_local": 14.989999771118164,
+      "price_usd": 2.649252471640863,
+      "repriced": true,
+      "shares": 964.0,
+      "side": "LONG",
+      "ticker": "ABEV3.SA",
+      "weight": 0.0026150332570790266
+    },
+    {
+      "currency": "USD",
+      "day_pnl_usd": 46.920101165771584,
+      "day_return_usd": -0.018691628623032308,
+      "issuer_id": "AR_TGS",
+      "market_value_usd": -2463.299961090089,
+      "price_local": 24.149999618530273,
+      "price_usd": 24.149999618530273,
+      "repriced": true,
+      "shares": -102.0,
+      "side": "SHORT",
+      "ticker": "TGS",
+      "weight": -0.0024539873659070737
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 55.96183555866896,
+      "day_return_usd": -0.02353608377225347,
+      "issuer_id": "BR_RENNER",
+      "market_value_usd": -2321.7419532357094,
+      "price_local": 8.619999885559082,
+      "price_usd": 1.523452725220281,
+      "repriced": true,
+      "shares": -1524.0,
+      "side": "SHORT",
+      "ticker": "LREN3.SA",
+      "weight": -0.002312964523255018
+    },
+    {
+      "currency": "BRL",
+      "day_pnl_usd": 44.848275500730296,
+      "day_return_usd": 0.02122011337244456,
+      "issuer_id": "BR_VIVARA",
+      "market_value_usd": 2158.327817931835,
+      "price_local": 14.25,
+      "price_usd": 2.518468865731426,
+      "repriced": true,
+      "shares": 857.0,
+      "side": "LONG",
+      "ticker": "VIVA3.SA",
+      "weight": 0.002150168181038996
+    }
+  ],
+  "prev_record_hash": "0cd7c1a640b3ee6dff43e0362733b3e1f333e5ef8c96bec49d18f21865653d7f",
+  "record_hash": "8f2a0bb07d85c36a9395ee7ba374038fd253a9d7ed3c0f9eba4d48f2e93d824e",
+  "ret": 0.0021178762312288307,
+  "risk": {
+    "beta": 0.004096020466254305,
+    "drawdown": -0.005785189316036665,
+    "es_1d_99": 0.006362174203459914,
+    "ex_ante_vol": 0.03301681491337896,
+    "exposures": [
+      {
+        "gross": 0.08874618849967598,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.04397351530882554,
+        "name": "AR",
+        "net": -0.0007991578820249114,
+        "short": -0.044772673190850446
+      },
+      {
+        "gross": 0.6002218389816674,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.3025463668013239,
+        "name": "BR",
+        "net": 0.004870894620980441,
+        "short": -0.2976754721803434
+      },
+      {
+        "gross": 0.01852260876356037,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.011796832436571512,
+        "name": "CL",
+        "net": 0.005071056109582653,
+        "short": -0.006725776326988859
+      },
+      {
+        "gross": 0.04139016271600854,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.02315798917762549,
+        "name": "LATAM",
+        "net": 0.0049258156392424455,
+        "short": -0.018232173538383044
+      },
+      {
+        "gross": 0.09460417521656317,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.046549559703486995,
+        "name": "MX",
+        "net": -0.001505055809589196,
+        "short": -0.04805461551307619
+      },
+      {
+        "gross": 0.0050853418588398345,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.0050853418588398345,
+        "name": "PA",
+        "net": 0.0050853418588398345,
+        "short": 0.0
+      },
+      {
+        "gross": 0.023732498244313865,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.012492113928478972,
+        "name": "PE",
+        "net": 0.0012517296126440813,
+        "short": -0.011240384315834892
+      },
+      {
+        "gross": 0.004723714085247537,
+        "group": "country",
+        "limit": 0.02,
+        "long": 0.0,
+        "name": "UY",
+        "net": -0.004723714085247537,
+        "short": -0.004723714085247537
+      },
+      {
+        "gross": 0.05370901473095211,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.03507090051370796,
+        "name": "Communication Services",
+        "net": 0.01643278629646381,
+        "short": -0.018638114217244147
+      },
+      {
+        "gross": 0.09016248045846365,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.03916456322801539,
+        "name": "Consumer Discretionary",
+        "net": -0.011833354002432869,
+        "short": -0.050997917230448254
+      },
+      {
+        "gross": 0.04812385262722543,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.03202256491977906,
+        "name": "Consumer Staples",
+        "net": 0.015921277212332687,
+        "short": -0.016101287707446375
+      },
+      {
+        "gross": 0.07309539187346933,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.030881564528836496,
+        "name": "Energy",
+        "net": -0.011332262815796336,
+        "short": -0.04221382734463283
+      },
+      {
+        "gross": 0.19626840806599596,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.09503014106199276,
+        "name": "Financials",
+        "net": -0.006208125942010427,
+        "short": -0.1012382670040032
+      },
+      {
+        "gross": 0.037696516271743884,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.018183022142305612,
+        "name": "Health Care",
+        "net": -0.0013304719871326531,
+        "short": -0.019513494129438265
+      },
+      {
+        "gross": 0.12369488063187647,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.06983540847550816,
+        "name": "Industrials",
+        "net": 0.015975936319139836,
+        "short": -0.05385947215636832
+      },
+      {
+        "gross": 0.009313346857590712,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.004814579189167082,
+        "name": "Information Technology",
+        "net": 0.00031581152074345274,
+        "short": -0.00449876766842363
+      },
+      {
+        "gross": 0.13111918827897207,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.06461009467342466,
+        "name": "Materials",
+        "net": -0.0018989989321227577,
+        "short": -0.06650909360554742
+      },
+      {
+        "gross": 0.010096318818469882,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.010096318818469882,
+        "name": "Real Estate",
+        "net": 0.010096318818469882,
+        "short": 0.0
+      },
+      {
+        "gross": 0.10374712975111718,
+        "group": "sector",
+        "limit": 0.025,
+        "long": 0.04589256166394519,
+        "name": "Utilities",
+        "net": -0.011962006423226807,
+        "short": -0.057854568087171994
+      },
+      {
+        "gross": 0.007384829488773781,
+        "group": "style",
+        "limit": 0.1,
+        "long": 0.0,
+        "name": "beta",
+        "net": -0.007384829488773781,
+        "short": 0.0
+      },
+      {
+        "gross": 0.05634416067997074,
+        "group": "style",
+        "limit": 0.1,
+        "long": 0.0,
+        "name": "size",
+        "net": -0.05634416067997074,
+        "short": 0.0
+      },
+      {
+        "gross": 0.005474580033842418,
+        "group": "style",
+        "limit": 0.1,
+        "long": 0.0,
+        "name": "momentum",
+        "net": -0.005474580033842418,
+        "short": 0.0
+      },
+      {
+        "gross": 0.056602219193355036,
+        "group": "style",
+        "limit": 0.1,
+        "long": 0.0,
+        "name": "resvol",
+        "net": 0.056602219193355036,
+        "short": 0.0
+      },
+      {
+        "gross": 0.030596717466423045,
+        "group": "style",
+        "limit": 0.1,
+        "long": 0.0,
+        "name": "value",
+        "net": -0.030596717466423045,
+        "short": 0.0
+      },
+      {
+        "gross": 0.027585739582080916,
+        "group": "style",
+        "limit": 0.1,
+        "long": 0.0,
+        "name": "liquidity",
+        "net": -0.027585739582080916,
+        "short": 0.0
+      },
+      {
+        "gross": 0.00786902537457726,
+        "group": "style",
+        "limit": 0.1,
+        "long": 0.0,
+        "name": "fx_sens",
+        "net": 0.00786902537457726,
+        "short": 0.0
+      }
+    ],
+    "factor_vol": 0.0068055521838099944,
+    "gross": 0.8770265283658766,
+    "long_exposure": 0.4456017192151522,
+    "max_days_to_liquidate": 0.3206952619474711,
+    "n_long": 46,
+    "n_short": 51,
+    "net": 0.014176910064427811,
+    "pct_gross_liquid_1d": 1.0000000000000002,
+    "realized_vol_21d": 0.04326626238815892,
+    "realized_vol_63d": null,
+    "short_exposure": -0.43142480915072445,
+    "specific_vol": 0.032307809063719606,
+    "squeeze_high_shorts": 1,
+    "var_1d_99": 0.005480681808560651
+  },
+  "track_record_type": "paper trading com preços reais (execução hipotética no fechamento)"
+}

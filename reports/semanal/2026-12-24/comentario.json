@@ -1,0 +1,26 @@
+{
+  "mind": "codex",
+  "resumo": "A carteira simulada registrou {{fact:semana.ret}} na semana encerrada em 24/12/2026, com P&L de {{fact:semana.pnl_usd}} e PL de {{fact:nav}}. Desde o início do mandato, o retorno foi de {{fact:itd.ret}}. Sem decisão gravada na data de montagem, a carteira anterior foi mantida. DADOS SIMULADOS, com preços reais e execução hipotética.",
+  "desempenho_semana": [
+    "Entre 21/12/2026 e 24/12/2026, o comprado contribuiu {{fact:semana.attr.lado.long}} e o vendido {{fact:semana.attr.lado.short}}. As ações responderam por {{fact:semana.attr.equity}}, com parcela específica de {{fact:semana.attr.specific}} e fatorial de {{fact:semana.attr.factor}}, esta estimada. O financiamento contribuiu {{fact:semana.attr.financing}}.",
+    "A semana de Natal teve liquidez reduzida e alternância entre recuperação e aversão a risco, conforme a cobertura pública do Money Times em 21/12/2026, do Estadão no UOL em 22/12/2026 e da Broadcast no InvesTalk em 23/12/2026. O IBGE divulgou o IPCA-15 em 23/12/2026. A B3 não negociou em 24/12/2026, conforme comunicado de 02/12/2026; linhas sem preço não foram reprecificadas no fechamento."
+  ],
+  "desempenho_desde_inicio": [
+    "Desde o início do mandato, o P&L foi de {{fact:itd.pnl_usd}}, com retorno de {{fact:itd.ret}}. A contribuição das ações foi de {{fact:itd.attr.equity}}, composta pela parcela específica de {{fact:itd.attr.specific}} e pela fatorial de {{fact:itd.attr.factor}}. O financiamento respondeu por {{fact:itd.attr.financing}}, o aluguel por {{fact:itd.attr.borrow}} e os custos de transação por {{fact:itd.attr.costs}}. Esses componentes não constituem prova isolada de valor agregado pela seleção."
+  ],
+  "atribuicao": [
+    "Na semana, Brasil contribuiu {{fact:semana.attr.pais.BR}} e Argentina {{fact:semana.attr.pais.AR}}, em dólar. Financeiro respondeu por {{fact:semana.attr.setor.Financials}}, indústria por {{fact:semana.attr.setor.Industrials}} e energia por {{fact:semana.attr.setor.Energy}}. Saúde contribuiu {{fact:semana.attr.setor.Health_Care}}.",
+    "Nas posições compradas, {{fact:semana.top.contrib.1.nome}} contribuiu {{fact:semana.top.contrib.1.contrib}}, {{fact:semana.top.contrib.2.nome}} contribuiu {{fact:semana.top.contrib.2.contrib}} e {{fact:semana.top.contrib.3.nome}} contribuiu {{fact:semana.top.contrib.3.contrib}}. Entre as posições vendidas, {{fact:semana.top.detrator.1.nome}} contribuiu {{fact:semana.top.detrator.1.contrib}}, {{fact:semana.top.detrator.2.nome}} contribuiu {{fact:semana.top.detrator.2.contrib}} e {{fact:semana.top.detrator.3.nome}} contribuiu {{fact:semana.top.detrator.3.contrib}}. A atribuição mede efeitos da exposição e não identifica causalidade econômica individual."
+  ],
+  "mudancas_carteira": [],
+  "risco_nova_carteira": [
+    "A carteira mantida encerrou com vol ex-ante de {{fact:risco.efetiva.vol}}, diante da meta de {{fact:risco.meta}} e do piso de {{fact:risco.banda_min}}, beta de {{fact:risco.efetiva.beta}} e fatia idiossincrática de {{fact:risco.efetiva.idio_kf}} na base do mandato. A exposição bruta foi de {{fact:risco.efetiva.gross}} e a líquida de {{fact:risco.efetiva.net}}, acima do limite do mandato; havia {{fact:risco.efetiva.n_long}} compradas e {{fact:risco.efetiva.n_short}} vendidas.",
+    "A liquidez estimada em estresse permite liquidar {{fact:liquidez.frac_1}} da exposição bruta no horizonte previsto pelo modelo, com custo estimado de {{fact:liquidez.custo_nav}} do PL. Permanecem o squeeze alto em Direcional vendida, a defasagem do aluguel, as lacunas de benchmarks e as limitações de preços e fundamentos retrospectivos."
+  ],
+  "execucao": [
+    "Sem decisão gravada em 24/12/2026, a carteira de 18/12/2026 foi mantida, sem negociação no fechamento. O giro foi de {{fact:exec.giro}} e o custo de execução de {{fact:exec.custos_usd}}. A taxa de execução aparece como {{fact:exec.taxa_execucao}}; sua ausência não equivale a uma execução recusada ou incompleta."
+  ],
+  "perspectivas": [
+    "O foco de risco permanece na exposição líquida acima do limite e no squeeze de Direcional. A próxima decisão deve considerar a liquidez da virada do ano e a qualidade dos insumos públicos. O resultado de uma semana curta, com mercados parcialmente fechados, não sustenta inferência de persistência das contribuições observadas."
+  ]
+}

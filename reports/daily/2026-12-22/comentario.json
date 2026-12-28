@@ -1,0 +1,16 @@
+{
+  "mind": "codex",
+  "headline": "CDP avança {{fact:day.ret}}; exposição líquida acima do limite",
+  "paragraphs": [
+    "A carteira simulada apresentou retorno de {{fact:day.ret}} em 22/12/2026 e P&L de {{fact:day.pnl_usd}}, encerrando com PL de {{fact:nav}}. O resultado no mês foi de {{fact:mtd.ret}} e, desde o início do mandato, de {{fact:itd.ret}}. DADOS SIMULADOS, com preços reais e execução hipotética.",
+    "O comprado contribuiu {{fact:attr.long}} e o vendido {{fact:attr.short}}. A atribuição específica respondeu por {{fact:attr.specific}} e a fatorial por {{fact:attr.factor}}, esta estimada. Brasil contribuiu {{fact:attr.country.BR}} e Argentina {{fact:attr.country.AR}}, em dólar; os efeitos de indústria e energia foram de {{fact:attr.sector.Industrials}} e {{fact:attr.sector.Energy}}, respectivamente.",
+    "Nas posições compradas, {{fact:top.contrib.1.name}} contribuiu {{fact:top.contrib.1.contrib}} e {{fact:top.contrib.2.name}} contribuiu {{fact:top.contrib.2.contrib}}. Na posição vendida, {{fact:top.contrib.3.name}} contribuiu {{fact:top.contrib.3.contrib}}. Entre os detratores, a posição comprada em {{fact:top.detract.1.name}} contribuiu {{fact:top.detract.1.contrib}}, a vendida em {{fact:top.detract.2.name}} contribuiu {{fact:top.detract.2.contrib}} e a comprada em {{fact:top.detract.3.name}} contribuiu {{fact:top.detract.3.contrib}}.",
+    "O contexto de 22/12/2026 foi de menor demanda por risco no exterior e giro reduzido na bolsa brasileira, conforme a cobertura pública do Estadão publicada pelo UOL. Em dólar, o ETF de emergentes EEM variou {{fact:mkt.EEM.ret_1d}} e o ETF brasileiro EWZ {{fact:mkt.EWZ.ret_1d}}. A contribuição positiva da carteira resulta das exposições efetivas e não constitui evidência de relação causal entre notícias e emissores.",
+    "A vol ex-ante ficou em {{fact:risk.ex_ante_vol}}, na banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}} e exposição bruta de {{fact:risk.gross}}. A exposição líquida de {{fact:risk.net}} excedeu o limite do mandato e exige acompanhamento de risco. O VaR diário foi de {{fact:risk.var_1d}} e o drawdown de {{fact:dd.current}}. Direcional permaneceu vendida, com risco de squeeze alto; as divergências de paridade de Braskem e CSN e a ausência do Merval permanecem limitações de dados."
+  ],
+  "risk_flags": [
+    "Exposição líquida de {{fact:risk.net}} acima do limite do mandato.",
+    "Direcional vendida com risco de squeeze alto; shorts nessa condição: {{fact:risk.squeeze_high_shorts}}.",
+    "Paridades de Braskem e CSN sob alerta; Merval ausente, revisões históricas não aplicadas e atribuição fatorial estimada."
+  ]
+}

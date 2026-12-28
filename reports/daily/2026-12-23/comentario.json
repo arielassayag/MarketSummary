@@ -1,0 +1,16 @@
+{
+  "mind": "codex",
+  "headline": "CDP avança {{fact:day.ret}}; comprado lidera contribuição",
+  "paragraphs": [
+    "A carteira simulada encerrou 23/12/2026 com retorno de {{fact:day.ret}}, P&L de {{fact:day.pnl_usd}} e PL de {{fact:nav}}. O acumulado no mês atingiu {{fact:mtd.ret}} e, desde o início do mandato, {{fact:itd.ret}}. DADOS SIMULADOS, com preços reais e execução hipotética.",
+    "O comprado contribuiu {{fact:attr.long}} e o vendido {{fact:attr.short}}. A parcela específica respondeu por {{fact:attr.specific}} e a fatorial por {{fact:attr.factor}}, esta estimada. Brasil contribuiu {{fact:attr.country.BR}} e México {{fact:attr.country.MX}}, em dólar. No recorte setorial, energia respondeu por {{fact:attr.sector.Energy}} e serviços de comunicação por {{fact:attr.sector.Communication_Services}}.",
+    "Nas posições compradas, {{fact:top.contrib.1.name}} contribuiu {{fact:top.contrib.1.contrib}} e {{fact:top.contrib.2.name}} contribuiu {{fact:top.contrib.2.contrib}}. Na posição vendida, {{fact:top.contrib.3.name}} contribuiu {{fact:top.contrib.3.contrib}}. Entre os detratores, a vendida em {{fact:top.detract.1.name}} contribuiu {{fact:top.detract.1.contrib}}, a comprada em {{fact:top.detract.2.name}} contribuiu {{fact:top.detract.2.contrib}} e a vendida em {{fact:top.detract.3.name}} contribuiu {{fact:top.detract.3.contrib}}.",
+    "O IBGE divulgou o IPCA-15 de dezembro em 23/12/2026. A sessão também foi marcada por recuperação das bolsas, conforme a cobertura pública da Broadcast no InvesTalk do Banco do Brasil daquela data. Como referências em dólar, o ETF brasileiro EWZ variou {{fact:mkt.EWZ.ret_1d}} e o ETF latino-americano ILF {{fact:mkt.ILF.ret_1d}}; o futuro de Brent variou {{fact:mkt.BZ_F.ret_1d}}. O contexto macroeconômico não identifica, isoladamente, a causa dos resultados individuais.",
+    "A vol ex-ante ficou em {{fact:risk.ex_ante_vol}}, na banda de {{fact:mandate.vol_band_min}} a {{fact:mandate.vol_band_max}}, com beta de {{fact:risk.beta}}. A exposição bruta foi de {{fact:risk.gross}} e a líquida de {{fact:risk.net}}, acima do limite do mandato. O VaR diário ficou em {{fact:risk.var_1d}} e o drawdown em {{fact:dd.current}}. O squeeze alto em Direcional vendida e as divergências de paridade de Braskem e CSN seguem como pontos de acompanhamento."
+  ],
+  "risk_flags": [
+    "Exposição líquida de {{fact:risk.net}} acima do limite do mandato.",
+    "Direcional vendida com risco de squeeze alto; shorts nessa condição: {{fact:risk.squeeze_high_shorts}}.",
+    "Merval sem barra; paridades de Braskem e CSN sob alerta; câmbio sem fixing oficial e revisões históricas não aplicadas."
+  ]
+}

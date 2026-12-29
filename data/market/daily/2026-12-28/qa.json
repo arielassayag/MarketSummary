@@ -1,0 +1,2355 @@
+{
+  "adr_parity": {
+    "ars_implied_ccl_premium": 0.08187108744693972,
+    "pairs": [
+      {
+        "adr": "ABEV",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.02688032587864131,
+        "dev_median": -0.017493664229359607,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "ABEV3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "AMX",
+        "adr_ratio": 20.0,
+        "currency": "MXN",
+        "dev_last": -0.003056627442877824,
+        "dev_median": -0.0006044341776227369,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "AMXB.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "ASR",
+        "adr_ratio": 10.0,
+        "currency": "MXN",
+        "dev_last": -0.004576623656114109,
+        "dev_median": -0.0019198079447709238,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "ASURB.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "BAK",
+        "adr_ratio": 2.0,
+        "currency": "BRL",
+        "dev_last": -0.1172527957013918,
+        "dev_median": -0.0020218067593386624,
+        "flagged": true,
+        "last_date": "2026-12-28",
+        "local": "BRKM5.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "BBD",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.011560618935356204,
+        "dev_median": -0.009481753708963592,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "BBDC4.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "BCH",
+        "adr_ratio": 200.0,
+        "currency": "CLP",
+        "dev_last": -0.008038515113577782,
+        "dev_median": -0.005034565688664561,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "CHILE.SN",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "BMA",
+        "adr_ratio": 10.0,
+        "currency": "ARS",
+        "dev_last": -0.0628738986019366,
+        "dev_median": -0.0782279601445875,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "BMA.BA",
+        "n_common": 20,
+        "reference_dev": -0.07567545560362812,
+        "tolerance": 0.05
+      },
+      {
+        "adr": "BSAC",
+        "adr_ratio": 400.0,
+        "currency": "CLP",
+        "dev_last": -0.012395992230355257,
+        "dev_median": -0.006950730259649096,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "BSANTANDER.SN",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "BSBR",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.009171816655443754,
+        "dev_median": -0.00122340012783817,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "SANB11.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "CIB",
+        "adr_ratio": 4.0,
+        "currency": "COP",
+        "dev_last": -0.013582740455692965,
+        "dev_median": -0.0065113510679172815,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "PFCIBEST.CL",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "CIG",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.016986321064122123,
+        "dev_median": -0.018701856803051864,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "CMIG4.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "CX",
+        "adr_ratio": 10.0,
+        "currency": "MXN",
+        "dev_last": -0.008605819763305211,
+        "dev_median": -0.004936260760064093,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "CEMEXCPO.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "EC",
+        "adr_ratio": 20.0,
+        "currency": "COP",
+        "dev_last": -0.00506289291817541,
+        "dev_median": -0.00599365738042229,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "ECOPETROL.CL",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "ELPC",
+        "adr_ratio": 4.0,
+        "currency": "BRL",
+        "dev_last": -0.0036741006883218574,
+        "dev_median": -0.002479548280517052,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "CPLE3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "EMBJ",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.0019079154831785905,
+        "dev_median": -0.001325148873670634,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "EMBJ3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "ENIC",
+        "adr_ratio": 50.0,
+        "currency": "CLP",
+        "dev_last": -0.020192629407092433,
+        "dev_median": 0.000984796645595254,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "ENELCHILE.SN",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "FMX",
+        "adr_ratio": 10.0,
+        "currency": "MXN",
+        "dev_last": -0.0028296601993659243,
+        "dev_median": -0.000548995564025212,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "FEMSAUBD.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "GGAL",
+        "adr_ratio": 10.0,
+        "currency": "ARS",
+        "dev_last": -0.0634163698707415,
+        "dev_median": -0.07532369913200221,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "GGAL.BA",
+        "n_common": 20,
+        "reference_dev": -0.07567545560362812,
+        "tolerance": 0.05
+      },
+      {
+        "adr": "GGB",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.0033196907268276954,
+        "dev_median": -0.0012250297315653524,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "GGBR4.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "ITUB",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.00809710747565251,
+        "dev_median": -0.0059831392085983315,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "ITUB4.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "KOF",
+        "adr_ratio": 10.0,
+        "currency": "MXN",
+        "dev_last": -0.0037025786092117485,
+        "dev_median": -0.0007290217219315109,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "KOFUBL.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "LTM",
+        "adr_ratio": 2000.0,
+        "currency": "CLP",
+        "dev_last": 0.008941145136256656,
+        "dev_median": -0.0010339377352991952,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "LTM.SN",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "OMAB",
+        "adr_ratio": 8.0,
+        "currency": "MXN",
+        "dev_last": -0.0032679080828208473,
+        "dev_median": 0.0008173320219755364,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "OMAB.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "PAC",
+        "adr_ratio": 10.0,
+        "currency": "MXN",
+        "dev_last": -0.0016576078374008762,
+        "dev_median": -0.0011165708695534682,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "GAPB.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "PAM",
+        "adr_ratio": 25.0,
+        "currency": "ARS",
+        "dev_last": -0.06109913408149026,
+        "dev_median": -0.07556096567821757,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "PAMP.BA",
+        "n_common": 20,
+        "reference_dev": -0.07567545560362812,
+        "tolerance": 0.05
+      },
+      {
+        "adr": "PBR",
+        "adr_ratio": 2.0,
+        "currency": "BRL",
+        "dev_last": -0.0059276328940911505,
+        "dev_median": -0.0033278302262453874,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "PETR3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "PBR-A",
+        "adr_ratio": 2.0,
+        "currency": "BRL",
+        "dev_last": -0.004330684818870778,
+        "dev_median": -0.000250963899950829,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "PETR4.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "SBS",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.004418971404191896,
+        "dev_median": -0.0037475766104764774,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "SBSP3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "SID",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": 0.007126080256019129,
+        "dev_median": -0.026983161253817445,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "CSNA3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "SQM",
+        "adr_ratio": 1.0,
+        "currency": "CLP",
+        "dev_last": -0.016166119785568922,
+        "dev_median": -0.008420001162106394,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "SQM-B.SN",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "SUZ",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.004412986978998168,
+        "dev_median": -0.0036675863429903033,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "SUZB3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "TIMB",
+        "adr_ratio": 5.0,
+        "currency": "BRL",
+        "dev_last": -0.00871795716351842,
+        "dev_median": -0.002889279965727576,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "TIMS3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "TV",
+        "adr_ratio": 5.0,
+        "currency": "MXN",
+        "dev_last": -0.012043424950381909,
+        "dev_median": -0.010513226362160955,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "TLEVISACPO.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "UGP",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.002828974506142057,
+        "dev_median": -0.004395025808309416,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "UGPA3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "VALE",
+        "adr_ratio": 1.0,
+        "currency": "BRL",
+        "dev_last": -0.008024856244566503,
+        "dev_median": -0.00376571342685994,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "VALE3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "VIV",
+        "adr_ratio": 2.0,
+        "currency": "BRL",
+        "dev_last": -0.005117114198211814,
+        "dev_median": -0.003279528933133047,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "VIVT3.SA",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "VTMX",
+        "adr_ratio": 10.0,
+        "currency": "MXN",
+        "dev_last": -0.0021598475760150615,
+        "dev_median": -0.0013504495836912933,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "VESTA.MX",
+        "n_common": 20,
+        "reference_dev": 0.0,
+        "tolerance": 0.03
+      },
+      {
+        "adr": "YPF",
+        "adr_ratio": 10.0,
+        "currency": "ARS",
+        "dev_last": -0.06439788915390443,
+        "dev_median": -0.07578994552903867,
+        "flagged": false,
+        "last_date": "2026-12-28",
+        "local": "YPFD.BA",
+        "n_common": 20,
+        "reference_dev": -0.07567545560362812,
+        "tolerance": 0.05
+      }
+    ]
+  },
+  "holiday_bars_dropped": {},
+  "is_synthetic": false,
+  "markets_closed": [],
+  "markets_traded": [
+    "AR",
+    "BR",
+    "CL",
+    "CO",
+    "MX",
+    "US"
+  ],
+  "n_price_rows": 281,
+  "price_only_returns": [],
+  "revisions": [
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000030650668193,
+      "ticker": "ABEV"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000070611413814,
+      "ticker": "ABEV3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 245.3000030517578,
+      "ratio": 0.9998777207065056,
+      "stored": 245.3300018310547,
+      "ticker": "AC.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 2.759865321265105,
+      "ticker": "AC.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000299992783956,
+      "ticker": "AERO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000228154232261,
+      "ticker": "AFYA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.077641252699608,
+      "ticker": "AG"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000620037387329,
+      "ticker": "AGRO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.00104129927277,
+      "ticker": "ALOS3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 13.65999984741211,
+      "ratio": 0.9970802947146046,
+      "stored": 13.699999809265137,
+      "ticker": "ALPEKA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 2.066978866113649,
+      "ticker": "ALPEKA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 57.0,
+      "ratio": 0.9987734414719023,
+      "stored": 57.06999969482422,
+      "ticker": "ALSEA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 2.056857706050333,
+      "ticker": "ALSEA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000162434475093,
+      "ticker": "AMX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 24.780000686645508,
+      "ratio": 0.9983884363952248,
+      "stored": 24.81999969482422,
+      "ticker": "AMXB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 4786.5,
+      "ratio": 0.9910143267518464,
+      "stored": 4829.89990234375,
+      "ticker": "ANDINA-B.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "ANDINA-B.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002421014405036,
+      "ticker": "ANIM3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.649931346869138,
+      "ticker": "ARCO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000367437191205,
+      "ticker": "ASAI3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0050432927821262,
+      "ticker": "ASR"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 504.75,
+      "ratio": 1.00045590064088,
+      "stored": 504.5199890136719,
+      "ticker": "ASURB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999665031410918,
+      "ticker": "ASURB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000334288443171,
+      "ticker": "AUAU3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000600800703483,
+      "ticker": "AUGO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002644946702512,
+      "ticker": "AXIA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0059319214990576,
+      "ticker": "AZZA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002570250581828,
+      "ticker": "B3SA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 0.5730000138282776,
+      "ratio": 1.0001745794980206,
+      "stored": 0.5728999972343445,
+      "ticker": "BAK"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000582369727127,
+      "ticker": "BAK"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000166345988566,
+      "ticker": "BAP"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 53.70000076293945,
+      "ratio": 0.9994416754224371,
+      "stored": 53.72999954223633,
+      "ticker": "BBAJIOO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.8522416441778398,
+      "ticker": "BBAJIOO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000053142304464,
+      "ticker": "BBAR"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0013217921298294,
+      "ticker": "BBAS3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.002596066266476,
+      "ticker": "BBD"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000795531763262,
+      "ticker": "BBDC3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001034911602762,
+      "ticker": "BBDC4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0003895835108778,
+      "ticker": "BBSE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9998739413942082,
+      "ticker": "BCH"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 60910.0,
+      "ratio": 1.0236974789915967,
+      "stored": 59500.0,
+      "ticker": "BCI.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "BCI.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0016490311941735,
+      "ticker": "BEEF3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 75.9000015258789,
+      "ratio": 1.0003953971030828,
+      "stored": 75.87000274658203,
+      "ticker": "BIMBOA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9983122512480535,
+      "ticker": "BIMBOA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9998801641750802,
+      "ticker": "BLX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001972469642806,
+      "ticker": "BMA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.7153473464702413,
+      "ticker": "BOLSAA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.001245834241754,
+      "ticker": "BRAP4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001664336595433,
+      "ticker": "BRAV3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000315955766192,
+      "ticker": "BRKM5.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0005277044854881,
+      "ticker": "BRSR6.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999764218291944,
+      "ticker": "BSAC"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 79.48999786376953,
+      "ratio": 1.0230373357249898,
+      "stored": 77.69999694824219,
+      "ticker": "BSANTANDER.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "BSANTANDER.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999850089696332,
+      "ticker": "BSBR"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000144302226583,
+      "ticker": "BVN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9998319610149554,
+      "ticker": "CAAP"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.012033004813202,
+      "ticker": "CBAV3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0016288801372077,
+      "ticker": "CEAB3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 18.0,
+      "ratio": 0.9955752254400643,
+      "stored": 18.079999923706055,
+      "ticker": "CEMEXCPO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999722076168239,
+      "ticker": "CEMEXCPO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 2123.0,
+      "ratio": 1.020673076923077,
+      "stored": 2080.0,
+      "ticker": "CENCOMALLS.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "CENCOMALLS.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 1705.0,
+      "ratio": 1.0492307692307692,
+      "stored": 1625.0,
+      "ticker": "CENCOSUD.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "CENCOSUD.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002897603620156,
+      "ticker": "CEPU"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 118.06999969482422,
+      "ratio": 1.0048510612325465,
+      "stored": 117.5,
+      "ticker": "CHDRAUIB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 3.0858674689752617,
+      "ticker": "CHDRAUIB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 190.50999450683594,
+      "ratio": 1.0219944786448172,
+      "stored": 186.41000366210938,
+      "ticker": "CHILE.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "CHILE.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999929379029809,
+      "ticker": "CIB"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000042612088562,
+      "ticker": "CIG"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002891233216744,
+      "ticker": "CMIG4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0091592937599876,
+      "ticker": "CMIN3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 924.0,
+      "ratio": 1.0098360655737706,
+      "stored": 915.0,
+      "ticker": "CMPC.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "CMPC.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0007604194122048,
+      "ticker": "COGN3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "COLBUN.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 6321.0,
+      "ratio": 1.0033333333333334,
+      "stored": 6300.0,
+      "ticker": "COPEC.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "COPEC.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9998641234321484,
+      "ticker": "CPA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001559332605645,
+      "ticker": "CPFE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001172936098974,
+      "ticker": "CPLE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9998675876000407,
+      "ticker": "CRESY"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002205744321382,
+      "ticker": "CSAN3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002811323522223,
+      "ticker": "CSMG3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0098295088635054,
+      "ticker": "CSNA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000759685996454,
+      "ticker": "CURY3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0583036260467864,
+      "ticker": "CVCB3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000549469038271,
+      "ticker": "CX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.00021922212682,
+      "ticker": "CXSE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.003146538807312,
+      "ticker": "CYRE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000691838040714,
+      "ticker": "DIRR3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0004343672394023,
+      "ticker": "DLO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000184413642637,
+      "ticker": "EC"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 2150.0,
+      "ratio": 1.018957345971564,
+      "stored": 2110.0,
+      "ticker": "ECL.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "ECL.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0066267443814916,
+      "ticker": "ECOPETROL.CL"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000132980491763,
+      "ticker": "EGIE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 514.9000244140625,
+      "ratio": 1.0092516990200375,
+      "stored": 510.17999267578125,
+      "ticker": "EISA.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "EISA.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999837593070244,
+      "ticker": "ELPC"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000097850542171,
+      "ticker": "EMBJ"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0012375181360416,
+      "ticker": "EMBJ3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 79.9000015258789,
+      "ratio": 0.9673123850106594,
+      "stored": 82.5999984741211,
+      "ticker": "ENELAM.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "ENELAM.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 86.25,
+      "ratio": 1.0280095164646241,
+      "stored": 83.9000015258789,
+      "ticker": "ENELCHILE.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "ENELCHILE.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.013979566177087,
+      "ticker": "ENEV3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000146853660328,
+      "ticker": "ENIC"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000380534052362,
+      "ticker": "EQTL3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0155413376333342,
+      "ticker": "ERO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0237661830831595,
+      "ticker": "EXK"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 6401.0,
+      "ratio": 1.00015625,
+      "stored": 6400.0,
+      "ticker": "FALABELLA.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "FALABELLA.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 246.52000427246094,
+      "ratio": 0.9974105867447576,
+      "stored": 247.16000366210938,
+      "ticker": "FEMSAUBD.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 3.224150033635732,
+      "ticker": "FEMSAUBD.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 86.80000305175781,
+      "ratio": 0.9973572821927492,
+      "stored": 87.02999877929688,
+      "ticker": "FIBRAPL14.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.8704138505715557,
+      "ticker": "FIBRAPL14.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 16.579999923706055,
+      "ratio": 0.9975932061668181,
+      "stored": 16.6200008392334,
+      "ticker": "FMTY14.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.8682565354806349,
+      "ticker": "FMTY14.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000165634213403,
+      "ticker": "FMX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.007390045370059,
+      "ticker": "FSM"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 35.06999969482422,
+      "ratio": 1.0008561295237748,
+      "stored": 35.040000915527344,
+      "ticker": "FUNO11.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999827657153801,
+      "ticker": "FUNO11.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 450.04998779296875,
+      "ratio": 0.9925675410547296,
+      "stored": 453.4200134277344,
+      "ticker": "GAPB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9997810275209505,
+      "ticker": "GAPB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 171.77000427246094,
+      "ratio": 1.0005825485208966,
+      "stored": 171.6699981689453,
+      "ticker": "GCARSOA1.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 3.1779772972330473,
+      "ticker": "GCARSOA1.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 165.02000427246094,
+      "ratio": 1.0010920161281813,
+      "stored": 164.83999633789062,
+      "ticker": "GCC.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.4868949746965665,
+      "ticker": "GCC.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 37.439998626708984,
+      "ratio": 0.9997329202663097,
+      "stored": 37.45000076293945,
+      "ticker": "GENTERA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999882795426742,
+      "ticker": "GENTERA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 41.560001373291016,
+      "ratio": 1.0053217518115891,
+      "stored": 41.34000015258789,
+      "ticker": "GFINBURO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.5260927186335842,
+      "ticker": "GFINBURO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 201.36000061035156,
+      "ratio": 1.0028887430749127,
+      "stored": 200.77999877929688,
+      "ticker": "GFNORTEO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9997587237322926,
+      "ticker": "GFNORTEO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000049846179222,
+      "ticker": "GGAL"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999963891171602,
+      "ticker": "GGB"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000252792785753,
+      "ticker": "GLOB"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 205.0,
+      "ratio": 1.002101934107573,
+      "stored": 204.57000732421875,
+      "ticker": "GMEXICOB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999100306837763,
+      "ticker": "GMEXICOB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000314696318053,
+      "ticker": "GOAU4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999093604161462,
+      "ticker": "GPRK"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 304.2699890136719,
+      "ratio": 0.9956804629076954,
+      "stored": 305.5899963378906,
+      "ticker": "GRUMAB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 4.610592748228374,
+      "ticker": "GRUMAB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0059716691589857,
+      "ticker": "GRUPOSURA.CL"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0035620052770449,
+      "ticker": "GTE"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002234977396252,
+      "ticker": "HAPV3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.20758422355037,
+      "ticker": "HBM"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000624335588816,
+      "ticker": "IFS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.001065440149984,
+      "ticker": "INTR"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0012251148545177,
+      "ticker": "IRBR3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002287108332697,
+      "ticker": "IRS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0066003803928214,
+      "ticker": "ISAE4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 23891.0,
+      "ratio": 1.0166382978723405,
+      "stored": 23500.0,
+      "ticker": "ITAUCL.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "ITAUCL.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000113884363212,
+      "ticker": "ITSA4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999985227386117,
+      "ticker": "ITUB"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000068870523416,
+      "ticker": "ITUB3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002328058526753,
+      "ticker": "ITUB4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999961006618476,
+      "ticker": "JBS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000836385660312,
+      "ticker": "JHSF3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 36.65999984741211,
+      "ratio": 0.9997273432769989,
+      "stored": 36.66999816894531,
+      "ticker": "KIMBERA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 2.9027211206013375,
+      "ticker": "KIMBERA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000978633175666,
+      "ticker": "KLBN4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000620703000918,
+      "ticker": "KOF"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 226.2100067138672,
+      "ratio": 0.9986314782237913,
+      "stored": 226.52000427246094,
+      "ticker": "KOFUBL.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 5.757937603596855,
+      "ticker": "KOFUBL.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 13.399999618530273,
+      "ratio": 0.995542316534424,
+      "stored": 13.460000038146973,
+      "ticker": "LABB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.4175070064492201,
+      "ticker": "LABB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0240509239697584,
+      "ticker": "LAR"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999894300080707,
+      "ticker": "LILAK"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000050287476742,
+      "ticker": "LOMA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000421525500787,
+      "ticker": "LREN3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0671447579540563,
+      "ticker": "LTM"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 25.6299991607666,
+      "ratio": 1.014246090086331,
+      "stored": 25.270000457763672,
+      "ticker": "LTM.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "LTM.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0005848108668491,
+      "ticker": "LWSA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 3301.10009765625,
+      "ratio": 1.0232796334954277,
+      "stored": 3226.0,
+      "ticker": "MALLPLAZA.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "MALLPLAZA.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002956597153783,
+      "ticker": "MBRF3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001213076969733,
+      "ticker": "MDIA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000297265160523,
+      "ticker": "MDNE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 61.189998626708984,
+      "ratio": 0.9890092077434102,
+      "stored": 61.869998931884766,
+      "ticker": "MEGACPO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.4353999493490668,
+      "ticker": "MEGACPO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002022620188402,
+      "ticker": "MELI"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0011897238922682,
+      "ticker": "MGLU3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.001738547416347,
+      "ticker": "MOVI3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0007323848444007,
+      "ticker": "MRVE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000148151613683,
+      "ticker": "NATU3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000013420747133,
+      "ticker": "NEXA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002960820488702,
+      "ticker": "NU"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9996986590326955,
+      "ticker": "OMAB"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 244.41000366210938,
+      "ratio": 0.9950737257587647,
+      "stored": 245.6199951171875,
+      "ticker": "OMAB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 2.650221522735321,
+      "ticker": "OMAB.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000124584717608,
+      "ticker": "ONCO3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.6559789765820199,
+      "ticker": "ORBIA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000009096366911,
+      "ticker": "ORVR3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0198850696632578,
+      "ticker": "PAAS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000147756320277,
+      "ticker": "PAC"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000034274209925,
+      "ticker": "PAGS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000179782866326,
+      "ticker": "PAM"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 3585.10009765625,
+      "ratio": 1.030941796594177,
+      "stored": 3477.5,
+      "ticker": "PARAUCO.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "PARAUCO.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000045934772623,
+      "ticker": "PASS3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.00000976278681,
+      "ticker": "PAX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0029228647018775,
+      "ticker": "PBR"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000393305670524,
+      "ticker": "PBR-A"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0111616824041512,
+      "ticker": "PCAR3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 664.0599975585938,
+      "ratio": 0.9951595549534573,
+      "stored": 667.2899780273438,
+      "ticker": "PE&OLES.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 2.951020543807828,
+      "ticker": "PE&OLES.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000072118851868,
+      "ticker": "PETR3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0004959342429602,
+      "ticker": "PETR4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 2.6203830242156982,
+      "ratio": 0.9888237471374027,
+      "stored": 2.6500000953674316,
+      "ticker": "PGMN3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0123234675959203,
+      "ticker": "PGMN3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000074424143192,
+      "ticker": "PICS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000941176470588,
+      "ticker": "PINE4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 307.9700012207031,
+      "ratio": 0.9945423935238006,
+      "stored": 309.6600036621094,
+      "ticker": "PINFRA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.999990158899332,
+      "ticker": "PINFRA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0003454231433506,
+      "ticker": "PLPL3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000707573870713,
+      "ticker": "POMO4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002716913586167,
+      "ticker": "PRIO3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000351741118536,
+      "ticker": "PSSA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 191.22000122070312,
+      "ratio": 0.9963526628026227,
+      "stored": 191.9199981689453,
+      "ticker": "Q.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9998487969256145,
+      "ticker": "Q.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 150.6199951171875,
+      "ratio": 1.0026627206313006,
+      "stored": 150.22000122070312,
+      "ticker": "RA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.7540077603257849,
+      "ticker": "RA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.001188122246505,
+      "ticker": "RADL3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000513522766176,
+      "ticker": "RAPT4.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000040442514642,
+      "ticker": "RDOR3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0008721992385936,
+      "ticker": "RENT3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000336322869955,
+      "ticker": "SAUD3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0015650936684848,
+      "ticker": "SBFG3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999978064038593,
+      "ticker": "SBS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000004401251716,
+      "ticker": "SCCO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.004766152850984,
+      "ticker": "SGML"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 0.49000000953674316,
+      "ratio": 0.991902877728006,
+      "stored": 0.49399998784065247,
+      "ticker": "SID"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000137681587842,
+      "ticker": "SID"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 21.200000762939453,
+      "ratio": 1.003312901322913,
+      "stored": 21.1299991607666,
+      "ticker": "SIGMAFA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9995514904018007,
+      "ticker": "SIGMAFA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0004892906508789,
+      "ticker": "SIMH3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0011810733003617,
+      "ticker": "SLCE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000414800066368,
+      "ticker": "SMTO3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000299557415098,
+      "ticker": "SQM"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 49880.0,
+      "ratio": 1.0280296784830998,
+      "stored": 48520.0,
+      "ticker": "SQM-B.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": null,
+      "ticker": "SQM-B.SN"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0002385870095403,
+      "ticker": "STNE"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.00012959906143,
+      "ticker": "SUPV"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000027010066652,
+      "ticker": "SUZ"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001479392068486,
+      "ticker": "SUZB3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000611070015759,
+      "ticker": "TEND3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000801018486485,
+      "ticker": "TEO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999653316461401,
+      "ticker": "TGS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000213616088174,
+      "ticker": "TIGO"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.99990274813302,
+      "ticker": "TIMB"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 7.539999961853027,
+      "ratio": 1.0080213827040836,
+      "stored": 7.480000019073486,
+      "ticker": "TLEVISACPO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 2.013993705678768,
+      "ticker": "TLEVISACPO.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000347947112038,
+      "ticker": "TOTS3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0011566711005726,
+      "ticker": "TTEN3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000430848772081,
+      "ticker": "TUPY3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000254059759475,
+      "ticker": "TV"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0080572834829276,
+      "ticker": "TX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999921263414746,
+      "ticker": "UGP"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000952752979735,
+      "ticker": "UGPA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.001269360661465,
+      "ticker": "USIM5.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.02607318928317,
+      "ticker": "VALE"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.001880215839394,
+      "ticker": "VALE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000518067607823,
+      "ticker": "VAMO3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000337585978929,
+      "ticker": "VBBR3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 69.69000244140625,
+      "ratio": 0.999713145268555,
+      "stored": 69.70999908447266,
+      "ticker": "VESTA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.999991593717587,
+      "ticker": "VESTA.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001641840899955,
+      "ticker": "VIST"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000147849164283,
+      "ticker": "VIV"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000345083423918,
+      "ticker": "VIVA3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0004165191494678,
+      "ticker": "VIVT3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000003646986313,
+      "ticker": "VLRS"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0001034204207813,
+      "ticker": "VTEX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0004885396734926,
+      "ticker": "VTMX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0039779535106639,
+      "ticker": "VULC3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "close",
+      "new": 49.22999954223633,
+      "ratio": 0.9993910113617734,
+      "stored": 49.2599983215332,
+      "ticker": "WALMEX.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9999937784460637,
+      "ticker": "WALMEX.MX"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000131511893607,
+      "ticker": "WEGE3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.000088034742151,
+      "ticker": "XP"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000686860361288,
+      "ticker": "YDUQ3.SA"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 1.0000535094558853,
+      "ticker": "YPF"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "volume",
+      "ratio": 0.9995551467912804,
+      "ticker": "YPFD.BA"
+    }
+  ],
+  "session_date": "2026-12-28"
+}

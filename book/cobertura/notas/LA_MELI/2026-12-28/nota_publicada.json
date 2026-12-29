@@ -1,0 +1,366 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-28",
+  "hashes": {
+    "contexto": "c7b1d068a8ac9e976891cee84817cc4e685f76e964dc090db2dd8275dd44b0e0",
+    "factbook": "8d9940b7e0fc2b29df990395d690a2abe4dcbd7f2a3d1299a378ee43b20caa26",
+    "nota_json": "02a7c49323ae40fe3d12e9565a91dc621ee0cde93855e340bd16d5456a3fbfd7"
+  },
+  "is_synthetic": false,
+  "issuer_id": "LA_MELI",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-25",
+  "published_at": "2026-12-29T01:45:48.781058+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A expansão da rede pode antecipar custos. O teste econômico será a utilização rentável, preservando liquidez e retorno, em vez de avaliar apenas volume processado.",
+        "titulo": "Capacidade antes da demanda"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Implantação dos serviços bancários argentinos e divulgação dos compromissos de capital; data firme não confirmada em documento regulatório nesta consulta.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "tipo": "regulatorio"
+      }
+    ],
+    "cenarios": {
+      "base": "Hipótese qualitativa: investimento antecede monetização e limita visibilidade. Alvo Em revisão.",
+      "otimista": "Hipótese qualitativa: retenção rentável e disciplina de financiamento confirmam a integração. Referência quantitativa Em revisão.",
+      "pessimista": "Hipótese qualitativa: subsídios persistentes e perdas absorvem a monetização. Referência Em revisão."
+    },
+    "comentario_valuation": "P/L à frente 28,3x, ke 12,97% e WACC 11,66% precisam de fluxos e perímetros coerentes. O consenso público US$ 2.129,68 não substitui o alvo próprio Em revisão nem comprova o que está precificado. Os pares setoriais são heterogêneos; múltiplos isolados não estabelecem desconto. Modelo de 18/12/2026, mercado até 24/12/2026.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A hipótese favorável seria invalidada se a retenção dependesse de subsídios permanentes ou financiamento recorrente sem melhora econômica. A cautela diminui com contribuição após incentivos e perdas comprovada.",
+        "titulo": "Frequência sem retorno incremental"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-24",
+    "dados_simulados": false,
+    "data": "2026-12-28",
+    "ficha": [
+      {
+        "fato": "val.LA_MELI.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 1.445,32"
+      },
+      {
+        "fato": "val.LA_MELI.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.LA_MELI.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,97%"
+      },
+      {
+        "fato": "val.LA_MELI.wacc",
+        "rotulo": "WACC",
+        "valor": "11,66%"
+      },
+      {
+        "fato": "val.LA_MELI.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.LA_MELI.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.LA_MELI.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "28,3x"
+      },
+      {
+        "fato": "val.LA_MELI.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "8,9x"
+      },
+      {
+        "fato": "val.LA_MELI.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 2.129,68"
+      },
+      {
+        "fato": "val.LA_MELI.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "Em revisão"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F1",
+        "instituicao": "MercadoLibre",
+        "publicado_em": "2026-11-04",
+        "tipo": "Relações com investidores",
+        "titulo": "Carta aos acionistas e conciliação de liquidez",
+        "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwL2U4NTk0MzRjLTVkZDQtNGVhMi05ODljLWFkMjdhYjU4ZjRhYi9MZXR0ZXJfdG9fU2hhcmVob2xkZXJzLnBkZg"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F2",
+        "instituicao": "SEC / MercadoLibre",
+        "publicado_em": "2026-11-05",
+        "tipo": "Regulador",
+        "titulo": "Demonstrações trimestrais e política de projeções",
+        "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F3",
+        "instituicao": "EFE",
+        "publicado_em": "2026-12-02",
+        "tipo": "Imprensa",
+        "titulo": "Autorização bancária argentina e implantação futura",
+        "url": "https://efe.com/economia/2026-12-02/mercado-libre-licencia-operar-banco-argentina/"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Retenção exige subsídio persistente sem retorno líquido.",
+      "Financiamento corporativo sustenta recorrência da liquidez.",
+      "Implantação bancária modifica materialmente capital comprometido."
+    ],
+    "governanca": "A segmentação geográfica e as restrições sobre recursos exigem avaliar retorno e transferibilidade por perímetro. Não presumimos que recursos de clientes ou de entidades reguladas possam remunerar a controladora. Direitos de controle não foram integralmente revalidados (SEC, 05/11/2026).",
+    "guidance": "sem guidance formal",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar contribuição logística após incentivos, perdas de crédito e origem da liquidez. Rever a neutralidade com evidência consistente de retorno incremental ou deterioração do financiamento.",
+        "titulo": "Contribuição e financiamento"
+      }
+    ],
+    "issuer_id": "LA_MELI",
+    "lacunas_de_dados": [
+      "Alvos, cenários, rating e retorno esperado permanecem em revisão.",
+      "Modelo de 18/12/2026, mercado até 24/12/2026; fechamento de 28/12/2026 pendente.",
+      "Documento bancário original inacessível nesta consulta; termos regulatórios integrais não confrontados.",
+      "Sem cronograma firme ou orçamento de implantação bancária confirmado.",
+      "Sem nova conciliação integral de safras de crédito.",
+      "Sem evidência suficiente sobre expectativas efetivamente precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Ecossistema regional de comércio eletrônico, logística e serviços financeiros. A integração pode elevar retenção e frequência, mas sua qualidade econômica depende de contribuição incremental após subsídios e capital comprometido. A leitura setorial não torna seus pares operacionais equivalentes (MercadoLibre, carta de 04/11/2026).",
+    "nome": "MercadoLibre",
+    "o_que_mudou": "Desde 16/12/2026 atualizamos os fatos disponíveis e renovamos a leitura da carta trimestral, das demonstrações e da notícia sobre a licença argentina. Não tratamos a autorização já analisada como evento novo. Mantemos neutralidade e baixa convicção. O documento bancário original não foi acessível nesta consulta; sua leitura não é afirmada.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_AFYA",
+        "nome": "Afya"
+      },
+      {
+        "issuer_id": "BR_ALPARGATAS",
+        "nome": "Alpargatas"
+      },
+      {
+        "issuer_id": "BR_AZZAS",
+        "nome": "Azzas 2154"
+      },
+      {
+        "issuer_id": "BR_COGNA",
+        "nome": "Cogna"
+      },
+      {
+        "issuer_id": "BR_CURY",
+        "nome": "Cury"
+      },
+      {
+        "issuer_id": "BR_CYRELA",
+        "nome": "Cyrela"
+      },
+      {
+        "issuer_id": "BR_DIRECIONAL",
+        "nome": "Direcional"
+      },
+      {
+        "issuer_id": "BR_GRENDENE",
+        "nome": "Grendene"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A carta do 3T26 descreve menor custo por envio e compressão da margem de frete. Julgamos que maior frequência só cria valor duradouro se remunerar incentivos e capacidade adicionada antes da demanda.",
+        "titulo": "Produtividade e margem têm bases distintas"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O fluxo de caixa livre ajustado é complementar à demonstração completa. Nossa avaliação preserva a separação entre recursos de clientes, crédito e financiamento corporativo antes de concluir que a expansão se autofinancia.",
+        "titulo": "Liquidez disponível exige conciliação"
+      }
+    ],
+    "publicada_em": "2026-12-29T01:45:48.781058+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A apresentação informa que a medida ajustada representa parcialmente a variação de recursos. Nossa leitura exige acompanhar crédito, financiamento e investimentos conjuntamente antes de concluir geração recorrente disponível.",
+        "titulo": "Conciliação de liquidez"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e convicção baixa. A integração entre comércio e serviços financeiros exige retorno líquido após incentivos, crédito e financiamento. A carta trimestral distingue produtividade logística de margem realizada. O preço de referência é US$ 1.445,32 e o alvo permanece Em revisão; não afirmamos margem de segurança sem referência própria disponível.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Subsídios e capacidade logística antecipada podem consumir a melhora de produtividade antes de gerar retorno suficiente."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Expansão de crédito e novas entidades podem exigir financiamento antes da monetização, pressionando liquidez disponível."
+      }
+    ],
+    "setor": "Consumo discricionário",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "MercadoLibre: produtividade logística ainda precisa remunerar incentivos e capital",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "A carta do 3T26 mantém crescimento acompanhado de pressão de frete, capacidade e marketing. O relatório trimestral declara não fornecer guidance tradicional de lucros. A ponte de liquidez acumulada não deve ser interpretada como fluxo isolado do trimestre (MercadoLibre/SEC, 04/11/2026 e 05/11/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A tese melhora com retenção que dispense subsídio permanente. Ganhos operacionais sem contribuição econômica persistente seriam insuficientes.",
+        "vetor": "Retenção rentável"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A notícia da autorização bancária amplia possibilidades comerciais, com implantação futura. Não presumimos receita imediata, capital livre para a controladora ou cronograma firme.",
+        "vetor": "Expansão bancária argentina"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

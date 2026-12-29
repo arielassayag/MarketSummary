@@ -1,0 +1,379 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-28",
+  "hashes": {
+    "contexto": "d0e4738df2230ca39afe5e3b648afe6fbc570138c3106905e5edc9eabec5479a",
+    "factbook": "fc21d3e3a64e4593ae75a565ead3229d93604d359572ec528152059584b58d97",
+    "nota_json": "854874c6008d6289757a9f034f9350e7c9fced548ae4f269695739615f2e95f3"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_PETROBRAS",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-04",
+  "published_at": "2026-12-29T01:41:47.270955+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A distinção entre projetos em implantação e em avaliação requer disciplina na aprovação e nos desembolsos. A hipótese favorável depende do retorno econômico realizado, não da dimensão do plano.",
+        "titulo": "Financiabilidade como teste"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-06-30",
+        "descricao": "Limite anunciado para a extensão excepcional da apuração comercial; avaliar transparência sobre o resultado econômico acumulado.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "tipo": "outro"
+      }
+    ],
+    "cenarios": {
+      "base": "Hipótese qualitativa: expansão exige desembolsos relevantes, com leitura neutra até prova de retorno. Alvo Em revisão.",
+      "otimista": "Hipótese qualitativa: execução industrial e disciplina comercial sustentam caixa residual e retorno do capital. Referência quantitativa Em revisão.",
+      "pessimista": "Hipótese qualitativa: margens ou projetos frustram a geração residual e limitam a flexibilidade financeira. Referência Em revisão."
+    },
+    "comentario_valuation": "Preço de referência R$ 40,09 e consenso público R$ 59,46 não substituem o alvo próprio Em revisão. EV/EBITDA de 3,3x exige cautela ao comparar produtores, distribuidores e grupos com arrendamentos distintos. Não atribuímos ao consenso a condição de expectativa já precificada. Modelo de 18/12/2026; mercado até 24/12/2026.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A leitura favorável seria invalidada por margens persistentes insuficientes ou investimento sem retorno. A ampliação do prazo comercial exige acompanhamento, mas não comprova esse desfecho.",
+        "titulo": "Integração pode absorver capital sem remunerá-lo"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-24",
+    "dados_simulados": false,
+    "data": "2026-12-28",
+    "ficha": [
+      {
+        "fato": "val.BR_PETROBRAS.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 40,09"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,55%"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.wacc",
+        "rotulo": "WACC",
+        "valor": "10,23%"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "3,3x"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,0x"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 59,46"
+      },
+      {
+        "fato": "val.BR_PETROBRAS.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "Em revisão"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F1",
+        "instituicao": "CVM / Petrobras",
+        "publicado_em": "2026-12-22",
+        "tipo": "Regulador",
+        "titulo": "Extensão temporária da apuração da estratégia comercial",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1604024&numSequencia=1128730&numVersao=1"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F2",
+        "instituicao": "CVM / Petrobras",
+        "publicado_em": "2026-11-23",
+        "tipo": "Regulador",
+        "titulo": "Plano de negócios e financiabilidade",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1592735&numSequencia=1117441&numVersao=1"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F3",
+        "instituicao": "Petrobras / BME",
+        "publicado_em": "2026-11-11",
+        "tipo": "Relações com investidores",
+        "titulo": "Desempenho financeiro trimestral",
+        "url": "https://www.bolsasymercados.es/dam/descargas/latibex/avisos-hr/2026/petrobras/2026-11-11-financial-performance-3q26.pdf"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Divulgação da realização comercial altera leitura de margem e caixa.",
+      "Retorno dos projetos diverge do custo de capital.",
+      "Novo resultado ou projeção formal altera financiabilidade do plano."
+    ],
+    "governanca": "O comunicado comercial prevê acompanhamento pelas instâncias de governança. Julgamos necessário avaliar a divulgação efetiva dos resultados econômicos e a disciplina de capital; aprovação formal não substitui comprovação de retorno (CVM, 22/12/2026 e 23/11/2026).",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar realização comercial, geração operacional, investimento, arrendamentos e dívida. Rever a neutralidade com evidência consistente de criação ou destruição de valor.",
+        "titulo": "Margem, caixa e compromissos"
+      }
+    ],
+    "issuer_id": "BR_PETROBRAS",
+    "lacunas_de_dados": [
+      "Alvo, cenários, retorno esperado e rating permanecem em revisão.",
+      "Modelo de 18/12/2026 e mercado até 24/12/2026; sem fechamento de 28/12/2026.",
+      "Sem conciliação integral atualizada de capital de giro e caixa distribuível.",
+      "Sem mensuração pública suficiente do efeito econômico da extensão comercial.",
+      "Sem revisão integral de teleconferência, governança e comunicações do intervalo.",
+      "Sem evidência para uma percepção variante sobre expectativas já precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Petrobras integra exploração, produção, refino e comercialização de energia. O plano aprovado em 23/11/2026 combina prioridade em petróleo e gás com diversificação. A integração oferece alternativas de monetização; sua contribuição econômica depende de execução, preços realizados e retorno do investimento (CVM, 23/11/2026).",
+    "nome": "Petrobras",
+    "o_que_mudou": "Desde a nota de 16/12/2026, incorporamos o fato relevante comercial de 22/12/2026 e atualizamos as referências de mercado disponíveis. Mantemos neutralidade e baixa convicção; o alvo continua em revisão. A atualização completa da cobertura e o fechamento de 28/12/2026 permanecem pendentes na data desta leitura.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_COSAN",
+        "nome": "Cosan"
+      },
+      {
+        "issuer_id": "BR_PRIO",
+        "nome": "PRIO"
+      },
+      {
+        "issuer_id": "BR_RECV",
+        "nome": "PetroRecôncavo"
+      },
+      {
+        "issuer_id": "BR_ULTRAPAR",
+        "nome": "Ultrapar"
+      },
+      {
+        "issuer_id": "BR_VIBRA",
+        "nome": "Vibra Energia"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O fato relevante de 22/12/2026 estende excepcionalmente a apuração comercial, mantendo as referências econômicas declaradas. Nossa avaliação exige comprovar sua tradução em margem e caixa; a extensão não demonstra, isoladamente, deterioração nem preservação da rentabilidade.",
+        "titulo": "Referência econômica e realização precisam convergir"
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.BR_PETROBRAS.pl_fwd",
+            "nome": "P/L à frente (consenso público)",
+            "valor": "3,3x"
+          },
+          {
+            "fato": "val.BR_PETROBRAS.pb",
+            "nome": "Preço sobre valor patrimonial",
+            "valor": "1,0x"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "P/L à frente de 3,3x e patrimônio a 1,0x não resolvem a financiabilidade do plano. Sem alvo vigente, mantemos baixa convicção relativa aos pares.",
+        "titulo": "Múltiplo baixo não substitui retorno do capital"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A integração industrial amplia alternativas comerciais. A tese será fortalecida se essa flexibilidade se converter em retorno e caixa, sem depender apenas da expansão de capacidade.",
+        "titulo": "Integração com disciplina econômica"
+      }
+    ],
+    "publicada_em": "2026-12-29T01:41:47.270955+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O relatório distingue desempenho e liquidez. Nossa leitura exige acompanhar recorrência, capital de giro e compromissos financeiros antes de extrapolar resultado ajustado para caixa distribuível.",
+        "titulo": "Separar resultado e disponibilidade financeira"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e convicção baixa. A extensão temporária da apuração comercial anunciada em 22/12/2026 exige acompanhar margem realizada e disciplina de caixa. A companhia afirma preservar as referências econômicas da estratégia. Julgamos que isso não basta para demonstrar retorno dos projetos ou recorrência da remuneração. O alvo permanece Em revisão; o modelo de 18/12/2026 e os preços até 24/12/2026 não incorporam uma atualização completa do fechamento de hoje.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Mudança na janela de apuração pode dificultar a leitura tempestiva da margem econômica. A documentação não permite quantificar esse efeito nesta nota."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Investimentos e arrendamentos podem consumir o caixa disponível à remuneração, mesmo com desempenho operacional favorável."
+      }
+    ],
+    "setor": "Energia",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Petrobras: prazo de apuração comercial amplia a exigência de transparência",
+    "tom_gestao": "não avaliado",
+    "ultimo_resultado": "O desempenho financeiro do 3T26 permanece referência documental. A separação entre resultado ajustado, itens não recorrentes, investimento e liquidez orienta nossa diligência. Esta atualização não reconcilia integralmente lucro, capital de giro e caixa distribuível, nem conclui pela recorrência da remuneração (Petrobras/BME, 11/11/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A verificação periódica da estratégia será relevante para avaliar disciplina comercial; não inferimos margem futura da alteração de prazo.",
+        "vetor": "Margem de comercialização"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "val.BR_PETROBRAS.ke",
+            "nome": "Custo de capital próprio",
+            "valor": "13,55%"
+          },
+          {
+            "fato": "val.BR_PETROBRAS.wacc",
+            "nome": "Custo médio ponderado de capital",
+            "valor": "10,23%"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Ke de 13,55% e WACC de 10,23% são referências distintas. O retorno deve ser confrontado com o custo e o fluxo correspondentes.",
+        "vetor": "Disciplina de investimento"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

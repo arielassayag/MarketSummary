@@ -1,0 +1,288 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-28",
+  "hashes": {
+    "contexto": "52ff6a841321628a7167f3715ca59e823846add7c68f5a2fb62c752507bca813",
+    "factbook": "860dc2edde95520e003083d8b0e3071928f40896af93864a0ed3a11ab0f34ee8",
+    "nota_json": "dfd01e494d87921371bf06b99e6d0a2016b4e08276ad29fba555b330d30a4429"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_JBS",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-01",
+  "published_at": "2026-12-29T02:01:08.027745+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A hipótese favorável exige caixa após encargos antes de inferir espaço para distribuições ou expansão. Linha disponível e geração recorrente não são intercambiáveis.",
+        "titulo": "Retorno antes de nova expansão"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [],
+    "cenarios": {
+      "base": "Hipótese: conversão gradual após obrigações; alvo R$ 127,73.",
+      "otimista": "Hipótese: margens e disciplina ampliam caixa atribuível; alvo R$ 142,16.",
+      "pessimista": "Hipótese: custos e financiamento absorvem retorno; alvo R$ 115,60. Probabilidades implícitas indisponíveis."
+    },
+    "comentario_valuation": "Confiança C e dispersão 49,26% limitam conclusões pontuais. Retorno total esperado +81,15% e WACC 9,43% são referências do modelo. Consenso R$ 94,43 não identifica expectativas precificadas. Bases de patrimônio, direitos do recibo e unidade da avaliação não foram integralmente conciliados. Pares de consumo têm ciclos diferentes do animal. Modelo de 18/12/2026, mercado até 24/12/2026.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A leitura favorável perde suporte se ganhos regionais forem absorvidos pelo capital do conjunto. A cautela enfraquece com geração atribuível persistente depois de investimento e financiamento.",
+        "titulo": "Diversificação pode não compensar o giro"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-24",
+    "dados_simulados": false,
+    "data": "2026-12-28",
+    "ficha": [
+      {
+        "fato": "val.BR_JBS.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 73,30"
+      },
+      {
+        "fato": "val.BR_JBS.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 127,73"
+      },
+      {
+        "fato": "val.BR_JBS.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+74,26%"
+      },
+      {
+        "fato": "val.BR_JBS.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_JBS.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_JBS.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 142,16"
+      },
+      {
+        "fato": "val.BR_JBS.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_JBS.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 115,60"
+      },
+      {
+        "fato": "val.BR_JBS.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_JBS.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "11,89%"
+      },
+      {
+        "fato": "val.BR_JBS.wacc",
+        "rotulo": "WACC",
+        "valor": "9,43%"
+      },
+      {
+        "fato": "val.BR_JBS.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_JBS.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+81,15%"
+      },
+      {
+        "fato": "val.BR_JBS.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+89,36%"
+      },
+      {
+        "fato": "val.BR_JBS.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "9,5x"
+      },
+      {
+        "fato": "val.BR_JBS.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "2,0x"
+      },
+      {
+        "fato": "val.BR_JBS.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 94,43"
+      },
+      {
+        "fato": "val.BR_JBS.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "+35,27%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F1",
+        "instituicao": "SEC / JBS N.V.",
+        "publicado_em": "2026-11-09",
+        "tipo": "Regulador",
+        "titulo": "Resultado trimestral e conciliações",
+        "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000009/a991earningsrelease3q26.htm"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F2",
+        "instituicao": "JBS N.V.",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Calendário de relações com investidores",
+        "url": "https://ir.jbsglobal.com/shareholder-information/ir-calendar/"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Caixa após encargos muda persistentemente.",
+      "Conciliação de unidade e direitos modifica a interpretação do alvo."
+    ],
+    "governanca": "Preservamos a distinção entre holding, subsidiárias, minoritários e recibo brasileiro. A disponibilidade do alvo não comprova a conciliação de todos os direitos econômicos. Controle e partes relacionadas não foram integralmente revalidados.",
+    "guidance": "sem guidance formal",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar margens por proteína, estoques, juros, investimentos e arrendamentos. Rever a visão se melhora comercial não se converter em caixa atribuível.",
+        "titulo": "Margens e caixa final"
+      }
+    ],
+    "issuer_id": "BR_JBS",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026, mercado até 24/12/2026; fechamento de 28/12/2026 pendente.",
+      "Probabilidades implícitas indisponíveis.",
+      "Direitos do recibo e bases de patrimônio sem conciliação integral.",
+      "Calendário público indica 01/03/2027; fato traz estimativa de 24/03/2027.",
+      "Financiamento comercial, contingências e eventos do intervalo sem revisão integral.",
+      "Sem evidência suficiente para percepção variante sobre expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Grupo de proteínas com atividades em diferentes geografias. Diversificação pode amortecer ciclos locais, mas nossa análise exige retorno por atividade e caixa atribuível depois de minoritários e financiamento. Ação americana e recibo brasileiro requerem conciliação própria (JBS/SEC, 09/11/2026).",
+    "nome": "JBS N.V.",
+    "o_que_mudou": "Desde 17/12/2026 atualizamos os fatos e renovamos a leitura do resultado e do calendário. Mantemos neutralidade e baixa convicção. O calendário público indica 01/03/2027, enquanto o fato de divulgação traz estimativa de 24/03/2027; a divergência é preservada, sem catalisador datado ou alteração das fontes originais.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_AMBEV",
+        "nome": "Ambev"
+      },
+      {
+        "issuer_id": "BR_ASSAI",
+        "nome": "Assaí Atacadista"
+      },
+      {
+        "issuer_id": "BR_MATEUS",
+        "nome": "Grupo Mateus"
+      },
+      {
+        "issuer_id": "BR_MBRF",
+        "nome": "MBRF (Marfrig+BRF)"
+      },
+      {
+        "issuer_id": "BR_MDIAS",
+        "nome": "M. Dias Branco"
+      },
+      {
+        "issuer_id": "BR_RAIADROGASIL",
+        "nome": "Raia Drogasil"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O 3T26 apresentou fluxo livre negativo, com pressão de EBITDA e estoques. Julgamos necessário que recuperação comercial alcance o caixa depois de juros, investimento e arrendamentos; capacidade de crédito disponível tem função distinta.",
+        "titulo": "Liquidez não substitui conversão"
+      }
+    ],
+    "publicada_em": "2026-12-29T02:01:08.027745+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Nossa diligência separa lucro ajustado e caixa após compromissos. Recuperação de uma divisão não demonstra melhora consolidada ou disponibilidade à controladora.",
+        "titulo": "Bases contábeis e usos de caixa"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e baixa convicção. O alvo R$ 127,73 ante R$ 73,30, potencial +74,26%, convive com rating Neutro. A leitura favorável exige geração atribuível depois de reinvestimento e encargos. A existência de alvo não encerra as lacunas de direitos, unidade e qualidade do caixa.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Custos de animais, restrições comerciais e giro podem ampliar a necessidade de financiamento apesar de crescimento da receita."
+      }
+    ],
+    "setor": "Consumo básico",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "JBS: conversão após giro e encargos segue o teste decisivo",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "A divulgação do 3T26 mostra pressão consolidada e consumo de giro, com fluxo livre negativo. A ponte de caixa considera juros, imobilizado e arrendamentos. A apresentação distingue IFRS e medidas USGAAP não auditadas; comparações devem preservar essa identificação. Não identificamos guidance agregado formal no documento (SEC, 09/11/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A hipótese exige confrontar margens por proteína com estoque e financiamento. Antecipação de demanda não constitui venda realizada nem retorno já distribuível.",
+        "vetor": "Ciclo animal e capital de giro"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

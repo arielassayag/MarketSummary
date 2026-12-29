@@ -1,0 +1,364 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-28",
+  "hashes": {
+    "contexto": "014aef5e5310a7736ad5b67bc05eb8aaefc895fbdb661ebcc88922cc750c1d16",
+    "factbook": "8f1594f2738a8e467ffa2932a8a926df37dbb4da8fcee1631ca7071b141e6106",
+    "nota_json": "2c011fce8cb2140f3d689e8ae23bc67701207d0a6f8b35500e5b576cb97b880f"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_VALE",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-11",
+  "published_at": "2026-12-29T01:47:42.899609+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O avanço em cobre deve remunerar capital após sustentação. A hipótese favorável será invalidada se economia anunciada depender de postergação de manutenção ou se projetos consumirem caixa sem entrega comercial.",
+        "titulo": "Retorno por projeto"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Entrega das iniciativas de produtividade e dos projetos apresentados no Vale Day; acompanhar produção comercial e desembolso efetivo.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "tipo": "outro"
+      }
+    ],
+    "cenarios": {
+      "base": "Hipótese: execução gradual com disciplina de capital; alvo R$ 54,66.",
+      "otimista": "Hipótese: produtividade e realização sustentam caixa após obrigações; alvo R$ 87,88, probabilidade implícita 6,76%.",
+      "pessimista": "Hipótese: custos e compromissos absorvem margem; alvo R$ 22,97, probabilidade implícita 0,13%."
+    },
+    "comentario_valuation": "Retorno total esperado +7,34% e alpha relativo +0,98% são medidas distintas do potencial até o alvo. Ke 14,85%, WACC 12,16% e P/L à frente 8,5x dependem de bases coerentes. A base de lucro à frente não foi integralmente conciliada nesta atualização. Consenso R$ 81,13 não revela o que está precificado. Os pares incluem holdings e siderurgia; não são exposições homogêneas. Modelo de 18/12/2026, mercado até 24/12/2026.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A neutralidade perde força com realização e produtividade persistentemente melhores. A leitura favorável perde suporte se custos e obrigações consumirem os ganhos recorrentes.",
+        "titulo": "Produtividade anunciada sem caixa final"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-24",
+    "dados_simulados": false,
+    "data": "2026-12-28",
+    "ficha": [
+      {
+        "fato": "val.BR_VALE.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 55,10"
+      },
+      {
+        "fato": "val.BR_VALE.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 54,66"
+      },
+      {
+        "fato": "val.BR_VALE.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-0,79%"
+      },
+      {
+        "fato": "val.BR_VALE.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_VALE.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_VALE.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 87,88"
+      },
+      {
+        "fato": "val.BR_VALE.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "6,76%"
+      },
+      {
+        "fato": "val.BR_VALE.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 22,97"
+      },
+      {
+        "fato": "val.BR_VALE.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "0,13%"
+      },
+      {
+        "fato": "val.BR_VALE.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "14,85%"
+      },
+      {
+        "fato": "val.BR_VALE.wacc",
+        "rotulo": "WACC",
+        "valor": "12,16%"
+      },
+      {
+        "fato": "val.BR_VALE.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_VALE.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+7,34%"
+      },
+      {
+        "fato": "val.BR_VALE.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+0,98%"
+      },
+      {
+        "fato": "val.BR_VALE.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "8,5x"
+      },
+      {
+        "fato": "val.BR_VALE.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,2x"
+      },
+      {
+        "fato": "val.BR_VALE.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 81,13"
+      },
+      {
+        "fato": "val.BR_VALE.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-32,62%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F1",
+        "instituicao": "Vale",
+        "publicado_em": "2026-12-01",
+        "tipo": "Relações com investidores",
+        "titulo": "Estratégia de cobre e competitividade no minério",
+        "url": "https://www.vale.com/pt/w/vale-day-2026-cobre-minerio-de-ferro-estrategia/-/categories"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F2",
+        "instituicao": "Vale",
+        "publicado_em": "2026-12-01",
+        "tipo": "Relações com investidores",
+        "titulo": "Atualização de projeções",
+        "url": "https://vale.com/pt/w/vale-day-2026-atualizacao-de-projecoes"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F3",
+        "instituicao": "Vale",
+        "publicado_em": "2026-10-29",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultado trimestral e compromissos de reparação",
+        "url": "https://www.vale.com/pt/confira-os-resultados-financeiros-do-3t26/-/categories/0"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Retorno dos projetos e produtividade mudam persistentemente.",
+      "Caixa após obrigações diverge do desempenho operacional.",
+      "Conciliação da base de lucro altera leitura dos múltiplos."
+    ],
+    "governanca": "Reparação e segurança continuam parte da avaliação de capital. A conclusão de obrigações específicas não deve ser extrapolada para encerramento de todos os compromissos. Controle e partes relacionadas não foram integralmente revalidados nesta consulta (Vale, resultado do 3T26).",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar custo completo, realização líquida de frete, produção comercial, manutenção, expansão e reparação. Rever a visão com desvios persistentes entre metas e retorno realizado.",
+        "titulo": "Entrega e caixa disponível"
+      }
+    ],
+    "issuer_id": "BR_VALE",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 24/12/2026; fechamento de 28/12/2026 pendente.",
+      "Base de lucro à frente não conciliada integralmente.",
+      "Metas com métricas distintas; sem classificação direcional única de guidance.",
+      "Retorno por projeto e contingências sem conciliação integral.",
+      "Sem evidência suficiente para percepção variante sobre expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Mineradora de ferro, cobre e níquel com infraestrutura integrada. No Vale Day de 01/12/2026, a companhia apresentou crescimento em cobre e flexibilidade no minério. Nossa avaliação exige que essa combinação remunere manutenção, expansão e obrigações socioambientais (Vale).",
+    "nome": "Vale",
+    "o_que_mudou": "Desde a nota de 17/12/2026 renovamos a leitura dos documentos do Vale Day e do resultado e atualizamos os fatos disponíveis. Mantemos neutralidade e baixa convicção. A referência de múltiplo à frente exige conciliação antes de atribuir sua mudança a lucro recorrente; não calculamos ou presumimos a causa.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_BRADESPAR",
+        "nome": "Bradespar"
+      },
+      {
+        "issuer_id": "BR_CBA",
+        "nome": "Companhia Brasileira de Alumínio"
+      },
+      {
+        "issuer_id": "BR_CMIN",
+        "nome": "CSN Mineração"
+      },
+      {
+        "issuer_id": "BR_CSN",
+        "nome": "CSN Siderúrgica Nacional"
+      },
+      {
+        "issuer_id": "BR_ERO",
+        "nome": "Ero Copper"
+      },
+      {
+        "issuer_id": "BR_GERDAU",
+        "nome": "Gerdau"
+      },
+      {
+        "issuer_id": "BR_GOAU",
+        "nome": "Metalúrgica Gerdau"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A companhia destaca logística integrada e flexibilidade de produto. Julgamos que a vantagem será comprovada por realização líquida e custo completo competitivos ao longo do ciclo, não pela capacidade anunciada.",
+        "titulo": "Integração precisa remunerar capital"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A atualização de 01/12/2026 reúne estimativas operacionais e financeiras. Não a resumimos como elevação uniforme de guidance; a hipótese favorável depende de entrega observável e disciplina de desembolso.",
+        "titulo": "Metas têm métricas e horizontes distintos"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A integração logística e de produtos oferece opções de comercialização. Nossa hipótese exige margem líquida sustentável, preservando manutenção e segurança.",
+        "titulo": "Flexibilidade com teste de realização"
+      }
+    ],
+    "publicada_em": "2026-12-29T01:47:42.899609+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A análise acompanha a localização dos efeitos de frete e hedge e a realização de compromissos. Desempenho ajustado isolado não demonstra caixa recorrente distribuível.",
+        "titulo": "Resultado e caixa têm pontes distintas"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e convicção baixa. As projeções do Vale Day exigem comprovação em produção comercial, custo completo e caixa após compromissos. O modelo indica Neutro, alvo R$ 54,66 ante R$ 55,10, potencial -0,79%. A agenda de crescimento em cobre não elimina a sensibilidade à realização mineral e à disciplina de capital.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Menor realização mineral e pressão de custos podem absorver produtividade antes de gerar caixa disponível."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Desvios de execução e compromissos de reparação podem restringir capital distribuível; avanço físico não comprova extinção de todos os passivos."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Vale: execução e custo completo condicionam a leitura neutra",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 mostra efeitos de realização do minério, frete e câmbio sobre o desempenho, além da contribuição dos metais básicos e de proteção financeira. Nossa leitura exige distinguir resultado operacional, benefício de hedge e caixa após obrigações. O Vale Day atualiza projeções e não constitui novo resultado trimestral (Vale, 29/10/2026 e 01/12/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Preços, frete e custos podem compensar ou absorver ganhos operacionais. A expansão em cobre deve ser testada por retorno incremental e cronograma.",
+        "vetor": "Realização mineral e produtividade"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

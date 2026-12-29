@@ -1,0 +1,287 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-28",
+  "hashes": {
+    "contexto": "521136a98fdb8445d38588dd60b020dbee4ae5157c57684226e7610d60460b11",
+    "factbook": "1163862bfb5b4e753dc4897aad7668866cbbf451a374611756803f055e18680d",
+    "nota_json": "b0541317a3fa44114b51766c21f5c6154bf15d1da62da4e9951357b55310a661"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_BRADESCO",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": null,
+  "published_at": "2026-12-29T01:51:13.404972+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A criação de valor será julgada pelo capital efetivamente remunerado. Crescimento sem retorno incremental suficiente enfraqueceria a tese de recuperação.",
+        "titulo": "Retorno na base efetiva"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [],
+    "cenarios": {
+      "base": "Hipótese: recuperação gradual após perdas; alvo R$ 20,53.",
+      "otimista": "Hipótese: crédito estabiliza e execução melhora retorno; alvo R$ 24,72. Probabilidade implícita indisponível.",
+      "pessimista": "Hipótese: provisões absorvem os ganhos; alvo R$ 16,57. Probabilidade implícita indisponível."
+    },
+    "comentario_valuation": "P/L à frente 5,4x, patrimônio 0,8x, retorno total esperado +59,84% e alpha relativo +31,77% são referências do modelo, distintas da convicção qualitativa. Consenso R$ 19,00 não revela expectativas incorporadas à cotação. Os pares combinam bancos, seguros e infraestrutura financeira. Modelo de 18/12/2026, mercado até 24/12/2026; WACC e probabilidades ausentes permanecem indisponíveis.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A neutralidade será revista se safras estáveis e execução sustentarem retorno recorrente. A leitura favorável perde força se perdas consumirem os ganhos comerciais.",
+        "titulo": "Execução pode superar a cautela"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-24",
+    "dados_simulados": false,
+    "data": "2026-12-28",
+    "ficha": [
+      {
+        "fato": "val.BR_BRADESCO.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 14,10"
+      },
+      {
+        "fato": "val.BR_BRADESCO.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 20,53"
+      },
+      {
+        "fato": "val.BR_BRADESCO.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+45,57%"
+      },
+      {
+        "fato": "val.BR_BRADESCO.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Compra"
+      },
+      {
+        "fato": "val.BR_BRADESCO.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "A"
+      },
+      {
+        "fato": "val.BR_BRADESCO.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 24,72"
+      },
+      {
+        "fato": "val.BR_BRADESCO.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BRADESCO.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 16,57"
+      },
+      {
+        "fato": "val.BR_BRADESCO.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BRADESCO.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "14,56%"
+      },
+      {
+        "fato": "val.BR_BRADESCO.wacc",
+        "rotulo": "WACC",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BRADESCO.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_BRADESCO.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+59,84%"
+      },
+      {
+        "fato": "val.BR_BRADESCO.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+31,77%"
+      },
+      {
+        "fato": "val.BR_BRADESCO.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "5,4x"
+      },
+      {
+        "fato": "val.BR_BRADESCO.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "0,8x"
+      },
+      {
+        "fato": "val.BR_BRADESCO.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 19,00"
+      },
+      {
+        "fato": "val.BR_BRADESCO.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "+8,03%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F1",
+        "instituicao": "SEC / Banco Bradesco",
+        "publicado_em": "2026-10-23",
+        "tipo": "Regulador",
+        "titulo": "Relatório econômico e financeiro trimestral",
+        "url": "https://www.sec.gov/Archives/edgar/data/1160330/000129281426004994/bbdpr3q26_6k.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Margem após provisões e retorno no capital efetivo mudam persistentemente.",
+      "Safras maduras e recuperações alteram o teste de risco."
+    ],
+    "governanca": "A avaliação considera o capital efetivamente homologado. Não presumimos nova aprovação regulatória ou distribuição a partir de folga projetada. Direitos por classe e partes relacionadas não foram integralmente revalidados.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar atraso por segmento, recuperações, margem após perdas e retorno no capital efetivo. Rever a visão com deterioração persistente da carteira retida.",
+        "titulo": "Risco e retorno após provisões"
+      }
+    ],
+    "issuer_id": "BR_BRADESCO",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026, mercado até 24/12/2026; fechamento de 28/12/2026 pendente.",
+      "WACC e probabilidades implícitas indisponíveis.",
+      "Sem confirmação integral de novo guidance nesta consulta.",
+      "Próxima divulgação divergente entre contexto e fato estimado.",
+      "Sem revisão integral de direitos societários e eventos do intervalo.",
+      "Sem evidência para atribuir ao mercado percepção específica já precificada."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Banco universal com crédito, serviços e seguros. A diversificação permite combinar fontes de resultado, mas a hipótese de recuperação exige selecionar risco e remunerar capital depois das perdas (Bradesco/SEC, 23/10/2026).",
+    "nome": "Banco Bradesco",
+    "o_que_mudou": "Desde 17/12/2026 atualizamos os fatos disponíveis e renovamos a leitura do mesmo resultado trimestral. Mantemos neutralidade e baixa convicção. Não tratamos o aporte já divulgado como evento novo. A próxima divulgação não é confirmada no contexto, embora o fato traga estimativa; a data não é usada como catalisador.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ABC",
+        "nome": "Banco ABC Brasil"
+      },
+      {
+        "issuer_id": "BR_B3",
+        "nome": "B3"
+      },
+      {
+        "issuer_id": "BR_BB",
+        "nome": "Banco do Brasil"
+      },
+      {
+        "issuer_id": "BR_BBSEG",
+        "nome": "BB Seguridade"
+      },
+      {
+        "issuer_id": "BR_BTG",
+        "nome": "BTG Pactual"
+      },
+      {
+        "issuer_id": "BR_CXSEG",
+        "nome": "Caixa Seguridade"
+      },
+      {
+        "issuer_id": "BR_INTER",
+        "nome": "Inter&Co"
+      },
+      {
+        "issuer_id": "BR_ITAU",
+        "nome": "Itaú Unibanco"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O relatório do 3T26 descreve maior atraso em pequenas empresas e pressão sazonal no Banco John Deere. Julgamos necessário acompanhar safras e recuperações antes de extrapolar o crescimento do lucro para melhora estrutural do risco.",
+        "titulo": "Crédito retido é o teste central"
+      }
+    ],
+    "publicada_em": "2026-12-29T01:51:13.404972+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Nossa diligência distingue resultado de mercado, serviços, seguros e crédito. A hipótese favorável exige margem após perdas recorrente, sem depender de compensações temporárias.",
+        "titulo": "Separar as fontes do lucro"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e baixa convicção. O modelo indica Compra, alvo R$ 20,53 ante R$ 14,10, potencial +45,57%. Nossa avaliação exige comprovar rentabilidade persistente na base ampliada de capital; a avaliação quantitativa favorável não substitui esse teste.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Perdas persistentes podem absorver crescimento comercial e retardar a recuperação da rentabilidade."
+      }
+    ],
+    "setor": "Financeiro",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Bradesco: recuperação requer margem após perdas no capital efetivo",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "O relatório do 3T26 separa crédito, margem de mercado, serviços e seguros e apresenta retorno com e sem o aporte de capital. Nossa leitura exige preservar essas bases antes de extrapolar a evolução agregada do lucro. As faixas anuais apresentadas não constituem nova reafirmação nesta consulta (Bradesco/SEC, 23/10/2026).",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O aumento de capital foi concluído e aprovado pelo regulador. Nossa leitura exige retorno sobre a base efetiva; o indicador que exclui o aporte tem finalidade diferente.",
+        "vetor": "Capital remunerado"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

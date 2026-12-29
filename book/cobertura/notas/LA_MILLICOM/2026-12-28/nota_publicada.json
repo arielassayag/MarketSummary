@@ -1,0 +1,333 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-28",
+  "hashes": {
+    "contexto": "53706e03071830fd4cd7b856571878a33f0af8e98041860a923f80a95ace0acf",
+    "factbook": "67a3bc7f444dd03bcf927e22e577742022aafb718b3bd40540b16e086fe9fe59",
+    "nota_json": "3c2f30c3638d17622992842675884900d24bffbb0ce727e571885b114cfdfa21"
+  },
+  "is_synthetic": false,
+  "issuer_id": "LA_MILLICOM",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-26",
+  "published_at": "2026-12-29T02:04:55.240663+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O refinanciamento anunciado em 08/12/2026 substitui a linha rotativa existente e apoia liquidez. Limite contratado não equivale a saldo sacado ou caixa gerado. A diligência exige compatibilizar integração, dívida e distribuições.",
+        "titulo": "Linha de crédito e retorno têm funções diferentes"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [],
+    "cenarios": {
+      "base": "Hipótese: ganhos operacionais encontram custos de transição; alvo US$ 52,21.",
+      "otimista": "Hipótese: integração e disciplina ampliam caixa atribuível; alvo US$ 76,60.",
+      "pessimista": "Hipótese: execução e encargos limitam retorno; alvo US$ 29,76. Probabilidades implícitas indisponíveis."
+    },
+    "comentario_valuation": "Confiança C e dispersão 72,77% limitam conclusões pontuais. Retorno total esperado -35,54% e WACC 10,56% são referências do modelo. Consenso US$ 100,57 não comprova expectativas precificadas. Pares de telecomunicações têm geografias e perímetros distintos. Modelo de 18/12/2026, mercado até 24/12/2026; não demonstramos conciliação integral da avaliação com os negócios recentes.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A leitura favorável perde suporte se o novo perímetro consumir retorno em vez de ampliar caixa atribuível. A cautela enfraquece com sinergias verificáveis e distribuição sustentada após obrigações.",
+        "titulo": "Expansão pode retardar a captura de caixa"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-24",
+    "dados_simulados": false,
+    "data": "2026-12-28",
+    "ficha": [
+      {
+        "fato": "val.LA_MILLICOM.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 84,42"
+      },
+      {
+        "fato": "val.LA_MILLICOM.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 52,21"
+      },
+      {
+        "fato": "val.LA_MILLICOM.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-38,15%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.LA_MILLICOM.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.LA_MILLICOM.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 76,60"
+      },
+      {
+        "fato": "val.LA_MILLICOM.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.LA_MILLICOM.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 29,76"
+      },
+      {
+        "fato": "val.LA_MILLICOM.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.LA_MILLICOM.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,05%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.wacc",
+        "rotulo": "WACC",
+        "valor": "10,56%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-35,54%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-15,15%"
+      },
+      {
+        "fato": "val.LA_MILLICOM.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "11,1x"
+      },
+      {
+        "fato": "val.LA_MILLICOM.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "6,4x"
+      },
+      {
+        "fato": "val.LA_MILLICOM.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 100,57"
+      },
+      {
+        "fato": "val.LA_MILLICOM.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-48,08%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F1",
+        "instituicao": "SEC / Millicom",
+        "publicado_em": "2026-11-05",
+        "tipo": "Regulador",
+        "titulo": "Demonstrações e divulgação trimestral",
+        "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326017042/dp256407_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F2",
+        "instituicao": "SEC / Millicom",
+        "publicado_em": "2026-12-08",
+        "tipo": "Regulador",
+        "titulo": "Troca de ativos e refinanciamento da linha rotativa",
+        "url": "https://www.sec.gov/Archives/edgar/data/912958/000095010326019020/dp258334_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-28",
+        "id": "F3",
+        "instituicao": "Millicom / GlobeNewswire",
+        "publicado_em": "2026-12-01",
+        "tipo": "Relações com investidores",
+        "titulo": "Conclusão da aquisição da Entel Peru",
+        "url": "https://www.globenewswire.com/news-release/2026/12/01/3413389/0/en/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets.html"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Integração altera de forma persistente o caixa atribuível.",
+      "Aprovações ou condições da troca de ativos mudam.",
+      "Conciliação do perímetro modifica a interpretação do alvo."
+    ],
+    "governanca": "A troca de ativos anunciada em 08/12/2026 combina saída da Costa Rica com redes e clientes em outros mercados, sujeita a aprovações esperadas durante 2027. O financiamento deve ser acompanhado por entidade devedora e capacidade de remessa; não revisamos integralmente controle e partes relacionadas.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar geração após encargos, alavancagem incluindo Peru, integração e aprovações da troca de ativos. Rever a visão se as distribuições dependerem de financiamento persistente.",
+        "titulo": "Integração, aprovações e caixa final"
+      }
+    ],
+    "issuer_id": "LA_MILLICOM",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026, mercado até 24/12/2026; fechamento de 28/12/2026 pendente.",
+      "Probabilidades implícitas indisponíveis.",
+      "Sem conciliação integral da avaliação com o perímetro adquirido.",
+      "Sem reafirmação integral de todas as metas anteriores após os negócios recentes.",
+      "Sem evidência suficiente para percepção variante sobre expectativas precificadas.",
+      "Controle, partes relacionadas e eventos do intervalo sem revisão integral."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Operadora de serviços móveis, banda larga e soluções empresariais na América Latina. A expansão do perímetro amplia a plataforma, mas também altera a comparabilidade e o esforço de integração. Nossa análise separa evolução orgânica, aquisições e recursos efetivamente atribuíveis à controladora.",
+    "nome": "Millicom (Tigo)",
+    "o_que_mudou": "Desde 17/12/2026 atualizamos os fatos e renovamos a leitura dos anúncios. Explicitamos o papel do refinanciamento da linha rotativa, sem presumir saque. Mantemos neutralidade e baixa convicção, com aquisição peruana concluída e troca centro-americana ainda condicionada.",
+    "pais": "Regional (América Latina)",
+    "pares": [
+      {
+        "issuer_id": "BR_TIM",
+        "nome": "TIM Brasil"
+      },
+      {
+        "issuer_id": "BR_VIVO",
+        "nome": "Telefônica Brasil (Vivo)"
+      },
+      {
+        "issuer_id": "MX_AMX",
+        "nome": "América Móvil"
+      },
+      {
+        "issuer_id": "MX_MEGACABLE",
+        "nome": "Megacable"
+      },
+      {
+        "issuer_id": "MX_TELEVISA",
+        "nome": "Grupo Televisa"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A conclusão da aquisição da Entel Peru foi anunciada em 01/12/2026. A administração espera contribuição ao caixa e preservação das distribuições; tratamos essas afirmações como expectativas, condicionadas à integração.",
+        "titulo": "Perímetro adquirido não equivale a sinergia realizada"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A administração associa os ativos de fibra à convergência e à eficiência. Nossa hipótese exige verificar retenção e monetização; o anúncio não demonstra vantagem competitiva já capturada.",
+        "titulo": "Escala depende de execução local"
+      }
+    ],
+    "publicada_em": "2026-12-29T02:04:55.240663+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Separar crescimento orgânico, consolidação e caixa depois de arrendamentos, espectro e juros evita atribuir toda a expansão a melhora recorrente. Lucro e medidas ajustadas requerem leituras próprias.",
+        "titulo": "Comparabilidade após aquisições"
+      }
+    ],
+    "resumo": "Mantemos visão neutra e baixa convicção. O alvo US$ 52,21 ante US$ 84,42, potencial -38,15%, convive com rating Neutro. A hipótese favorável exige que expansão regional se converta em caixa após integração e encargos, sem antecipar sinergias ou aprovações pendentes.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Integração, encargos e necessidades de investimento podem absorver a contribuição das novas operações antes de chegar ao acionista."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "A troca de ativos centro-americanos depende de aprovações regulatórias e não deve ser tratada como concluída."
+      }
+    ],
+    "setor": "Comunicações",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Millicom: integração e liquidez exigem caixa atribuível",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 registrou crescimento operacional e do caixa livre ao acionista, com lucro atribuível menor. A comparação é afetada por aquisições. Em 05/11/2026 a companhia manteve a perspectiva anual de caixa e a referência de alavancagem sob o perímetro então concluído. O anúncio da Entel Peru trouxe expectativa de alavancagem incluindo a operação; não o equiparamos à reafirmação integral de todas as metas anteriores.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A tese depende de execução após a expansão, com disciplina de investimento e financiamento. Receita consolidada maior não comprova criação de valor por ação.",
+        "vetor": "Integração e conversão de caixa"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

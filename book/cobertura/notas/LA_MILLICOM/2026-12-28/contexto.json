@@ -1,0 +1,80 @@
+{
+  "avisos_tecnicos": [],
+  "dados_ate": "2026-12-24",
+  "data": "2026-12-28",
+  "fontes_sugeridas": [
+    {
+      "instituicao": "SEC EDGAR — busca de documentos (20-F, 6-K, 10-K, 8-K)",
+      "tipo": "regulatorio",
+      "url": "https://www.sec.gov/edgar/search/"
+    },
+    {
+      "instituicao": "SEC EDGAR — dados XBRL por empresa (companyfacts)",
+      "tipo": "regulatorio",
+      "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+    },
+    {
+      "instituicao": "Damodaran Online (NYU Stern) — prêmios de risco, betas e múltiplos setoriais",
+      "tipo": "dados_publicos",
+      "url": "https://pages.stern.nyu.edu/~adamodar/"
+    },
+    {
+      "instituicao": "FRED (Federal Reserve Bank of St. Louis) — juros e indicadores dos EUA",
+      "tipo": "dados_publicos",
+      "url": "https://fred.stlouisfed.org/"
+    }
+  ],
+  "is_synthetic": false,
+  "issuer_id": "LA_MILLICOM",
+  "lacunas": [
+    "Probabilidade implícita do otimista: sem dado na data.",
+    "Probabilidade implícita do pessimista: sem dado na data."
+  ],
+  "nome": "Millicom (Tigo)",
+  "nomes": {
+    "BR_TIM": "TIM Brasil",
+    "BR_VIVO": "Telefônica Brasil (Vivo)",
+    "LA_MILLICOM": "Millicom (Tigo)",
+    "MX_AMX": "América Móvil",
+    "MX_MEGACABLE": "Megacable",
+    "MX_TELEVISA": "Grupo Televisa"
+  },
+  "nota_anterior": {
+    "autoria": "mente",
+    "conviccao": 1,
+    "data": "2026-12-17",
+    "proximo_resultado": "2027-02-26",
+    "stance": 0,
+    "tipo": "atualizacao",
+    "titulo": "Millicom: novo perímetro exige integração e caixa atribuível"
+  },
+  "pais": "LATAM",
+  "pais_pt": "Regional (América Latina)",
+  "pares": [
+    "BR_TIM",
+    "BR_VIVO",
+    "MX_AMX",
+    "MX_MEGACABLE",
+    "MX_TELEVISA"
+  ],
+  "proximo_resultado": "2027-02-26",
+  "schema": "cdp.nota.contexto/v1",
+  "setor": "Communication Services",
+  "setor_pt": "Comunicações",
+  "snapshot": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "tem_linha_eua": true,
+  "termos": [
+    "TIMS3",
+    "TIMS3.SA",
+    "VIVT3",
+    "VIVT3.SA"
+  ],
+  "tickers": [
+    "TIGO"
+  ],
+  "tipo_esperado": "atualizacao"
+}

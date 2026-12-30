@@ -1,0 +1,376 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "6cf41c9d2e5bb3b159ce68a0a37d6651185cd36c6828937df61251bd89d10dc5",
+    "factbook": "da185d78a7fc3409b6d5deb478cbb62c68b54f4cd904022025afd11ea714f582",
+    "nota_json": "6be67e8e6ee694ee3815ca7a5b211ba8d0c7cde646aa49686a862d2afdb86402"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_SUZANO",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-09",
+  "published_at": "2026-12-30T02:00:28.331176+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A redução planejada de desembolsos pode apoiar o caixa; o teste é sua realização sem prejudicar produtividade, base florestal ou integração.",
+        "titulo": "Acompanhar execução do orçamento"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-02-09",
+        "descricao": "Próximo resultado estimado no calendário do modelo; confirmar data e conciliar perímetro, caixa e dívida.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.BR_SUZANO.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-02-09"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Execução e ciclo compensam parcialmente reinvestimento e dívida; alvo R$ 37,52.",
+      "otimista": "Recuperação industrial e integração geram caixa após investimento; alvo R$ 75,38.",
+      "pessimista": "Ciclo adverso e obrigações comprimem o valor residual; limite modelado R$ 0,00. Esse resultado do cenário não é previsão de liquidação."
+    },
+    "comentario_valuation": "Preço de referência R$ 46,67, ke 13,99% e WACC 10,91% pertencem ao retrato de 18/12/2026. A dispersão 28,27% limita precisão. Consenso R$ 65,19 e diferença -42,44% não comprovam expectativas já precificadas. A probabilidade pessimista ausente não deve ser estimada. Não presumimos que o orçamento divulgado em dezembro tenha sido integralmente incorporado ao modelo.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Rever a neutralidade se a empresa demonstrar geração recorrente após investimento e trajetória de dívida conciliada. Reforçar cautela se obrigações absorverem ganhos industriais.",
+        "titulo": "Cautela pode perder força com caixa comprovado"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.BR_SUZANO.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 46,67"
+      },
+      {
+        "fato": "val.BR_SUZANO.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 37,52"
+      },
+      {
+        "fato": "val.BR_SUZANO.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-19,60%"
+      },
+      {
+        "fato": "val.BR_SUZANO.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_SUZANO.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_SUZANO.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 75,38"
+      },
+      {
+        "fato": "val.BR_SUZANO.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "9,87%"
+      },
+      {
+        "fato": "val.BR_SUZANO.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 0,00"
+      },
+      {
+        "fato": "val.BR_SUZANO.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_SUZANO.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,99%"
+      },
+      {
+        "fato": "val.BR_SUZANO.wacc",
+        "rotulo": "WACC",
+        "valor": "10,91%"
+      },
+      {
+        "fato": "val.BR_SUZANO.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_SUZANO.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-18,19%"
+      },
+      {
+        "fato": "val.BR_SUZANO.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-27,47%"
+      },
+      {
+        "fato": "val.BR_SUZANO.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "7,2x"
+      },
+      {
+        "fato": "val.BR_SUZANO.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,1x"
+      },
+      {
+        "fato": "val.BR_SUZANO.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 65,19"
+      },
+      {
+        "fato": "val.BR_SUZANO.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-42,44%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "Suzano",
+        "publicado_em": "2026-11-05",
+        "tipo": "Relações com investidores",
+        "titulo": "Release de resultados trimestrais",
+        "url": "https://s201.q4cdn.com/761980458/files/doc_financials/2026/q3/Release-de-Resultados_3T26_PT.pdf"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "Suzano / reprodução Investidor10",
+        "publicado_em": "2026-12-17",
+        "tipo": "Dados públicos",
+        "titulo": "Fato relevante sobre orçamento de investimento",
+        "url": "https://investidor10.com.br/acoes/link_comunicado/SUZB3/55004/"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F3",
+        "instituicao": "Suzano / reprodução Investidor10",
+        "publicado_em": "2026-11-05",
+        "tipo": "Dados públicos",
+        "titulo": "Fato relevante sobre projeções de dívida e custo",
+        "url": "https://investidor10.com.br/acoes/link_comunicado/SUZB3/51998/"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Caixa após reinvestimento e minoritários altera a capacidade de reduzir dívida.",
+      "Revisão de premissas de custo, ciclo ou integração muda o retorno incremental.",
+      "Conciliação do novo perímetro confirma ou contradiz as metas financeiras."
+    ],
+    "governanca": "A consolidação integral da adquirida exige distinguir controle contábil e interesse econômico dos minoritários. A disciplina de capital será avaliada pelo caixa atribuível ao acionista, após obrigações e investimento; metas prospectivas permanecem condicionais.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar preço realizado, custo com e sem paradas, investimento executado, capital de giro, minoritários e dívida em perímetro comparável.",
+        "titulo": "Caixa atribuível e dívida comparável"
+      }
+    ],
+    "issuer_id": "BR_SUZANO",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026; mercado até 28/12/2026 e fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Probabilidade do cenário pessimista não disponível.",
+      "Conciliação integral das metas sem Arbex com a dívida consolidada pendente.",
+      "Orientações de custo e investimento têm bases distintas; sem classificação agregada.",
+      "Fatos relevantes de novembro e dezembro consultados em reprodução documental pública.",
+      "Calendário futuro estimado, sujeito a confirmação; sem evidência de expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Produtora de celulose com papel, embalagens e bens de consumo. A exposição industrial e florestal combina ciclo de preços, produtividade e necessidade de reinvestimento. A Arbex amplia o negócio de consumo, com interesses de minoritários a considerar na leitura por ação (Suzano, 05/11/2026).",
+    "nome": "Suzano",
+    "o_que_mudou": "Desde a iniciação de 11/10/2026, acrescentamos o resultado com Arbex consolidada, a revisão de custo de novembro e o orçamento de dezembro. A tese passa a exigir conciliação explícita entre metas sem Arbex e balanço consolidado, preservando neutralidade e alvos do modelo.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_BRADESPAR",
+        "nome": "Bradespar"
+      },
+      {
+        "issuer_id": "BR_CBA",
+        "nome": "Companhia Brasileira de Alumínio"
+      },
+      {
+        "issuer_id": "BR_CMIN",
+        "nome": "CSN Mineração"
+      },
+      {
+        "issuer_id": "BR_CSN",
+        "nome": "CSN Siderúrgica Nacional"
+      },
+      {
+        "issuer_id": "BR_ERO",
+        "nome": "Ero Copper"
+      },
+      {
+        "issuer_id": "BR_GERDAU",
+        "nome": "Gerdau"
+      },
+      {
+        "issuer_id": "BR_GOAU",
+        "nome": "Metalúrgica Gerdau"
+      },
+      {
+        "issuer_id": "BR_VALE",
+        "nome": "Vale"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O resultado incorpora a Arbex desde julho; crescimento consolidado não representa apenas evolução orgânica. A dívida entra integralmente antes de o histórico móvel de EBITDA refletir um exercício completo da adquirida.",
+        "titulo": "Comparação exige perímetro constante"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O anúncio de dezembro mantém a projeção de investimento de 2026 sem Arbex e apresenta o orçamento de 2027 incluindo a adquirida. Sua aprovação não garante desembolso, retorno ou distribuição.",
+        "titulo": "Orçamento não é caixa liberado"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A diversificação deve ser testada por retenção de clientes e retorno incremental. Maior receita consolidada, isoladamente, não comprova vantagem competitiva nem reduz a exposição ao ciclo.",
+        "titulo": "Integração precisa remunerar capital"
+      }
+    ],
+    "publicada_em": "2026-12-30T02:00:28.331176+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Reconciliar operações comparáveis, efeitos financeiros e minoritários antes de extrapolar lucro. Exigir conversão em caixa da melhora operacional.",
+        "titulo": "Separar perímetro e recorrência"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. A consolidação da Arbex altera a comparação operacional e a leitura da dívida. O orçamento de dezembro ajuda a avaliar desembolsos futuros, sem demonstrar desalavancagem realizada. O modelo de 18/12/2026 indica alvo R$ 37,52, potencial -19,60% e confiança C.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Ciclo de celulose, madeira e energia pode absorver ganhos industriais."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Metas sem os efeitos da Arbex não descrevem automaticamente a trajetória consolidada após a aquisição."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Suzano: Arbex muda o perímetro; caixa e metas exigem conciliação",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "O 3T26 incorpora bens de consumo da Arbex e reporta melhora sequencial do EBITDA ajustado. Separar aquisição, evolução orgânica e efeito de derivativos antes de avaliar recorrência. Em novembro, a companhia revisou custo anual sem paradas e manteve metas futuras de dívida e alavancagem que excluíam os efeitos da Arbex. Em dezembro, detalhou investimentos por perímetro. Como as orientações têm métricas e bases distintas, não atribuímos uma direção financeira agregada ao campo de guidance.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A revisão de custo anual sem paradas em novembro foi desfavorável. Sua base não equivale ao custo total nem permite inferir margem futura apenas do preço da celulose.",
+        "vetor": "Ciclo e custo industrial"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O orçamento inclui integração de sistemas na Arbex. Monitorar execução e capital de giro antes de atribuir ao acionista benefício recorrente.",
+        "vetor": "Integração e investimento"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

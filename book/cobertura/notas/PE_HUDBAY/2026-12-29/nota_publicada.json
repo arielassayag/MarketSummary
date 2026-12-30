@@ -1,0 +1,391 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "a1f725653aff6f98e188b410ad45bd52c04f7a035842f608ea1a49714bb770b7",
+    "factbook": "ea643aed5ed40b194d4d9a7b22b08ad0c9f5dbbc0dfb4cb354b72b6686981329",
+    "nota_json": "9eace658cdfc7a7848d2b05039760af69723616dfb99169cd58ea24c93726a45"
+  },
+  "is_synthetic": false,
+  "issuer_id": "PE_HUDBAY",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-19",
+  "published_at": "2026-12-30T02:05:33.158642+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar orçamento contratado, desembolsos e contingências. O marco de dezembro reduz a incerteza sobre o início físico, mas não resolve o risco de retorno ou de financiamento.",
+        "titulo": "Obra iniciada exige disciplina contratual"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-02-19",
+        "descricao": "Resultado futuro estimado nos fatos de eventos; confirmar data e conciliar caixa após giro, investimento e compromissos.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.PE_HUDBAY.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-02-19"
+          }
+        ],
+        "tipo": "resultado"
+      },
+      {
+        "data": null,
+        "descricao": "Contratação e avanço de Copper World; acompanhamento contínuo, sem data de financiamento confirmada.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "tipo": "capital"
+      }
+    ],
+    "cenarios": {
+      "base": "Disciplina de capital e execução condicionam o valor; alvo US$ 12,93.",
+      "otimista": "Operações e financiamento sustentam expansão com retorno após obrigações; alvo US$ 18,17.",
+      "pessimista": "Ciclo mineral e capital adicional comprimem caixa residual; alvo US$ 7,98."
+    },
+    "comentario_valuation": "Referência US$ 18,83, retorno esperado -30,64% e ke 12,26% são do retrato de 18/12/2026. Rating Venda e dispersão 22,03% permanecem distintos da neutralidade qualitativa. Consenso US$ 32,25 e diferença -59,92% não comprovam percepção variante. Pares de materiais têm exposições distintas e não substituem avaliação de projeto. Probabilidades ausentes permanecem sem estimativa.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A neutralidade perde força se a empresa comprovar financiamento e execução compatíveis com geração recorrente após obrigações. Atrasos e necessidade de capital adicional reforçam a cautela.",
+        "titulo": "Caixa e contratação podem reduzir a cautela"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.PE_HUDBAY.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 18,83"
+      },
+      {
+        "fato": "val.PE_HUDBAY.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 12,93"
+      },
+      {
+        "fato": "val.PE_HUDBAY.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-31,35%"
+      },
+      {
+        "fato": "val.PE_HUDBAY.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.PE_HUDBAY.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.PE_HUDBAY.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 18,17"
+      },
+      {
+        "fato": "val.PE_HUDBAY.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.PE_HUDBAY.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 7,98"
+      },
+      {
+        "fato": "val.PE_HUDBAY.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.PE_HUDBAY.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,26%"
+      },
+      {
+        "fato": "val.PE_HUDBAY.wacc",
+        "rotulo": "WACC",
+        "valor": "11,31%"
+      },
+      {
+        "fato": "val.PE_HUDBAY.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.PE_HUDBAY.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-30,64%"
+      },
+      {
+        "fato": "val.PE_HUDBAY.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-33,96%"
+      },
+      {
+        "fato": "val.PE_HUDBAY.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "10,3x"
+      },
+      {
+        "fato": "val.PE_HUDBAY.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,5x"
+      },
+      {
+        "fato": "val.PE_HUDBAY.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 32,25"
+      },
+      {
+        "fato": "val.PE_HUDBAY.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-59,92%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "SEC / Hudbay Minerals",
+        "publicado_em": "2026-11-12",
+        "tipo": "Regulador",
+        "titulo": "Discussão da administração sobre resultado e condição financeira",
+        "url": "https://www.sec.gov/Archives/edgar/data/1322422/000106299326005991/exhibit99-2.htm"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "Hudbay Minerals",
+        "publicado_em": "2026-12-08",
+        "tipo": "Relações com investidores",
+        "titulo": "Início da construção de Copper World",
+        "url": "https://hudbayminerals.com/investors/press-releases/press-release-details/2026/Hudbay-Breaks-Ground-on-Copper-World-Advances-Next-Major-U-S--Copper-Mine/default.aspx"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F3",
+        "instituicao": "Hudbay Minerals",
+        "publicado_em": "2026-10-21",
+        "tipo": "Relações com investidores",
+        "titulo": "Aprovação do projeto e estudo técnico de Copper World",
+        "url": "https://www.hudbay.com/investors/press-releases/press-release-details/2026/Hudbay-and-Mitsubishi-Approve-Copper-World-Project-Construction-Advancing-Next-Major-U-S--Copper-Mine-Towards-First-Production-in-2029/default.aspx"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Financiamento efetivamente contratado altera aportes e retorno residual.",
+      "Construção muda prazo ou orçamento econômico.",
+      "Caixa após giro e investimento confirma ou contradiz capacidade de financiar crescimento."
+    ],
+    "governanca": "O caixa do projeto e os direitos de Mitsubishi e do contrato de metais preciosos precisam ser separados dos recursos disponíveis à controladora. O início das obras não comprova contratação integral da dívida esperada. Acompanhar obrigações e decisões da sociedade do projeto antes de atribuir caixa distribuível.",
+    "guidance": "mantido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Monitorar avanço físico, orçamento contratado, dívida efetiva, aportes, recursos restritos e caixa após giro e investimento. Separar caso base e extensão em cada atualização.",
+        "titulo": "Obra, caixa e direitos econômicos"
+      }
+    ],
+    "issuer_id": "PE_HUDBAY",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Probabilidades implícitas ausentes.",
+      "Contratação integral da dívida de projeto não comprovada nesta consulta.",
+      "Conciliação completa de recursos restritos, sócios e caixa atribuível pendente.",
+      "Calendário futuro estimado, sujeito a confirmação.",
+      "Guidance mantido aplica-se à produção; custos líquidos têm orientação própria.",
+      "Sem evidência suficiente de expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Mineradora de cobre e ouro com operações no Peru e Canadá e projetos nos Estados Unidos. A exposição aos metais combina ativos em produção e compromissos de expansão, com direitos de sócios e contratos próprios (Hudbay, 21/10/2026).",
+    "nome": "Hudbay Minerals",
+    "o_que_mudou": "Desde a nota de 29/10/2026, o resultado do 3T26 foi divulgado e a companhia anunciou o início das obras em dezembro. Substituímos a leitura financeira do 2T26 pela mais recente, mantendo distintos caixa antes e depois do giro, construção e produção futura.",
+    "pais": "Peru",
+    "pares": [
+      {
+        "issuer_id": "AR_LAR",
+        "nome": "Lithium Argentina"
+      },
+      {
+        "issuer_id": "BR_BRADESPAR",
+        "nome": "Bradespar"
+      },
+      {
+        "issuer_id": "BR_CBA",
+        "nome": "Companhia Brasileira de Alumínio"
+      },
+      {
+        "issuer_id": "BR_CMIN",
+        "nome": "CSN Mineração"
+      },
+      {
+        "issuer_id": "BR_CSN",
+        "nome": "CSN Siderúrgica Nacional"
+      },
+      {
+        "issuer_id": "BR_ERO",
+        "nome": "Ero Copper"
+      },
+      {
+        "issuer_id": "BR_GERDAU",
+        "nome": "Gerdau"
+      },
+      {
+        "issuer_id": "BR_GOAU",
+        "nome": "Metalúrgica Gerdau"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O comunicado de dezembro confirma início das obras após a decisão de outubro. A produção segue projetada para 2029; cronograma físico precisa ser conciliado com orçamento, contratação e recursos disponíveis.",
+        "titulo": "Construção não equivale a geração"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O estudo de outubro distingue caso base e extensão sujeita a licenças federais. Não atribuir à base a produção ou a vida mineral da extensão; preços e financiamento também condicionam o retorno.",
+        "titulo": "Economia do projeto tem condições próprias"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O estudo técnico sustenta a hipótese mineral, mas sua comparação competitiva depende de preços, escopo e licenças. Não presumimos superioridade relativa apenas pela caracterização do emissor.",
+        "titulo": "Recurso precisa virar retorno econômico"
+      }
+    ],
+    "publicada_em": "2026-12-30T02:05:33.158642+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A geração antes de variações do giro não substitui caixa operacional efetivo. Conciliar recursos restritos e compromissos antes de anualizar a disponibilidade.",
+        "titulo": "Giro importa para financiar crescimento"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. Copper World iniciou construção, mas retorno ao acionista depende de execução, financiamento e ciclo mineral. O modelo de 18/12/2026 indica alvo US$ 12,93, potencial -31,35% e confiança B. O resultado recente amplia a evidência operacional sem demonstrar produção do projeto.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Construção pode exigir mais capital ou prazo que o planejado, reduzindo o valor residual."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Medidas antes do giro e custos líquidos de subprodutos podem superestimar a leitura de caixa recorrente."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Hudbay: construção avança, com caixa e financiamento ainda determinantes",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 reafirma produção anual e melhora a orientação de custos líquidos, em parte pelos créditos de subprodutos. O campo guidance mantido refere-se exclusivamente à produção. EBITDA ajustado cresce sequencialmente, enquanto caixa operacional após giro recua frente ao trimestre anterior. Preservar essa diferença antes de avaliar recursos para expansão.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Custos líquidos dependem dos créditos de ouro e outros metais. Sua melhora não demonstra queda equivalente do desembolso industrial bruto.",
+        "vetor": "Metais e créditos de subprodutos"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O plano financeiro combina sócio, contrato de metais preciosos e dívida de projeto esperada. Confirmar contratação e obrigações antes de tratar os aportes futuros como assegurados.",
+        "vetor": "Capital e execução"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

@@ -1,0 +1,367 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "cce5d76256b59bf3f867ca1bfba26cdb8ca525f9cb71efbad3ecd0a69829b1ce",
+    "factbook": "5d9a2d9aa2086a1b2f063623dd342f00954b7530070274c0806daf8c052dfc2e",
+    "nota_json": "bc2aa9226dcf70edfa436f55f65eb776aa498c1c40ca54cae0556388c1958456"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_AXIA",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-25",
+  "published_at": "2026-12-30T01:56:36.344019+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A decisão societária requer acompanhar desembolsos e base acionária final. Não tratar resgate de capital como lucro recorrente nem presumir retorno econômico adicional por ação.",
+        "titulo": "Resgate e operação têm fontes distintas"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-01-08",
+        "descricao": "Entrega prevista das ordinárias decorrentes da opção de conversão das PNC; condição contratual, sem execução presumida.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "tipo": "capital"
+      },
+      {
+        "data": "2027-01-14",
+        "descricao": "Pagamento previsto do resgate das PNC; repasse aos ADRs tem cronograma próprio.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "tipo": "capital"
+      }
+    ],
+    "cenarios": {
+      "base": "Melhora operacional com obrigações e capital sob controle; alvo R$ 46,68.",
+      "otimista": "Eficiência preserva disponibilidade e caixa após expansão; alvo R$ 55,14.",
+      "pessimista": "Encargos e investimentos absorvem a melhora; alvo R$ 38,61."
+    },
+    "comentario_valuation": "Referência R$ 49,00, alvo R$ 46,68, ke 12,83% e WACC 10,29% pertencem ao retrato de 18/12/2026. Retorno esperado -0,87% não é distribuição contratada. O consenso R$ 69,69 e a diferença -33,02% não comprovam expectativas precificadas. A dispersão 28,90% e os diferentes modelos regulatórios dos pares limitam comparação direta.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A leitura favorável enfraquece se obrigações absorverem economias. A cautela diminui se caixa após investimento e direitos por classe forem conciliados e confirmarem retorno sustentável.",
+        "titulo": "Eficiência pode não alcançar o acionista"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.BR_AXIA.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 49,00"
+      },
+      {
+        "fato": "val.BR_AXIA.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 46,68"
+      },
+      {
+        "fato": "val.BR_AXIA.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-4,74%"
+      },
+      {
+        "fato": "val.BR_AXIA.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_AXIA.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_AXIA.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 55,14"
+      },
+      {
+        "fato": "val.BR_AXIA.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "38,98%"
+      },
+      {
+        "fato": "val.BR_AXIA.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 38,61"
+      },
+      {
+        "fato": "val.BR_AXIA.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "28,93%"
+      },
+      {
+        "fato": "val.BR_AXIA.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,83%"
+      },
+      {
+        "fato": "val.BR_AXIA.wacc",
+        "rotulo": "WACC",
+        "valor": "10,29%"
+      },
+      {
+        "fato": "val.BR_AXIA.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_AXIA.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-0,87%"
+      },
+      {
+        "fato": "val.BR_AXIA.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-0,10%"
+      },
+      {
+        "fato": "val.BR_AXIA.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "8,9x"
+      },
+      {
+        "fato": "val.BR_AXIA.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,2x"
+      },
+      {
+        "fato": "val.BR_AXIA.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 69,69"
+      },
+      {
+        "fato": "val.BR_AXIA.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-33,02%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "Axia Energia",
+        "publicado_em": "2026-11-04",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultado e investimentos trimestrais",
+        "url": "https://axia.com.br/w/resultados-3-trimestre-2026"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "CVM / Axia Energia",
+        "publicado_em": null,
+        "tipo": "Regulador",
+        "titulo": "Operação de resgate ou conversão de preferenciais",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1604549&numSequencia=1129255&numVersao=2"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Caixa após investimento confirma ou contradiz eficiência.",
+      "Base acionária e pagamentos finais alteram a leitura por classe.",
+      "Nova divulgação concilia bases regulatória e societária."
+    ],
+    "governanca": "A edição consultada prevê encerramento da negociação de PNC a partir de 29/12/2026, opção de conversão em janeiro e pagamento posterior. São termos anunciados; a consulta não prova execução de cada etapa. Tributos e restrições de cada titular exigem documentos próprios, sem interpretação tributária nesta nota.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Monitorar despesas, disponibilidade, investimentos e caixa após encargos; conciliar a base final por classe e pagamentos efetivos antes de rever a leitura por ação.",
+        "titulo": "Caixa e direitos após operação"
+      }
+    ],
+    "issuer_id": "BR_AXIA",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Conciliação integral do caixa e dos compromissos por classe pendente.",
+      "Execução das etapas da operação de PNC ainda não comprovada nesta consulta.",
+      "Data da republicação da edição societária recebida não identificada; documento datado de 22/12/2026.",
+      "Calendário de resultado e orientação financeira não integralmente conciliados.",
+      "Sem evidência suficiente de expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Grupo de geração, comercialização e transmissão. A escala de ativos precisa produzir disponibilidade e margem após modernização e obrigações. Resultado regulatório e societário têm bases próprias (Axia Energia, 04/11/2026).",
+    "nome": "Axia Energia (ex-Eletrobras)",
+    "o_que_mudou": "Desde a nota de 04/11/2026, acrescentamos a operação societária de dezembro e seus direitos distintos por classe. O retrato quantitativo antecede esse documento; preservamos alvos e neutralidade sem inferir incorporação econômica automática.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ALUPAR",
+        "nome": "Alupar"
+      },
+      {
+        "issuer_id": "BR_AUREN",
+        "nome": "Auren Energia"
+      },
+      {
+        "issuer_id": "BR_CEMIG",
+        "nome": "Cemig"
+      },
+      {
+        "issuer_id": "BR_COMPASS",
+        "nome": "Compass Gás e Energia"
+      },
+      {
+        "issuer_id": "BR_COPASA",
+        "nome": "Copasa"
+      },
+      {
+        "issuer_id": "BR_COPEL",
+        "nome": "Copel"
+      },
+      {
+        "issuer_id": "BR_CPFL",
+        "nome": "CPFL Energia"
+      },
+      {
+        "issuer_id": "BR_ENERGISA",
+        "nome": "Energisa"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O comunicado do 3T26 distingue crescimento do EBITDA regulatório de queda anual do lucro societário ajustado trimestral. Acompanhar investimento e encargos antes de atribuir disponibilidade ao acionista.",
+        "titulo": "Eficiência não equivale a caixa distribuível"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O fato relevante datado de 22/12/2026, na edição recebida da CVM, prevê resgate ou conversão de PNC. ADRs lastreados em PNC não têm a mesma opção de conversão. A linha ordinária do modelo não deve receber automaticamente os direitos de outra classe.",
+        "titulo": "Direitos dependem da classe"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Ganhos de compras e manutenção só criam valor se preservarem qualidade e disponibilidade. O teste econômico é margem após modernização e encargos.",
+        "titulo": "Escala com disponibilidade"
+      }
+    ],
+    "publicada_em": "2026-12-30T01:56:36.344019+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A diferença entre lucro trimestral e EBITDA regulatório exige conciliação por base e período. Não usar a melhora acumulada para descrever o trimestre.",
+        "titulo": "Regulatório e societário separados"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. A operação das preferenciais anunciada em dezembro exige separar conversão, resgate e pagamento, sem inferir geração recorrente. O modelo de 18/12/2026 aponta alvo R$ 46,68, potencial -4,74% e confiança C. O documento societário posterior não demonstra reavaliação já incorporada nesse retrato.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Investimento e compromissos podem absorver o ganho operacional antes de chegar ao acionista."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Confundir direitos de PNC, ordinárias e ADRs pode distorcer a análise de distribuição e base acionária."
+      }
+    ],
+    "setor": "Utilidades públicas",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Axia Energia: operação das preferenciais exige leitura por classe e caixa",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "O comunicado de 04/11/2026 apresenta melhora do EBITDA regulatório ajustado e redução anual do lucro societário ajustado no trimestre, com avanço no acumulado. Preservamos períodos e bases; não descrevemos o trimestre como crescimento de lucro. Não identificamos orientação financeira consolidada nova nesta consulta.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Testar se economias operacionais remuneram modernização e compromissos. A melhora de medida regulatória não certifica caixa livre por ação.",
+        "vetor": "Caixa após ativos e obrigações"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A opção dos detentores e o resgate podem alterar a base por classe. Não presumir relação econômica por ordinária sem conciliação posterior.",
+        "vetor": "Base acionária após operação"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

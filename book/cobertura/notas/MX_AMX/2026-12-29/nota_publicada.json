@@ -1,0 +1,348 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "a00b8f3fb02713ca319aa5ac998734af6a08a1f8b813a8644a05bbebe3396c94",
+    "factbook": "352d0437b4e61eae3bec3d237f0762825b3c6d216021adf4fd8d36afbd59df9b",
+    "nota_json": "cebf0a6a653b43e1c099273999c7b816ea3066f346401f7d68be4f1e4e46d243"
+  },
+  "is_synthetic": false,
+  "issuer_id": "MX_AMX",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-09",
+  "published_at": "2026-12-30T01:48:12.175345+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Após a conclusão da aquisição, acompanhar despesas de integração e investimento necessário. Não antecipar benefício por ação sem evidência de resultado atribuível.",
+        "titulo": "Desktop sob teste de retorno"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próxima divulgação para testar caixa e integração; data do modelo é estimada e não foi adotada como compromisso.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.MX_AMX.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-02-09"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Conversão gradual após rede e compromissos; alvo MXN 23,16 em pesos mexicanos.",
+      "otimista": "Monetização e integração remuneram o capital; alvo MXN 30,31 em pesos mexicanos.",
+      "pessimista": "Pressão competitiva e investimento comprimem retorno; alvo MXN 16,58 em pesos mexicanos."
+    },
+    "comentario_valuation": "Referência MXN 24,21, alvo MXN 23,16 e retorno esperado -1,19% são do retrato de 18/12/2026. Alpha relativo +12,56% e retorno absoluto têm bases distintas. O consenso MXN 25,66 e diferença -9,74% não identificam o que está precificado. Confiança C e perímetros distintos dos pares recomendam prudência; não alteramos os métodos.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A neutralidade enfraquece se caixa após compromissos confirmar retorno persistente. A hipótese favorável falha se integração e rede exigirem financiamento sem remuneração suficiente.",
+        "titulo": "Receita pode não gerar retorno residual"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.MX_AMX.preco",
+        "rotulo": "Preço de referência",
+        "valor": "MXN 24,21"
+      },
+      {
+        "fato": "val.MX_AMX.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "MXN 23,16"
+      },
+      {
+        "fato": "val.MX_AMX.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-4,32%"
+      },
+      {
+        "fato": "val.MX_AMX.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.MX_AMX.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.MX_AMX.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "MXN 30,31"
+      },
+      {
+        "fato": "val.MX_AMX.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "24,31%"
+      },
+      {
+        "fato": "val.MX_AMX.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "MXN 16,58"
+      },
+      {
+        "fato": "val.MX_AMX.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "4,78%"
+      },
+      {
+        "fato": "val.MX_AMX.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "11,07%"
+      },
+      {
+        "fato": "val.MX_AMX.wacc",
+        "rotulo": "WACC",
+        "valor": "9,38%"
+      },
+      {
+        "fato": "val.MX_AMX.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,28%"
+      },
+      {
+        "fato": "val.MX_AMX.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-1,19%"
+      },
+      {
+        "fato": "val.MX_AMX.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+12,56%"
+      },
+      {
+        "fato": "val.MX_AMX.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "12,1x"
+      },
+      {
+        "fato": "val.MX_AMX.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "3,1x"
+      },
+      {
+        "fato": "val.MX_AMX.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "MXN 25,66"
+      },
+      {
+        "fato": "val.MX_AMX.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-9,74%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "SEC / América Móvil",
+        "publicado_em": "2026-10-20",
+        "tipo": "Regulador",
+        "titulo": "Resultado financeiro e operacional trimestral",
+        "url": "https://www.sec.gov/Archives/edgar/data/1129137/000114036126040507/ef20084200_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "SEC / América Móvil",
+        "publicado_em": "2026-10-01",
+        "tipo": "Regulador",
+        "titulo": "Conclusão da aquisição da Desktop",
+        "url": "https://www.sec.gov/Archives/edgar/data/1129137/000129281426004830/amx20261001_6k.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Caixa após rede e arrendamentos diverge persistentemente da expansão comercial.",
+      "Integração altera retorno e necessidade de capital.",
+      "Orientação formal modifica investimento ou disciplina financeira."
+    ],
+    "governanca": "Preservar direitos por ação e recibo e a capacidade de transferir recursos entre subsidiárias. O anúncio de fechamento da Desktop estabelece mudança societária; não certifica retorno da integração ou distribuição futura (SEC, 01/10/2026).",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar serviços, retenção, investimento, arrendamentos e retorno da integração por operação. Rever a visão se a expansão comercial não se converter em caixa atribuível.",
+        "titulo": "Caixa após compromissos"
+      }
+    ],
+    "issuer_id": "MX_AMX",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Retorno incremental da Desktop e caixa transferível por entidade não conciliados.",
+      "Arrendamentos e bases econômicas de dívida requerem conciliação integral.",
+      "Calendário futuro e nova orientação formal não confirmados nesta consulta.",
+      "Sem evidência suficiente de expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Operadora de telecomunicações móveis e fixas na América Latina e na Europa. A rede e o relacionamento com clientes precisam remunerar investimento, espectro e arrendamentos. Comparações por país exigem preservar moedas e perímetros (América Móvil, resultado de 20/10/2026).",
+    "nome": "América Móvil",
+    "o_que_mudou": "Desde a nota de 20/10/2026, atualizamos a leitura do modelo e explicitamos a confirmação documental do fechamento societário da Desktop. A conclusão da aquisição já ocorreu; os benefícios de integração continuam condicionais. Não tratamos a teleconferência passada como catalisador futuro.",
+    "pais": "México",
+    "pares": [
+      {
+        "issuer_id": "BR_TIM",
+        "nome": "TIM Brasil"
+      },
+      {
+        "issuer_id": "BR_VIVO",
+        "nome": "Telefônica Brasil (Vivo)"
+      },
+      {
+        "issuer_id": "MX_MEGACABLE",
+        "nome": "Megacable"
+      },
+      {
+        "issuer_id": "MX_TELEVISA",
+        "nome": "Grupo Televisa"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O resultado registra expansão de serviços em moeda constante, mas efeitos cambiais no financiamento. Distinguir desempenho comercial de efeito financeiro antes de extrapolar a geração atribuível.",
+        "titulo": "Monetização precisa chegar ao caixa econômico"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O comunicado de 01/10/2026 confirma que uma subsidiária brasileira concluiu a aquisição da participação na Desktop. O retorno depende de retenção, investimento remanescente e integração, sem reconhecer sinergias ainda não observadas.",
+        "titulo": "Compra concluída não comprova integração"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Pós-pago e banda larga sustentam a hipótese comercial. Sua validação exige retenção e retorno depois da rede, além da expansão de acessos.",
+        "titulo": "Rede precisa remunerar o capital"
+      }
+    ],
+    "publicada_em": "2026-12-30T01:48:12.175345+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Confrontar crescimento em moeda constante com resultado financeiro e caixa após arrendamentos. A dívida reportada sem esses compromissos não representa toda obrigação econômica.",
+        "titulo": "Câmbio e arrendamentos separados"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. A conclusão da compra da Desktop foi confirmada na SEC, mas não demonstra sinergias realizadas. O modelo de 18/12/2026 aponta Neutro, alvo MXN 23,16 em pesos mexicanos e potencial -4,32%. A dispersão 41,64% limita a precisão da leitura.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Concorrência e reinvestimento podem absorver o ganho comercial."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Integração da Desktop pode consumir recursos antes de produzir retorno econômico."
+      }
+    ],
+    "setor": "Comunicações",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "América Móvil: aquisição concluída exige retorno da integração e da rede",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 divulgado em 20/10/2026 mostra crescimento de receita de serviços e EBITDA em moeda constante, com investimento financiado pela geração reportada e redução da dívida líquida. A dívida apresentada exclui arrendamentos. Essa definição exige conciliação antes de concluir sobre alavancagem econômica. Não identificamos orientação formal nova nesta consulta.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Testar se pós-pago e banda larga produzem caixa depois da renovação da rede. Expansão de acessos não basta para comprovar retorno incremental.",
+        "vetor": "Investimento e retenção"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "val.MX_AMX.ke",
+            "nome": "Custo de capital próprio",
+            "valor": "11,07%"
+          },
+          {
+            "fato": "val.MX_AMX.wacc",
+            "nome": "Custo médio ponderado de capital",
+            "valor": "9,38%"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Ke 11,07% e WACC 9,38% condicionam o alvo; sensibilidade e diversificação não garantem retorno ao acionista.",
+        "vetor": "Custo de capital"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

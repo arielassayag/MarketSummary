@@ -1,0 +1,410 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "29418c74cd949f389e413d6e480efa68a9faaad8a4aa8558674b94c416516642",
+    "factbook": "12b01361f1a124cf4fd1c3f90b6e12fb84709ac53ef7e3a5ac7b73cecb633867",
+    "nota_json": "e9cd03b2db8fb8be7cba7d6bd22ec558afa80984fc5e8f513273d5a0c51621f9"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_WEG",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-17",
+  "published_at": "2026-12-30T02:03:00.916536+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar entregas e caixa após instalações e aquisição; expansão física não demonstra criação de valor por ação.",
+        "titulo": "Medir retorno do capital novo"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-02-17",
+        "descricao": "Resultado anual previsto no calendário oficial, distinto da estimativa do fato de eventos. Confirmar eventuais alterações.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F5"
+          }
+        ],
+        "tipo": "resultado"
+      },
+      {
+        "data": null,
+        "descricao": "Eventual conclusão da aquisição canadense, condicionada a aprovações e ajustes; sem data confirmada.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "tipo": "m_a"
+      }
+    ],
+    "cenarios": {
+      "base": "Crescimento exige reinvestimento e preservação de margem; alvo R$ 22,48.",
+      "otimista": "Demanda e produtividade remuneram expansão e integração; alvo R$ 26,17.",
+      "pessimista": "Pressões de custos e menor utilização reduzem o retorno; alvo R$ 19,27."
+    },
+    "comentario_valuation": "Referência R$ 47,00, P/L à frente 25,5x e alvo pertencem ao retrato de 18/12/2026. O rating Neutro deve ser preservado mesmo com potencial negativo. O consenso R$ 60,60 e a diferença -62,90% não comprovam percepção já precificada. Os pares industriais têm negócios distintos e limitam a interpretação do alpha relativo -92,13%. Probabilidades ausentes permanecem indisponíveis.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A neutralidade perde força se caixa e retorno incremental sustentarem crescimento sem pressão persistente sobre margens. Reforçar cautela se giro e capacidade ociosa absorverem o benefício.",
+        "titulo": "Qualidade operacional pode superar a cautela"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.BR_WEG.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 47,00"
+      },
+      {
+        "fato": "val.BR_WEG.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 22,48"
+      },
+      {
+        "fato": "val.BR_WEG.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-52,17%"
+      },
+      {
+        "fato": "val.BR_WEG.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_WEG.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_WEG.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 26,17"
+      },
+      {
+        "fato": "val.BR_WEG.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_WEG.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 19,27"
+      },
+      {
+        "fato": "val.BR_WEG.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_WEG.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,10%"
+      },
+      {
+        "fato": "val.BR_WEG.wacc",
+        "rotulo": "WACC",
+        "valor": "11,97%"
+      },
+      {
+        "fato": "val.BR_WEG.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_WEG.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-50,11%"
+      },
+      {
+        "fato": "val.BR_WEG.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-92,13%"
+      },
+      {
+        "fato": "val.BR_WEG.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "25,5x"
+      },
+      {
+        "fato": "val.BR_WEG.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "9,9x"
+      },
+      {
+        "fato": "val.BR_WEG.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 60,60"
+      },
+      {
+        "fato": "val.BR_WEG.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-62,90%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "WEG",
+        "publicado_em": "2026-10-21",
+        "tipo": "Relações com investidores",
+        "titulo": "Release de resultados trimestrais",
+        "url": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/0d843d22-bfd2-85e7-70be-4cfd65c4b0c4?origin=2"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "WEG",
+        "publicado_em": "2026-10-22",
+        "tipo": "Relações com investidores",
+        "titulo": "Transcrição da teleconferência de resultados",
+        "url": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/72cf2d30-9a78-3159-52e6-3ecad9b674ba?origin=2"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F3",
+        "instituicao": "CVM / WEG",
+        "publicado_em": "2026-12-08",
+        "tipo": "Regulador",
+        "titulo": "Acordo de aquisição da distribuidora canadense",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1598397&numSequencia=1123103&numVersao=1"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F4",
+        "instituicao": "WEG / reprodução Investidor10",
+        "publicado_em": "2026-12-15",
+        "tipo": "Dados públicos",
+        "titulo": "Redefinição do grupo de controle",
+        "url": "https://investidor10.com.br/acoes/link_comunicado/WEGE3/54875/"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F5",
+        "instituicao": "WEG",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Calendário de eventos corporativos",
+        "url": "https://api.mziq.com/mzfilemanager/v2/d/50c1bd3e-8ac6-42d9-884f-b9d69f690602/d63c42fc-f275-0caa-7d48-b7ced5ca3b9a?origin=2"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Retorno incremental e caixa confirmam ou contradizem expansão.",
+      "Aquisição concluída e condições finais alteram capital empregado e retorno.",
+      "Mudança de custos ou demanda altera a margem sustentável."
+    ],
+    "governanca": "O fato relevante de 15/12/2026 redefine o grupo de controle em torno da WPA e dos integrantes das estruturas de controle e administração. Os demais familiares deixam esse enquadramento. O documento, por si, não comprova venda de suas ações nem transferência de recursos; a leitura de controle deve seguir os direitos efetivamente exercidos.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Monitorar pedidos, utilização, margem, estoques e caixa consolidado; confirmar fechamento e base econômica da distribuidora antes de avaliar sinergias.",
+        "titulo": "Capacidade, giro e aquisição"
+      }
+    ],
+    "issuer_id": "BR_WEG",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Probabilidades implícitas dos cenários ausentes.",
+      "RI e contexto indicam 17/02/2027; fato de eventos estima 24/02/2027. Divergência preservada.",
+      "Retorno incremental por instalação e ponte integral de caixa ainda não conciliados.",
+      "Conclusão da aquisição canadense não comprovada nesta consulta.",
+      "Fato de controle consultado em reprodução pública; data de publicação do calendário não identificada.",
+      "Sem evidência suficiente de expectativas precificadas ou revisão agregada de guidance."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Fabricante de motores, automação, geração, transmissão, distribuição e tintas. Produtos, moedas e mercados têm ciclos próprios; a demanda por equipamentos elétricos não se transmite de modo uniforme a todas as áreas (WEG, 21/10/2026).",
+    "nome": "WEG",
+    "o_que_mudou": "Desde a nota de 21/10/2026, acrescentamos a teleconferência, o acordo canadense, a redefinição do controle e o calendário oficial. Preservamos neutralidade; o retrato quantitativo corrente tem confiança limitada. A data oficial de fevereiro diverge da estimativa nos fatos de eventos, sem reescrever as origens.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_EMBRAER",
+        "nome": "Embraer"
+      },
+      {
+        "issuer_id": "BR_GPS",
+        "nome": "GPS Participações"
+      },
+      {
+        "issuer_id": "BR_LOCALIZA",
+        "nome": "Localiza"
+      },
+      {
+        "issuer_id": "BR_MILLS",
+        "nome": "Mills"
+      },
+      {
+        "issuer_id": "BR_RANDON",
+        "nome": "Randoncorp"
+      },
+      {
+        "issuer_id": "BR_RUMO",
+        "nome": "Rumo"
+      },
+      {
+        "issuer_id": "BR_TUPY",
+        "nome": "Tupy"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O resultado distingue avanço externo de menor demanda em segmentos domésticos. A avaliação exige acompanhar utilização da capacidade e caixa após investimento, em vez de extrapolar o crescimento agregado.",
+        "titulo": "Crescimento precisa remunerar expansão"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O acordo de dezembro para controlar a V.J. Pamensky prevê pagamento na conclusão e depende de condições e aprovações. Não atribuímos contribuição financeira já consolidada à operação.",
+        "titulo": "Aquisição anunciada não está concluída"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A aquisição da distribuidora pode aproximar atendimento e produto no Canadá. O benefício competitivo depende da conclusão e da retenção de clientes, sem margem adicional presumida.",
+        "titulo": "Proximidade do cliente é hipótese a testar"
+      }
+    ],
+    "publicada_em": "2026-12-30T02:03:00.916536+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "As medidas de receita em reais, dólares e moedas locais têm bases diferentes. Conciliar aquisições e giro antes de extrapolar a melhora trimestral para caixa recorrente.",
+        "titulo": "Moeda e perímetro separados"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. Demanda externa e capacidade nova precisam gerar caixa após expansão; a compra da distribuidora canadense permanece condicional no documento consultado. O modelo de 18/12/2026 indica alvo R$ 22,48, potencial -52,17% e confiança C. A distância frente ao preço não elimina as limitações dos métodos e dos pares.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Matérias-primas, tarifas e despesas de expansão podem limitar a rentabilidade antes da maturação das novas fábricas."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Capacidade instalada e aquisição podem exigir capital sem gerar retorno incremental suficiente."
+      }
+    ],
+    "setor": "Industriais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "WEG: expansão e aquisição exigem retorno; controle tem novo enquadramento",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "No 3T26, receita, EBITDA e lucro crescem ante o ano anterior, com recuo da margem EBITDA. A transcrição posterior à nota anterior destaca expansão e alerta para custos e tarifas. O tom é construtivo, mas as perspectivas qualitativas examinadas não permitem classificar uma revisão de guidance financeiro agregado; mantemos esse campo sem dado.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A gestão associa expansão a oportunidades em redes elétricas e geradores; o teste é converter demanda em retorno incremental sem consumo persistente de giro.",
+        "vetor": "Produtividade das novas instalações"
+      },
+      {
+        "direcao": "negativo",
+        "evidencias": [
+          {
+            "fato": "val.BR_WEG.ke",
+            "nome": "Custo de capital próprio",
+            "valor": "12,10%"
+          },
+          {
+            "fato": "val.BR_WEG.cv_metodos",
+            "nome": "Dispersão entre métodos (CV)",
+            "valor": "33,21%"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O modelo usa ke 12,10% e dispersão 33,21%. A leitura exige confrontar premissas de crescimento e reinvestimento, sem tratar o desconto modelado como certeza.",
+        "vetor": "Retorno requerido e preço"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

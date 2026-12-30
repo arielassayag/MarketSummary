@@ -1,0 +1,375 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 2,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "f00026b0ebe521eb3c1970ba3a95d2a9f4cddb1b5cd45f1221fd119e579ecac2",
+    "factbook": "0ccccdd7fe63deb82b11c2fea0b32825a31db045340bc02696a41b62d9a97ef1",
+    "nota_json": "ddcdcb879de868aa50fc0ceb33b8ac3897f86c9ce0ab891deed607859655ed5d"
+  },
+  "is_synthetic": false,
+  "issuer_id": "MX_CEMEX",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-18",
+  "published_at": "2026-12-30T01:52:14.677903+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O objetivo anunciado é redirecionar recursos a oportunidades estratégicas. Julgar retorno realizado após investimento, sem antecipar valor de negociações condicionadas.",
+        "titulo": "Reciclagem sob teste de retorno"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Confirmação documental de alienações e do uso dos recursos, sujeita às condições contratuais; sem data de conclusão confirmada nesta consulta.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "tipo": "m_a"
+      }
+    ],
+    "cenarios": {
+      "base": "Margens sustentáveis com disciplina de capital; alvo US$ 10,46 em dólar.",
+      "otimista": "Eficiência e caixa normalizado remuneram manutenção; alvo US$ 15,81 em dólar.",
+      "pessimista": "Demanda e custos pressionam retorno; alvo US$ 4,99 em dólar."
+    },
+    "comentario_valuation": "Referência US$ 8,88, alvo US$ 10,46, WACC 8,54% e ke 10,12% são preservados. Consenso US$ 14,41 e diferença -27,42% não comprovam expectativas precificadas. A dispersão 20,60% e os pares de mineração e siderurgia limitam comparações diretas. Conservar a unidade em dólar e não misturá-la com certificados locais.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A leitura favorável enfraquece se manutenção e demanda absorverem as economias. A cautela diminui se caixa recorrente sustentar retorno após investimento sem depender de novas vendas de ativos.",
+        "titulo": "Economias podem ser consumidas pelo ciclo"
+      }
+    ],
+    "conviccao": 2,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.MX_CEMEX.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 8,88"
+      },
+      {
+        "fato": "val.MX_CEMEX.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 10,46"
+      },
+      {
+        "fato": "val.MX_CEMEX.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+17,78%"
+      },
+      {
+        "fato": "val.MX_CEMEX.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.MX_CEMEX.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.MX_CEMEX.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 15,81"
+      },
+      {
+        "fato": "val.MX_CEMEX.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "7,23%"
+      },
+      {
+        "fato": "val.MX_CEMEX.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 4,99"
+      },
+      {
+        "fato": "val.MX_CEMEX.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "5,70%"
+      },
+      {
+        "fato": "val.MX_CEMEX.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "10,12%"
+      },
+      {
+        "fato": "val.MX_CEMEX.wacc",
+        "rotulo": "WACC",
+        "valor": "8,54%"
+      },
+      {
+        "fato": "val.MX_CEMEX.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.MX_CEMEX.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+18,42%"
+      },
+      {
+        "fato": "val.MX_CEMEX.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+8,55%"
+      },
+      {
+        "fato": "val.MX_CEMEX.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "10,1x"
+      },
+      {
+        "fato": "val.MX_CEMEX.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,0x"
+      },
+      {
+        "fato": "val.MX_CEMEX.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 14,41"
+      },
+      {
+        "fato": "val.MX_CEMEX.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-27,42%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "SEC / Cemex",
+        "publicado_em": "2026-10-26",
+        "tipo": "Regulador",
+        "titulo": "Comunicado de resultado trimestral",
+        "url": "https://www.sec.gov/Archives/edgar/data/1076378/000119312526430975/d110472dex1.htm"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "SEC / Cemex",
+        "publicado_em": "2026-10-26",
+        "tipo": "Regulador",
+        "titulo": "Demonstrações e ativos mantidos para venda",
+        "url": "https://www.sec.gov/Archives/edgar/data/1076378/000119312526430975/d110472dex2.htm"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F3",
+        "instituicao": "Cemex França",
+        "publicado_em": "2026-10-01",
+        "tipo": "Relações com investidores",
+        "titulo": "Projeto de cessão de ativos na França",
+        "url": "https://www.cemex.fr/w/cemex-poursuit-loptimisation-de-son-portefeuille-avec-un-projet-de-cession-dactifs-en-france"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Economias persistem após manutenção e giro normalizado.",
+      "Alienações concluídas modificam perímetro e investimento.",
+      "Caixa recorrente diverge da melhora de margem."
+    ],
+    "governanca": "O projeto de venda de ativos no sudeste francês está sujeito a consultas trabalhistas, acordos e autorizações nos materiais recebidos. Não reconhecer recurso como recebido antes de comprovação. Preservar direitos de ADS, certificados e demais instrumentos (Cemex, 01/10/2026 e 26/10/2026).",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Confrontar margem regional, giro, manutenção, arrendamentos e perímetro consolidado. Distinguir anúncio, fechamento e recebimento de alienações.",
+        "titulo": "Mesma base para margem e caixa"
+      }
+    ],
+    "issuer_id": "MX_CEMEX",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Ponte integral de caixa e arrendamentos não conciliada.",
+      "Conclusão posterior das vendas condicionadas não confirmada.",
+      "Guidance por item e calendário futuro não integralmente conciliados.",
+      "Sem suporte para atribuir expectativa específica ao mercado."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Produtora de cimento, concreto e agregados. Logística, energia, disponibilidade mineral e utilização industrial condicionam o retorno, com ciclos distintos por região (Cemex, 26/10/2026).",
+    "nome": "Cemex",
+    "o_que_mudou": "Desde a nota de 26/10/2026, atualizamos o retrato quantitativo e a diligência sobre ativos mantidos para venda. Não foi confirmada conclusão posterior do projeto francês. Mantemos neutralidade, sem converter ausência de confirmação em cancelamento.",
+    "pais": "México",
+    "pares": [
+      {
+        "issuer_id": "MX_ENDEAVOUR",
+        "nome": "Endeavour Silver"
+      },
+      {
+        "issuer_id": "MX_FIRSTMAJ",
+        "nome": "First Majestic Silver"
+      },
+      {
+        "issuer_id": "MX_GCC",
+        "nome": "GCC"
+      },
+      {
+        "issuer_id": "MX_GMEXICO",
+        "nome": "Grupo México"
+      },
+      {
+        "issuer_id": "MX_ORBIA",
+        "nome": "Orbia"
+      },
+      {
+        "issuer_id": "MX_PENOLES",
+        "nome": "Industrias Peñoles"
+      },
+      {
+        "issuer_id": "MX_TERNIUM",
+        "nome": "Ternium"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O comunicado trimestral atribui melhora a preços, volumes de cimento e Cutting Edge. O teste seguinte é sustentar margens com manutenção adequada e demanda normalizada, sem extrapolar a evolução consolidada a todas as regiões.",
+        "titulo": "Economias sob teste de persistência"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "As demonstrações distinguem ativos mantidos para venda e operações ainda consolidadas. Conclusão, recebimento e reinvestimento devem ser verificados separadamente da geração operacional.",
+        "titulo": "Alienação não é geração recorrente"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A otimização de redes pode melhorar utilização e retorno. Sua confirmação exige desempenho por mercado; diversificação não assegura compensação simultânea dos ciclos.",
+        "titulo": "Eficiência local e custo entregue"
+      }
+    ],
+    "publicada_em": "2026-12-30T01:52:14.677903+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Separar capital de giro, manutenção, arrendamentos e alienações. Fluxo gerencial maior não demonstra igual crescimento de caixa recorrente distribuível.",
+        "titulo": "Caixa normalizado após obrigações"
+      }
+    ],
+    "resumo": "Mantemos neutralidade, com convicção limitada. O modelo de 18/12/2026 aponta alvo US$ 10,46 em dólar, potencial +17,78% e confiança C. Eficiência e alienações têm funções econômicas distintas. Negociações e ativos mantidos para venda não equivalem a conclusão ou recebimento.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Demanda e manutenção podem absorver economias e limitar retorno industrial."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Caixa apoiado por alienações pode ser extrapolado indevidamente como recorrente; operações condicionadas podem não concluir no prazo esperado."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Cemex: eficiência precisa sustentar caixa recorrente após manutenção",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 divulgado em 26/10/2026 reporta melhora de vendas, EBITDA e caixa operacional, apoiada por eficiência e preços. A composição do fluxo e o perímetro das alienações exigem leitura conjunta das demonstrações. Não classificamos nova revisão de guidance sem confronto completo dos itens nesta reconsulta.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Monitorar economias após manutenção e custo entregue por região. Ganho de margem só sustenta valor se persistir depois das obrigações industriais.",
+        "vetor": "Preço, energia e eficiência"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O projeto francês permanece descrito como condicionado nos documentos consultados; não foi recebida confirmação posterior de conclusão.",
+        "vetor": "Reciclagem de ativos"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

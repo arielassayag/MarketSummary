@@ -1,0 +1,4532 @@
+{
+  "as_of": "2026-12-28",
+  "facts": {
+    "BR_TIM.adtv_usd_mm": {
+      "fact_id": "BR_TIM.adtv_usd_mm",
+      "formatted": "US$ 42,6 mi",
+      "formula": "média do valor negociado diário em USD somando todas as linhas (janela liquidity.adv_window_days), em milhões",
+      "inputs": [
+        "panel.assets[BR_TIM].adtv_usd"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Volume médio diário negociado (todas as linhas)",
+      "point_in_time": true,
+      "unit": "usd_mm",
+      "value": 42.5960210028395
+    },
+    "BR_TIM.analyst_count": {
+      "fact_id": "BR_TIM.analyst_count",
+      "formatted": "14",
+      "formula": "number_of_analyst_opinions da fonte; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].number_of_analyst_opinions"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Número de analistas cobrindo",
+      "point_in_time": false,
+      "unit": "count",
+      "value": 14.0
+    },
+    "BR_TIM.beta": {
+      "fact_id": "BR_TIM.beta",
+      "formatted": "0,10",
+      "formula": "beta reportado pela fonte de fundamentos; retrato atual (não PIT)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].beta"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Beta da fonte de dados",
+      "point_in_time": false,
+      "unit": "ratio",
+      "value": 0.097
+    },
+    "BR_TIM.borrow_fee": {
+      "fact_id": "BR_TIM.borrow_fee",
+      "formatted": "n/d",
+      "formula": "maior taxa de aluguel entre as linhas do emissor; retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].borrow_fee"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Taxa de aluguel anual (observada ou estimada)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "BR_TIM.days_to_cover": {
+      "fact_id": "BR_TIM.days_to_cover",
+      "formatted": "n/d",
+      "formula": "ações vendidas ou doadas / volume médio diário de ações; volume zero com posição vendida ⇒ infinito (sem volume); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].days_to_cover"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Dias para cobrir (short / volume médio)",
+      "point_in_time": false,
+      "unit": "days",
+      "value": null
+    },
+    "BR_TIM.div_yield": {
+      "fact_id": "BR_TIM.div_yield",
+      "formatted": "3,35%",
+      "formula": "dividend_yield da fonte (decimal); fora de [0, 1] ⇒ n/d (unidade ambígua); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].dividend_yield"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Dividend yield",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.0335
+    },
+    "BR_TIM.ev_ebitda": {
+      "fact_id": "BR_TIM.ev_ebitda",
+      "formatted": "5,4x",
+      "formula": "enterprise_to_ebitda da fonte; valores não positivos ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].enterprise_to_ebitda"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "EV / EBITDA",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 5.408
+    },
+    "BR_TIM.mcap_usd_bn": {
+      "fact_id": "BR_TIM.mcap_usd_bn",
+      "formatted": "US$ 9,2 bi",
+      "formula": "market_cap da fonte × câmbio do último pregão; valor em USD (exibido em bilhões); retrato atual (não PIT)",
+      "inputs": [
+        "panel.assets[BR_TIM].market_cap_usd"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Valor de mercado em USD",
+      "point_in_time": false,
+      "unit": "usd",
+      "value": 9225873936.787905
+    },
+    "BR_TIM.pb": {
+      "fact_id": "BR_TIM.pb",
+      "formatted": "2,1x",
+      "formula": "price_to_book da fonte; fora de (0; 30] ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].price_to_book"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço / valor patrimonial (fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 2.0638359
+    },
+    "BR_TIM.pe_trailing": {
+      "fact_id": "BR_TIM.pe_trailing",
+      "formatted": "12,8x",
+      "formula": "trailing_pe da fonte; fora de (0; 100] ⇒ n/d (lucro deprimido ou erro da fonte); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].trailing_pe"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "P/L (lucro dos últimos 12 meses, fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 12.818713
+    },
+    "BR_TIM.ret_12m_usd": {
+      "fact_id": "BR_TIM.ret_12m_usd",
+      "formatted": "-1,05%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 252 pregões até 2026-12-28; cobertura 241/252 pregões (96%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_TIM]",
+        "janela=2026-01-08..2026-12-28",
+        "cobertura=241/252"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Retorno total em USD — 12 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.010523951614365923
+    },
+    "BR_TIM.ret_1m_usd": {
+      "fact_id": "BR_TIM.ret_1m_usd",
+      "formatted": "-4,17%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 21 pregões até 2026-12-28; cobertura 20/21 pregões (95%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_TIM]",
+        "janela=2026-11-27..2026-12-28",
+        "cobertura=20/21"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Retorno total em USD — 1 mês",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.04169032825571417
+    },
+    "BR_TIM.ret_1w_usd": {
+      "fact_id": "BR_TIM.ret_1w_usd",
+      "formatted": "+2,68%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 5 pregões até 2026-12-28; cobertura 4/5 pregões (80%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_TIM]",
+        "janela=2026-12-21..2026-12-28",
+        "cobertura=4/5"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Retorno total em USD — 1 semana",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.026796354264770894
+    },
+    "BR_TIM.ret_3m_usd": {
+      "fact_id": "BR_TIM.ret_3m_usd",
+      "formatted": "+9,88%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 63 pregões até 2026-12-28; cobertura 59/63 pregões (94%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_TIM]",
+        "janela=2026-09-30..2026-12-28",
+        "cobertura=59/63"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Retorno total em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.09883566639294639
+    },
+    "BR_TIM.ret_ytd_usd": {
+      "fact_id": "BR_TIM.ret_ytd_usd",
+      "formatted": "+4,31%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD de 2026 até 2026-12-28; cobertura 245/256 pregões (96%)",
+      "inputs": [
+        "panel.returns[BR_TIM]",
+        "janela=2026-01-02..2026-12-28",
+        "cobertura=245/256"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Retorno total em USD — no ano",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.04308472925054718
+    },
+    "BR_TIM.roe": {
+      "fact_id": "BR_TIM.roe",
+      "formatted": "16,29%",
+      "formula": "return_on_equity da fonte (decimal); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].return_on_equity"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Retorno sobre o patrimônio (ROE)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.16285999
+    },
+    "BR_TIM.si_pct_float": {
+      "fact_id": "BR_TIM.si_pct_float",
+      "formatted": "n/d",
+      "formula": "máximo entre short_pct_float (linhas US) e lending_pct_shares (BTC B3); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].si_pct_float"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Short interest (% do free float, proxy)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "BR_TIM.squeeze_score": {
+      "fact_id": "BR_TIM.squeeze_score",
+      "formatted": "n/d",
+      "formula": "média ponderada dos componentes si/dtc/fee/mom/float/catalyst com regra do máximo (analytics.squeeze)",
+      "inputs": [
+        "squeeze_table[ausente].squeeze_score"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Escore de risco de short squeeze (0–100)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": null
+    },
+    "BR_TIM.target_upside": {
+      "fact_id": "BR_TIM.target_upside",
+      "formatted": "+11,41%",
+      "formula": "target_mean_price / último fechamento da mesma linha − 1; preço de 2026-12-28; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TIMS3.SA].target_mean_price",
+        "close[TIMS3.SA]"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Upside ao preço-alvo médio do consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.11412872583606393
+    },
+    "BR_TIM.vol_3m": {
+      "fact_id": "BR_TIM.vol_3m",
+      "formatted": "46,62%",
+      "formula": "desvio-padrão amostral dos retornos diários em USD dos últimos 63 pregões × √252; cobertura 59/63 pregões (94%)",
+      "inputs": [
+        "panel.returns[BR_TIM]",
+        "cobertura=59/63"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Volatilidade anualizada em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.46621850870898
+    },
+    "BR_VIVO.adtv_usd_mm": {
+      "fact_id": "BR_VIVO.adtv_usd_mm",
+      "formatted": "US$ 53,8 mi",
+      "formula": "média do valor negociado diário em USD somando todas as linhas (janela liquidity.adv_window_days), em milhões",
+      "inputs": [
+        "panel.assets[BR_VIVO].adtv_usd"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Volume médio diário negociado (todas as linhas)",
+      "point_in_time": true,
+      "unit": "usd_mm",
+      "value": 53.80088857332051
+    },
+    "BR_VIVO.analyst_count": {
+      "fact_id": "BR_VIVO.analyst_count",
+      "formatted": "14",
+      "formula": "number_of_analyst_opinions da fonte; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].number_of_analyst_opinions"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Número de analistas cobrindo",
+      "point_in_time": false,
+      "unit": "count",
+      "value": 14.0
+    },
+    "BR_VIVO.beta": {
+      "fact_id": "BR_VIVO.beta",
+      "formatted": "0,17",
+      "formula": "beta reportado pela fonte de fundamentos; retrato atual (não PIT)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].beta"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Beta da fonte de dados",
+      "point_in_time": false,
+      "unit": "ratio",
+      "value": 0.173
+    },
+    "BR_VIVO.borrow_fee": {
+      "fact_id": "BR_VIVO.borrow_fee",
+      "formatted": "n/d",
+      "formula": "maior taxa de aluguel entre as linhas do emissor; retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].borrow_fee"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Taxa de aluguel anual (observada ou estimada)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "BR_VIVO.days_to_cover": {
+      "fact_id": "BR_VIVO.days_to_cover",
+      "formatted": "n/d",
+      "formula": "ações vendidas ou doadas / volume médio diário de ações; volume zero com posição vendida ⇒ infinito (sem volume); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].days_to_cover"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Dias para cobrir (short / volume médio)",
+      "point_in_time": false,
+      "unit": "days",
+      "value": null
+    },
+    "BR_VIVO.div_yield": {
+      "fact_id": "BR_VIVO.div_yield",
+      "formatted": "7,15%",
+      "formula": "dividend_yield da fonte (decimal); fora de [0, 1] ⇒ n/d (unidade ambígua); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].dividend_yield"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Dividend yield",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.07150000000000001
+    },
+    "BR_VIVO.ev_ebitda": {
+      "fact_id": "BR_VIVO.ev_ebitda",
+      "formatted": "6,2x",
+      "formula": "enterprise_to_ebitda da fonte; valores não positivos ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].enterprise_to_ebitda"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "EV / EBITDA",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 6.249
+    },
+    "BR_VIVO.mcap_usd_bn": {
+      "fact_id": "BR_VIVO.mcap_usd_bn",
+      "formatted": "US$ 20,2 bi",
+      "formula": "market_cap da fonte × câmbio do último pregão; valor em USD (exibido em bilhões); retrato atual (não PIT)",
+      "inputs": [
+        "panel.assets[BR_VIVO].market_cap_usd"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Valor de mercado em USD",
+      "point_in_time": false,
+      "unit": "usd",
+      "value": 20247346778.976376
+    },
+    "BR_VIVO.pb": {
+      "fact_id": "BR_VIVO.pb",
+      "formatted": "1,7x",
+      "formula": "price_to_book da fonte; fora de (0; 30] ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].price_to_book"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço / valor patrimonial (fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 1.7126992
+    },
+    "BR_VIVO.pe_trailing": {
+      "fact_id": "BR_VIVO.pe_trailing",
+      "formatted": "16,0x",
+      "formula": "trailing_pe da fonte; fora de (0; 100] ⇒ n/d (lucro deprimido ou erro da fonte); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].trailing_pe"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "P/L (lucro dos últimos 12 meses, fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 16.044842
+    },
+    "BR_VIVO.ret_12m_usd": {
+      "fact_id": "BR_VIVO.ret_12m_usd",
+      "formatted": "+11,77%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 252 pregões até 2026-12-28; cobertura 241/252 pregões (96%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_VIVO]",
+        "janela=2026-01-08..2026-12-28",
+        "cobertura=241/252"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Retorno total em USD — 12 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.11771274442402047
+    },
+    "BR_VIVO.ret_1m_usd": {
+      "fact_id": "BR_VIVO.ret_1m_usd",
+      "formatted": "-0,26%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 21 pregões até 2026-12-28; cobertura 20/21 pregões (95%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_VIVO]",
+        "janela=2026-11-27..2026-12-28",
+        "cobertura=20/21"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Retorno total em USD — 1 mês",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.0025873266128244587
+    },
+    "BR_VIVO.ret_1w_usd": {
+      "fact_id": "BR_VIVO.ret_1w_usd",
+      "formatted": "+1,88%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 5 pregões até 2026-12-28; cobertura 4/5 pregões (80%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_VIVO]",
+        "janela=2026-12-21..2026-12-28",
+        "cobertura=4/5"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Retorno total em USD — 1 semana",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.01876642785195659
+    },
+    "BR_VIVO.ret_3m_usd": {
+      "fact_id": "BR_VIVO.ret_3m_usd",
+      "formatted": "+12,78%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 63 pregões até 2026-12-28; cobertura 59/63 pregões (94%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[BR_VIVO]",
+        "janela=2026-09-30..2026-12-28",
+        "cobertura=59/63"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Retorno total em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.12784415869219368
+    },
+    "BR_VIVO.ret_ytd_usd": {
+      "fact_id": "BR_VIVO.ret_ytd_usd",
+      "formatted": "+14,68%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD de 2026 até 2026-12-28; cobertura 245/256 pregões (96%)",
+      "inputs": [
+        "panel.returns[BR_VIVO]",
+        "janela=2026-01-02..2026-12-28",
+        "cobertura=245/256"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Retorno total em USD — no ano",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.1468197575371315
+    },
+    "BR_VIVO.roe": {
+      "fact_id": "BR_VIVO.roe",
+      "formatted": "10,61%",
+      "formula": "return_on_equity da fonte (decimal); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].return_on_equity"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Retorno sobre o patrimônio (ROE)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.10606
+    },
+    "BR_VIVO.si_pct_float": {
+      "fact_id": "BR_VIVO.si_pct_float",
+      "formatted": "n/d",
+      "formula": "máximo entre short_pct_float (linhas US) e lending_pct_shares (BTC B3); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].si_pct_float"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Short interest (% do free float, proxy)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "BR_VIVO.squeeze_score": {
+      "fact_id": "BR_VIVO.squeeze_score",
+      "formatted": "n/d",
+      "formula": "média ponderada dos componentes si/dtc/fee/mom/float/catalyst com regra do máximo (analytics.squeeze)",
+      "inputs": [
+        "squeeze_table[ausente].squeeze_score"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Escore de risco de short squeeze (0–100)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": null
+    },
+    "BR_VIVO.target_upside": {
+      "fact_id": "BR_VIVO.target_upside",
+      "formatted": "+6,26%",
+      "formula": "target_mean_price / último fechamento da mesma linha − 1; preço de 2026-12-28; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[VIVT3.SA].target_mean_price",
+        "close[VIVT3.SA]"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Upside ao preço-alvo médio do consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.06258195590664406
+    },
+    "BR_VIVO.vol_3m": {
+      "fact_id": "BR_VIVO.vol_3m",
+      "formatted": "46,39%",
+      "formula": "desvio-padrão amostral dos retornos diários em USD dos últimos 63 pregões × √252; cobertura 59/63 pregões (94%)",
+      "inputs": [
+        "panel.returns[BR_VIVO]",
+        "cobertura=59/63"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Volatilidade anualizada em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.46385460967985015
+    },
+    "MX_AMX.adtv_usd_mm": {
+      "fact_id": "MX_AMX.adtv_usd_mm",
+      "formatted": "US$ 101,8 mi",
+      "formula": "média do valor negociado diário em USD somando todas as linhas (janela liquidity.adv_window_days), em milhões",
+      "inputs": [
+        "panel.assets[MX_AMX].adtv_usd"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Volume médio diário negociado (todas as linhas)",
+      "point_in_time": true,
+      "unit": "usd_mm",
+      "value": 101.83675126692458
+    },
+    "MX_AMX.analyst_count": {
+      "fact_id": "MX_AMX.analyst_count",
+      "formatted": "11",
+      "formula": "number_of_analyst_opinions da fonte; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[AMXB.MX].number_of_analyst_opinions"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Número de analistas cobrindo",
+      "point_in_time": false,
+      "unit": "count",
+      "value": 11.0
+    },
+    "MX_AMX.beta": {
+      "fact_id": "MX_AMX.beta",
+      "formatted": "0,12",
+      "formula": "beta reportado pela fonte de fundamentos; retrato atual (não PIT)",
+      "inputs": [
+        "fundamentals[AMXB.MX].beta"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Beta da fonte de dados",
+      "point_in_time": false,
+      "unit": "ratio",
+      "value": 0.116
+    },
+    "MX_AMX.borrow_fee": {
+      "fact_id": "MX_AMX.borrow_fee",
+      "formatted": "n/d",
+      "formula": "maior taxa de aluguel entre as linhas do emissor; retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].borrow_fee"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Taxa de aluguel anual (observada ou estimada)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_AMX.days_to_cover": {
+      "fact_id": "MX_AMX.days_to_cover",
+      "formatted": "n/d",
+      "formula": "ações vendidas ou doadas / volume médio diário de ações; volume zero com posição vendida ⇒ infinito (sem volume); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].days_to_cover"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Dias para cobrir (short / volume médio)",
+      "point_in_time": false,
+      "unit": "days",
+      "value": null
+    },
+    "MX_AMX.div_yield": {
+      "fact_id": "MX_AMX.div_yield",
+      "formatted": "2,13%",
+      "formula": "dividend_yield da fonte (decimal); fora de [0, 1] ⇒ n/d (unidade ambígua); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[AMXB.MX].dividend_yield"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Dividend yield",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.0213
+    },
+    "MX_AMX.ev_ebitda": {
+      "fact_id": "MX_AMX.ev_ebitda",
+      "formatted": "6,8x",
+      "formula": "enterprise_to_ebitda da fonte; valores não positivos ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[AMXB.MX].enterprise_to_ebitda"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "EV / EBITDA",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 6.752
+    },
+    "MX_AMX.mcap_usd_bn": {
+      "fact_id": "MX_AMX.mcap_usd_bn",
+      "formatted": "US$ 75,8 bi",
+      "formula": "market_cap da fonte × câmbio do último pregão; valor em USD (exibido em bilhões); retrato atual (não PIT)",
+      "inputs": [
+        "panel.assets[MX_AMX].market_cap_usd"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Valor de mercado em USD",
+      "point_in_time": false,
+      "unit": "usd",
+      "value": 75763187712.0
+    },
+    "MX_AMX.pb": {
+      "fact_id": "MX_AMX.pb",
+      "formatted": "3,8x",
+      "formula": "price_to_book da fonte; fora de (0; 30] ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[AMXB.MX].price_to_book"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço / valor patrimonial (fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 3.7535264
+    },
+    "MX_AMX.pe_trailing": {
+      "fact_id": "MX_AMX.pe_trailing",
+      "formatted": "16,6x",
+      "formula": "trailing_pe da fonte; fora de (0; 100] ⇒ n/d (lucro deprimido ou erro da fonte); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[AMXB.MX].trailing_pe"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "P/L (lucro dos últimos 12 meses, fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 16.63158
+    },
+    "MX_AMX.ret_12m_usd": {
+      "fact_id": "MX_AMX.ret_12m_usd",
+      "formatted": "+28,19%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 252 pregões até 2026-12-28; cobertura 244/252 pregões (97%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_AMX]",
+        "janela=2026-01-08..2026-12-28",
+        "cobertura=244/252"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Retorno total em USD — 12 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.28193144592780617
+    },
+    "MX_AMX.ret_1m_usd": {
+      "fact_id": "MX_AMX.ret_1m_usd",
+      "formatted": "+2,13%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 21 pregões até 2026-12-28; cobertura 21/21 pregões (100%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_AMX]",
+        "janela=2026-11-27..2026-12-28",
+        "cobertura=21/21"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Retorno total em USD — 1 mês",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.02128516846446371
+    },
+    "MX_AMX.ret_1w_usd": {
+      "fact_id": "MX_AMX.ret_1w_usd",
+      "formatted": "+3,25%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 5 pregões até 2026-12-28; cobertura 5/5 pregões (100%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_AMX]",
+        "janela=2026-12-21..2026-12-28",
+        "cobertura=5/5"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Retorno total em USD — 1 semana",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.03248076214649287
+    },
+    "MX_AMX.ret_3m_usd": {
+      "fact_id": "MX_AMX.ret_3m_usd",
+      "formatted": "+18,07%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 63 pregões até 2026-12-28; cobertura 62/63 pregões (98%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_AMX]",
+        "janela=2026-09-30..2026-12-28",
+        "cobertura=62/63"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Retorno total em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.1806834974979563
+    },
+    "MX_AMX.ret_ytd_usd": {
+      "fact_id": "MX_AMX.ret_ytd_usd",
+      "formatted": "+25,90%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD de 2026 até 2026-12-28; cobertura 248/256 pregões (97%)",
+      "inputs": [
+        "panel.returns[MX_AMX]",
+        "janela=2026-01-02..2026-12-28",
+        "cobertura=248/256"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Retorno total em USD — no ano",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.25898434532415426
+    },
+    "MX_AMX.roe": {
+      "fact_id": "MX_AMX.roe",
+      "formatted": "20,98%",
+      "formula": "return_on_equity da fonte (decimal); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[AMXB.MX].return_on_equity"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Retorno sobre o patrimônio (ROE)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.20977
+    },
+    "MX_AMX.si_pct_float": {
+      "fact_id": "MX_AMX.si_pct_float",
+      "formatted": "n/d",
+      "formula": "máximo entre short_pct_float (linhas US) e lending_pct_shares (BTC B3); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].si_pct_float"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Short interest (% do free float, proxy)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_AMX.squeeze_score": {
+      "fact_id": "MX_AMX.squeeze_score",
+      "formatted": "n/d",
+      "formula": "média ponderada dos componentes si/dtc/fee/mom/float/catalyst com regra do máximo (analytics.squeeze)",
+      "inputs": [
+        "squeeze_table[ausente].squeeze_score"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Escore de risco de short squeeze (0–100)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": null
+    },
+    "MX_AMX.target_upside": {
+      "fact_id": "MX_AMX.target_upside",
+      "formatted": "+1,32%",
+      "formula": "target_mean_price / último fechamento da mesma linha − 1; preço de 2026-12-28; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[AMXB.MX].target_mean_price",
+        "close[AMXB.MX]"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Upside ao preço-alvo médio do consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.013171736174452109
+    },
+    "MX_AMX.vol_3m": {
+      "fact_id": "MX_AMX.vol_3m",
+      "formatted": "28,24%",
+      "formula": "desvio-padrão amostral dos retornos diários em USD dos últimos 63 pregões × √252; cobertura 62/63 pregões (98%)",
+      "inputs": [
+        "panel.returns[MX_AMX]",
+        "cobertura=62/63"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Volatilidade anualizada em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.2823991226390324
+    },
+    "MX_MEGACABLE.adtv_usd_mm": {
+      "fact_id": "MX_MEGACABLE.adtv_usd_mm",
+      "formatted": "US$ 4,1 mi",
+      "formula": "média do valor negociado diário em USD somando todas as linhas (janela liquidity.adv_window_days), em milhões",
+      "inputs": [
+        "panel.assets[MX_MEGACABLE].adtv_usd"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Volume médio diário negociado (todas as linhas)",
+      "point_in_time": true,
+      "unit": "usd_mm",
+      "value": 4.12605062462093
+    },
+    "MX_MEGACABLE.analyst_count": {
+      "fact_id": "MX_MEGACABLE.analyst_count",
+      "formatted": "13",
+      "formula": "number_of_analyst_opinions da fonte; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].number_of_analyst_opinions"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Número de analistas cobrindo",
+      "point_in_time": false,
+      "unit": "count",
+      "value": 13.0
+    },
+    "MX_MEGACABLE.beta": {
+      "fact_id": "MX_MEGACABLE.beta",
+      "formatted": "n/d",
+      "formula": "beta reportado pela fonte de fundamentos; retrato atual (não PIT)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].beta"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Beta da fonte de dados",
+      "point_in_time": false,
+      "unit": "ratio",
+      "value": null
+    },
+    "MX_MEGACABLE.borrow_fee": {
+      "fact_id": "MX_MEGACABLE.borrow_fee",
+      "formatted": "n/d",
+      "formula": "maior taxa de aluguel entre as linhas do emissor; retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].borrow_fee"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Taxa de aluguel anual (observada ou estimada)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_MEGACABLE.days_to_cover": {
+      "fact_id": "MX_MEGACABLE.days_to_cover",
+      "formatted": "n/d",
+      "formula": "ações vendidas ou doadas / volume médio diário de ações; volume zero com posição vendida ⇒ infinito (sem volume); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].days_to_cover"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Dias para cobrir (short / volume médio)",
+      "point_in_time": false,
+      "unit": "days",
+      "value": null
+    },
+    "MX_MEGACABLE.div_yield": {
+      "fact_id": "MX_MEGACABLE.div_yield",
+      "formatted": "n/d",
+      "formula": "dividend_yield da fonte (decimal); fora de [0, 1] ⇒ n/d (unidade ambígua); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].dividend_yield"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Dividend yield",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_MEGACABLE.ev_ebitda": {
+      "fact_id": "MX_MEGACABLE.ev_ebitda",
+      "formatted": "n/d",
+      "formula": "enterprise_to_ebitda da fonte; valores não positivos ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].enterprise_to_ebitda"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "EV / EBITDA",
+      "point_in_time": false,
+      "unit": "x",
+      "value": null
+    },
+    "MX_MEGACABLE.mcap_usd_bn": {
+      "fact_id": "MX_MEGACABLE.mcap_usd_bn",
+      "formatted": "n/d",
+      "formula": "market_cap da fonte × câmbio do último pregão; valor em USD (exibido em bilhões); retrato atual (não PIT)",
+      "inputs": [
+        "panel.assets[MX_MEGACABLE].market_cap_usd"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Valor de mercado em USD",
+      "point_in_time": false,
+      "unit": "usd",
+      "value": null
+    },
+    "MX_MEGACABLE.pb": {
+      "fact_id": "MX_MEGACABLE.pb",
+      "formatted": "1,6x",
+      "formula": "price_to_book da fonte; fora de (0; 30] ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].price_to_book"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço / valor patrimonial (fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 1.644547
+    },
+    "MX_MEGACABLE.pe_trailing": {
+      "fact_id": "MX_MEGACABLE.pe_trailing",
+      "formatted": "33,0x",
+      "formula": "trailing_pe da fonte; fora de (0; 100] ⇒ n/d (lucro deprimido ou erro da fonte); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].trailing_pe"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "P/L (lucro dos últimos 12 meses, fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 32.95939
+    },
+    "MX_MEGACABLE.ret_12m_usd": {
+      "fact_id": "MX_MEGACABLE.ret_12m_usd",
+      "formatted": "+16,26%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 252 pregões até 2026-12-28; cobertura 243/252 pregões (96%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_MEGACABLE]",
+        "janela=2026-01-08..2026-12-28",
+        "cobertura=243/252"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Retorno total em USD — 12 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.16259598158534794
+    },
+    "MX_MEGACABLE.ret_1m_usd": {
+      "fact_id": "MX_MEGACABLE.ret_1m_usd",
+      "formatted": "+13,84%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 21 pregões até 2026-12-28; cobertura 21/21 pregões (100%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_MEGACABLE]",
+        "janela=2026-11-27..2026-12-28",
+        "cobertura=21/21"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Retorno total em USD — 1 mês",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.13837849260463964
+    },
+    "MX_MEGACABLE.ret_1w_usd": {
+      "fact_id": "MX_MEGACABLE.ret_1w_usd",
+      "formatted": "+6,08%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 5 pregões até 2026-12-28; cobertura 5/5 pregões (100%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_MEGACABLE]",
+        "janela=2026-12-21..2026-12-28",
+        "cobertura=5/5"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Retorno total em USD — 1 semana",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.06077896810125605
+    },
+    "MX_MEGACABLE.ret_3m_usd": {
+      "fact_id": "MX_MEGACABLE.ret_3m_usd",
+      "formatted": "+11,56%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 63 pregões até 2026-12-28; cobertura 61/63 pregões (97%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_MEGACABLE]",
+        "janela=2026-09-30..2026-12-28",
+        "cobertura=61/63"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Retorno total em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.11557379289916181
+    },
+    "MX_MEGACABLE.ret_ytd_usd": {
+      "fact_id": "MX_MEGACABLE.ret_ytd_usd",
+      "formatted": "+19,48%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD de 2026 até 2026-12-28; cobertura 247/256 pregões (96%)",
+      "inputs": [
+        "panel.returns[MX_MEGACABLE]",
+        "janela=2026-01-02..2026-12-28",
+        "cobertura=247/256"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Retorno total em USD — no ano",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.19481504522234094
+    },
+    "MX_MEGACABLE.roe": {
+      "fact_id": "MX_MEGACABLE.roe",
+      "formatted": "n/d",
+      "formula": "return_on_equity da fonte (decimal); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].return_on_equity"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Retorno sobre o patrimônio (ROE)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_MEGACABLE.si_pct_float": {
+      "fact_id": "MX_MEGACABLE.si_pct_float",
+      "formatted": "n/d",
+      "formula": "máximo entre short_pct_float (linhas US) e lending_pct_shares (BTC B3); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].si_pct_float"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Short interest (% do free float, proxy)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_MEGACABLE.squeeze_score": {
+      "fact_id": "MX_MEGACABLE.squeeze_score",
+      "formatted": "n/d",
+      "formula": "média ponderada dos componentes si/dtc/fee/mom/float/catalyst com regra do máximo (analytics.squeeze)",
+      "inputs": [
+        "squeeze_table[ausente].squeeze_score"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Escore de risco de short squeeze (0–100)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": null
+    },
+    "MX_MEGACABLE.target_upside": {
+      "fact_id": "MX_MEGACABLE.target_upside",
+      "formatted": "+9,92%",
+      "formula": "target_mean_price / último fechamento da mesma linha − 1; preço de 2026-12-28; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[MEGACPO.MX].target_mean_price",
+        "close[MEGACPO.MX]"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Upside ao preço-alvo médio do consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.09919247120739594
+    },
+    "MX_MEGACABLE.vol_3m": {
+      "fact_id": "MX_MEGACABLE.vol_3m",
+      "formatted": "31,22%",
+      "formula": "desvio-padrão amostral dos retornos diários em USD dos últimos 63 pregões × √252; cobertura 61/63 pregões (97%)",
+      "inputs": [
+        "panel.returns[MX_MEGACABLE]",
+        "cobertura=61/63"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Volatilidade anualizada em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.3122345288133843
+    },
+    "MX_TELEVISA.adtv_usd_mm": {
+      "fact_id": "MX_TELEVISA.adtv_usd_mm",
+      "formatted": "US$ 4,3 mi",
+      "formula": "média do valor negociado diário em USD somando todas as linhas (janela liquidity.adv_window_days), em milhões",
+      "inputs": [
+        "panel.assets[MX_TELEVISA].adtv_usd"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Volume médio diário negociado (todas as linhas)",
+      "point_in_time": true,
+      "unit": "usd_mm",
+      "value": 4.336155177256776
+    },
+    "MX_TELEVISA.analyst_count": {
+      "fact_id": "MX_TELEVISA.analyst_count",
+      "formatted": "5",
+      "formula": "number_of_analyst_opinions da fonte; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].number_of_analyst_opinions"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Número de analistas cobrindo",
+      "point_in_time": false,
+      "unit": "count",
+      "value": 5.0
+    },
+    "MX_TELEVISA.beta": {
+      "fact_id": "MX_TELEVISA.beta",
+      "formatted": "0,98",
+      "formula": "beta reportado pela fonte de fundamentos; retrato atual (não PIT)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].beta"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Beta da fonte de dados",
+      "point_in_time": false,
+      "unit": "ratio",
+      "value": 0.976
+    },
+    "MX_TELEVISA.borrow_fee": {
+      "fact_id": "MX_TELEVISA.borrow_fee",
+      "formatted": "n/d",
+      "formula": "maior taxa de aluguel entre as linhas do emissor; retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].borrow_fee"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Taxa de aluguel anual (observada ou estimada)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_TELEVISA.days_to_cover": {
+      "fact_id": "MX_TELEVISA.days_to_cover",
+      "formatted": "n/d",
+      "formula": "ações vendidas ou doadas / volume médio diário de ações; volume zero com posição vendida ⇒ infinito (sem volume); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].days_to_cover"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Dias para cobrir (short / volume médio)",
+      "point_in_time": false,
+      "unit": "days",
+      "value": null
+    },
+    "MX_TELEVISA.div_yield": {
+      "fact_id": "MX_TELEVISA.div_yield",
+      "formatted": "0,00%",
+      "formula": "dividend_yield da fonte (decimal); fora de [0, 1] ⇒ n/d (unidade ambígua); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].dividend_yield"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Dividend yield",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.0
+    },
+    "MX_TELEVISA.ev_ebitda": {
+      "fact_id": "MX_TELEVISA.ev_ebitda",
+      "formatted": "3,7x",
+      "formula": "enterprise_to_ebitda da fonte; valores não positivos ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].enterprise_to_ebitda"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "EV / EBITDA",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 3.683
+    },
+    "MX_TELEVISA.mcap_usd_bn": {
+      "fact_id": "MX_TELEVISA.mcap_usd_bn",
+      "formatted": "US$ 2,1 bi",
+      "formula": "market_cap da fonte × câmbio do último pregão; valor em USD (exibido em bilhões); retrato atual (não PIT)",
+      "inputs": [
+        "panel.assets[MX_TELEVISA].market_cap_usd"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Valor de mercado em USD",
+      "point_in_time": false,
+      "unit": "usd",
+      "value": 2067863873.151018
+    },
+    "MX_TELEVISA.pb": {
+      "fact_id": "MX_TELEVISA.pb",
+      "formatted": "0,2x",
+      "formula": "price_to_book da fonte; fora de (0; 30] ⇒ n/d; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].price_to_book"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço / valor patrimonial (fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 0.20072384
+    },
+    "MX_TELEVISA.pe_trailing": {
+      "fact_id": "MX_TELEVISA.pe_trailing",
+      "formatted": "n/d",
+      "formula": "trailing_pe da fonte; fora de (0; 100] ⇒ n/d (lucro deprimido ou erro da fonte); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].trailing_pe"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "P/L (lucro dos últimos 12 meses, fonte de mercado)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": null
+    },
+    "MX_TELEVISA.ret_12m_usd": {
+      "fact_id": "MX_TELEVISA.ret_12m_usd",
+      "formatted": "-30,20%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 252 pregões até 2026-12-28; cobertura 243/252 pregões (96%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_TELEVISA]",
+        "janela=2026-01-08..2026-12-28",
+        "cobertura=243/252"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Retorno total em USD — 12 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.3019899525579398
+    },
+    "MX_TELEVISA.ret_1m_usd": {
+      "fact_id": "MX_TELEVISA.ret_1m_usd",
+      "formatted": "-2,80%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 21 pregões até 2026-12-28; cobertura 21/21 pregões (100%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_TELEVISA]",
+        "janela=2026-11-27..2026-12-28",
+        "cobertura=21/21"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Retorno total em USD — 1 mês",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.028048481468964215
+    },
+    "MX_TELEVISA.ret_1w_usd": {
+      "fact_id": "MX_TELEVISA.ret_1w_usd",
+      "formatted": "+5,27%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 5 pregões até 2026-12-28; cobertura 5/5 pregões (100%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_TELEVISA]",
+        "janela=2026-12-21..2026-12-28",
+        "cobertura=5/5"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Retorno total em USD — 1 semana",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.05274767355011267
+    },
+    "MX_TELEVISA.ret_3m_usd": {
+      "fact_id": "MX_TELEVISA.ret_3m_usd",
+      "formatted": "-14,00%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD (linha primária) nos últimos 63 pregões até 2026-12-28; cobertura 61/63 pregões (97%); mínimo 80% de cobertura, dias sem dado não são preenchidos",
+      "inputs": [
+        "panel.returns[MX_TELEVISA]",
+        "janela=2026-09-30..2026-12-28",
+        "cobertura=61/63"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Retorno total em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.1399950163784165
+    },
+    "MX_TELEVISA.ret_ytd_usd": {
+      "fact_id": "MX_TELEVISA.ret_ytd_usd",
+      "formatted": "-30,88%",
+      "formula": "Π(1+r_d)−1 dos retornos diários em USD de 2026 até 2026-12-28; cobertura 247/256 pregões (96%)",
+      "inputs": [
+        "panel.returns[MX_TELEVISA]",
+        "janela=2026-01-02..2026-12-28",
+        "cobertura=247/256"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Retorno total em USD — no ano",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.30879555978116047
+    },
+    "MX_TELEVISA.roe": {
+      "fact_id": "MX_TELEVISA.roe",
+      "formatted": "-5,57%",
+      "formula": "return_on_equity da fonte (decimal); retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].return_on_equity"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Retorno sobre o patrimônio (ROE)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.05567
+    },
+    "MX_TELEVISA.si_pct_float": {
+      "fact_id": "MX_TELEVISA.si_pct_float",
+      "formatted": "n/d",
+      "formula": "máximo entre short_pct_float (linhas US) e lending_pct_shares (BTC B3); retrato atual",
+      "inputs": [
+        "squeeze_table[ausente].si_pct_float"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Short interest (% do free float, proxy)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "MX_TELEVISA.squeeze_score": {
+      "fact_id": "MX_TELEVISA.squeeze_score",
+      "formatted": "n/d",
+      "formula": "média ponderada dos componentes si/dtc/fee/mom/float/catalyst com regra do máximo (analytics.squeeze)",
+      "inputs": [
+        "squeeze_table[ausente].squeeze_score"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Escore de risco de short squeeze (0–100)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": null
+    },
+    "MX_TELEVISA.target_upside": {
+      "fact_id": "MX_TELEVISA.target_upside",
+      "formatted": "+54,85%",
+      "formula": "target_mean_price / último fechamento da mesma linha − 1; preço de 2026-12-28; retrato atual do snapshot (não point-in-time)",
+      "inputs": [
+        "fundamentals[TLEVISACPO.MX].target_mean_price",
+        "close[TLEVISACPO.MX]"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Upside ao preço-alvo médio do consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.5484693576176438
+    },
+    "MX_TELEVISA.vol_3m": {
+      "fact_id": "MX_TELEVISA.vol_3m",
+      "formatted": "40,95%",
+      "formula": "desvio-padrão amostral dos retornos diários em USD dos últimos 63 pregões × √252; cobertura 61/63 pregões (97%)",
+      "inputs": [
+        "panel.returns[MX_TELEVISA]",
+        "cobertura=61/63"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Volatilidade anualizada em USD — 3 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.4094610194614145
+    },
+    "bench.ARGT.ret_1m": {
+      "fact_id": "bench.ARGT.ret_1m",
+      "formatted": "+8,55%",
+      "formula": "variação composta do fechamento de ARGT nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[ARGT]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de ARGT (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.08553223170423974
+    },
+    "bench.ARGT.ret_ytd": {
+      "fact_id": "bench.ARGT.ret_ytd",
+      "formatted": "-19,89%",
+      "formula": "variação composta do fechamento de ARGT de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[ARGT]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de ARGT no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.1988841437133817
+    },
+    "bench.BOVA11.SA.ret_1m": {
+      "fact_id": "bench.BOVA11.SA.ret_1m",
+      "formatted": "-5,68%",
+      "formula": "variação composta do fechamento de BOVA11.SA nos últimos 21 pregões até 2026-12-28, como cotado (em BRL, moeda local; sem conversão cambial); cobertura 20/21 pregões (95%)",
+      "inputs": [
+        "benchmarks[BOVA11.SA]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de BOVA11.SA (em BRL, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.05679410482050584
+    },
+    "bench.BOVA11.SA.ret_ytd": {
+      "fact_id": "bench.BOVA11.SA.ret_ytd",
+      "formatted": "+4,16%",
+      "formula": "variação composta do fechamento de BOVA11.SA de 2026 até 2026-12-28, como cotado (em BRL, moeda local; sem conversão cambial); cobertura 245/255 pregões (96%)",
+      "inputs": [
+        "benchmarks[BOVA11.SA]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de BOVA11.SA no ano (em BRL, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.041645581209206695
+    },
+    "bench.BZ=F.ret_1m": {
+      "fact_id": "bench.BZ=F.ret_1m",
+      "formatted": "-1,72%",
+      "formula": "variação composta do fechamento de BZ=F nos últimos 21 pregões até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[BZ=F]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de BZ=F (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.017224482429229915
+    },
+    "bench.BZ=F.ret_ytd": {
+      "fact_id": "bench.BZ=F.ret_ytd",
+      "formatted": "+48,15%",
+      "formula": "variação composta do fechamento de BZ=F de 2026 até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 249/255 pregões (98%)",
+      "inputs": [
+        "benchmarks[BZ=F]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de BZ=F no ano (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.48151197677053004
+    },
+    "bench.CL=F.ret_1m": {
+      "fact_id": "bench.CL=F.ret_1m",
+      "formatted": "-5,91%",
+      "formula": "variação composta do fechamento de CL=F nos últimos 21 pregões até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[CL=F]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de CL=F (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.05912147045049676
+    },
+    "bench.CL=F.ret_ytd": {
+      "fact_id": "bench.CL=F.ret_ytd",
+      "formatted": "+39,13%",
+      "formula": "variação composta do fechamento de CL=F de 2026 até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 249/255 pregões (98%)",
+      "inputs": [
+        "benchmarks[CL=F]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de CL=F no ano (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.3913270974790053
+    },
+    "bench.COLO.ret_1m": {
+      "fact_id": "bench.COLO.ret_1m",
+      "formatted": "+3,86%",
+      "formula": "variação composta do fechamento de COLO nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[COLO]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de COLO (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.038629741459725864
+    },
+    "bench.COLO.ret_ytd": {
+      "fact_id": "bench.COLO.ret_ytd",
+      "formatted": "+19,95%",
+      "formula": "variação composta do fechamento de COLO de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[COLO]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de COLO no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.19949497003685557
+    },
+    "bench.DX-Y.NYB.ret_1m": {
+      "fact_id": "bench.DX-Y.NYB.ret_1m",
+      "formatted": "+2,52%",
+      "formula": "variação composta do fechamento de DX-Y.NYB nos últimos 21 pregões até 2026-12-28, como cotado (variação do nível do índice; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[DX-Y.NYB]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de DX-Y.NYB (variação do nível do índice)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.02523586533726263
+    },
+    "bench.DX-Y.NYB.ret_ytd": {
+      "fact_id": "bench.DX-Y.NYB.ret_ytd",
+      "formatted": "+8,26%",
+      "formula": "variação composta do fechamento de DX-Y.NYB de 2026 até 2026-12-28, como cotado (variação do nível do índice; sem conversão cambial); cobertura 249/255 pregões (98%)",
+      "inputs": [
+        "benchmarks[DX-Y.NYB]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de DX-Y.NYB no ano (variação do nível do índice)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.08262111159379293
+    },
+    "bench.ECH.ret_1m": {
+      "fact_id": "bench.ECH.ret_1m",
+      "formatted": "+3,15%",
+      "formula": "variação composta do fechamento de ECH nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[ECH]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de ECH (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.03153150934285853
+    },
+    "bench.ECH.ret_ytd": {
+      "fact_id": "bench.ECH.ret_ytd",
+      "formatted": "-14,98%",
+      "formula": "variação composta do fechamento de ECH de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[ECH]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de ECH no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.14975254513004033
+    },
+    "bench.EEM.ret_1m": {
+      "fact_id": "bench.EEM.ret_1m",
+      "formatted": "+0,66%",
+      "formula": "variação composta do fechamento de EEM nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[EEM]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de EEM (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.00656026457224379
+    },
+    "bench.EEM.ret_ytd": {
+      "fact_id": "bench.EEM.ret_ytd",
+      "formatted": "+3,77%",
+      "formula": "variação composta do fechamento de EEM de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[EEM]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de EEM no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.037653105607080795
+    },
+    "bench.EPU.ret_1m": {
+      "fact_id": "bench.EPU.ret_1m",
+      "formatted": "-0,04%",
+      "formula": "variação composta do fechamento de EPU nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[EPU]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de EPU (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.0004103238824570976
+    },
+    "bench.EPU.ret_ytd": {
+      "fact_id": "bench.EPU.ret_ytd",
+      "formatted": "+1,01%",
+      "formula": "variação composta do fechamento de EPU de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[EPU]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de EPU no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.01008988766177632
+    },
+    "bench.EWW.ret_1m": {
+      "fact_id": "bench.EWW.ret_1m",
+      "formatted": "-2,71%",
+      "formula": "variação composta do fechamento de EWW nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[EWW]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de EWW (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.027133869145578027
+    },
+    "bench.EWW.ret_ytd": {
+      "fact_id": "bench.EWW.ret_ytd",
+      "formatted": "+2,91%",
+      "formula": "variação composta do fechamento de EWW de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[EWW]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de EWW no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.02913596696548204
+    },
+    "bench.EWZ.ret_1m": {
+      "fact_id": "bench.EWZ.ret_1m",
+      "formatted": "-0,13%",
+      "formula": "variação composta do fechamento de EWZ nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[EWZ]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de EWZ (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.0013262270683376265
+    },
+    "bench.EWZ.ret_ytd": {
+      "fact_id": "bench.EWZ.ret_ytd",
+      "formatted": "-5,19%",
+      "formula": "variação composta do fechamento de EWZ de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[EWZ]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de EWZ no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.051935775724140765
+    },
+    "bench.GC=F.ret_1m": {
+      "fact_id": "bench.GC=F.ret_1m",
+      "formatted": "+0,27%",
+      "formula": "variação composta do fechamento de GC=F nos últimos 21 pregões até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[GC=F]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de GC=F (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0026994477587010124
+    },
+    "bench.GC=F.ret_ytd": {
+      "fact_id": "bench.GC=F.ret_ytd",
+      "formatted": "-17,00%",
+      "formula": "variação composta do fechamento de GC=F de 2026 até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 249/255 pregões (98%)",
+      "inputs": [
+        "benchmarks[GC=F]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de GC=F no ano (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.17000299080835413
+    },
+    "bench.HG=F.ret_1m": {
+      "fact_id": "bench.HG=F.ret_1m",
+      "formatted": "-0,71%",
+      "formula": "variação composta do fechamento de HG=F nos últimos 21 pregões até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[HG=F]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de HG=F (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.007085641571320744
+    },
+    "bench.HG=F.ret_ytd": {
+      "fact_id": "bench.HG=F.ret_ytd",
+      "formatted": "-4,17%",
+      "formula": "variação composta do fechamento de HG=F de 2026 até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 249/255 pregões (98%)",
+      "inputs": [
+        "benchmarks[HG=F]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de HG=F no ano (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.041740697821949
+    },
+    "bench.ILF.ret_1m": {
+      "fact_id": "bench.ILF.ret_1m",
+      "formatted": "-0,77%",
+      "formula": "variação composta do fechamento de ILF nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[ILF]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de ILF (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.0076590557551086125
+    },
+    "bench.ILF.ret_ytd": {
+      "fact_id": "bench.ILF.ret_ytd",
+      "formatted": "-2,13%",
+      "formula": "variação composta do fechamento de ILF de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[ILF]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de ILF no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.021346519198450764
+    },
+    "bench.SI=F.ret_1m": {
+      "fact_id": "bench.SI=F.ret_1m",
+      "formatted": "-0,47%",
+      "formula": "variação composta do fechamento de SI=F nos últimos 21 pregões até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[SI=F]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de SI=F (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.004718529250093861
+    },
+    "bench.SI=F.ret_ytd": {
+      "fact_id": "bench.SI=F.ret_ytd",
+      "formatted": "-40,75%",
+      "formula": "variação composta do fechamento de SI=F de 2026 até 2026-12-28, como cotado (futuro cotado em USD; sem conversão cambial); cobertura 249/255 pregões (98%)",
+      "inputs": [
+        "benchmarks[SI=F]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de SI=F no ano (futuro cotado em USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.4075198931662889
+    },
+    "bench.SPY.ret_1m": {
+      "fact_id": "bench.SPY.ret_1m",
+      "formatted": "+3,05%",
+      "formula": "variação composta do fechamento de SPY nos últimos 21 pregões até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[SPY]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de SPY (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.03052881890630066
+    },
+    "bench.SPY.ret_ytd": {
+      "fact_id": "bench.SPY.ret_ytd",
+      "formatted": "+8,31%",
+      "formula": "variação composta do fechamento de SPY de 2026 até 2026-12-28, como cotado (USD; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[SPY]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de SPY no ano (USD)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.08308897759218636
+    },
+    "bench.^BVSP.ret_1m": {
+      "fact_id": "bench.^BVSP.ret_1m",
+      "formatted": "-5,54%",
+      "formula": "variação composta do fechamento de ^BVSP nos últimos 21 pregões até 2026-12-28, como cotado (em BRL, moeda local; sem conversão cambial); cobertura 20/21 pregões (95%)",
+      "inputs": [
+        "benchmarks[^BVSP]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de ^BVSP (em BRL, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.05544599781355852
+    },
+    "bench.^BVSP.ret_ytd": {
+      "fact_id": "bench.^BVSP.ret_ytd",
+      "formatted": "+3,64%",
+      "formula": "variação composta do fechamento de ^BVSP de 2026 até 2026-12-28, como cotado (em BRL, moeda local; sem conversão cambial); cobertura 245/255 pregões (96%)",
+      "inputs": [
+        "benchmarks[^BVSP]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de ^BVSP no ano (em BRL, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.03644375484872153
+    },
+    "bench.^MERV.ret_1m": {
+      "fact_id": "bench.^MERV.ret_1m",
+      "formatted": "n/d",
+      "formula": "variação composta do fechamento de ^MERV nos últimos 21 pregões até 2026-12-28, como cotado (em ARS, moeda local; sem conversão cambial); cobertura 0/21 pregões (0%)",
+      "inputs": [
+        "benchmarks[^MERV]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de ^MERV (em ARS, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": null
+    },
+    "bench.^MERV.ret_ytd": {
+      "fact_id": "bench.^MERV.ret_ytd",
+      "formatted": "n/d",
+      "formula": "variação composta do fechamento de ^MERV de 2026 até 2026-12-28, como cotado (em ARS, moeda local; sem conversão cambial); cobertura 195/255 pregões (76%)",
+      "inputs": [
+        "benchmarks[^MERV]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de ^MERV no ano (em ARS, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": null
+    },
+    "bench.^MXX.ret_1m": {
+      "fact_id": "bench.^MXX.ret_1m",
+      "formatted": "+0,98%",
+      "formula": "variação composta do fechamento de ^MXX nos últimos 21 pregões até 2026-12-28, como cotado (em MXN, moeda local; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[^MXX]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de ^MXX (em MXN, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.009808658479477428
+    },
+    "bench.^MXX.ret_ytd": {
+      "fact_id": "bench.^MXX.ret_ytd",
+      "formatted": "+10,47%",
+      "formula": "variação composta do fechamento de ^MXX de 2026 até 2026-12-28, como cotado (em MXN, moeda local; sem conversão cambial); cobertura 248/255 pregões (97%)",
+      "inputs": [
+        "benchmarks[^MXX]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de ^MXX no ano (em MXN, moeda local)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.10472928195857345
+    },
+    "bench.^VIX.ret_1m": {
+      "fact_id": "bench.^VIX.ret_1m",
+      "formatted": "-42,43%",
+      "formula": "variação composta do fechamento de ^VIX nos últimos 21 pregões até 2026-12-28, como cotado (variação do nível do índice; sem conversão cambial); cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "benchmarks[^VIX]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de 1 mês de ^VIX (variação do nível do índice)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.42425370356584535
+    },
+    "bench.^VIX.ret_ytd": {
+      "fact_id": "bench.^VIX.ret_ytd",
+      "formatted": "+3,21%",
+      "formula": "variação composta do fechamento de ^VIX de 2026 até 2026-12-28, como cotado (variação do nível do índice; sem conversão cambial); cobertura 251/255 pregões (98%)",
+      "inputs": [
+        "benchmarks[^VIX]",
+        "janela=2026-01-02..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Retorno de ^VIX no ano (variação do nível do índice)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.03210705699228078
+    },
+    "cob.BR_TIM.alvo_anterior": {
+      "fact_id": "cob.BR_TIM.alvo_anterior",
+      "formatted": "R$ 16,60",
+      "formula": "evento anterior do livro da cobertura",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço-alvo anterior",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 16.6044
+    },
+    "cob.BR_TIM.dias_desde_revisao": {
+      "fact_id": "cob.BR_TIM.dias_desde_revisao",
+      "formatted": "10,0 dias",
+      "formula": "data − última revisão",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Dias desde a última revisão",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 10.0
+    },
+    "cob.BR_TIM.n_revisoes": {
+      "fact_id": "cob.BR_TIM.n_revisoes",
+      "formatted": "11",
+      "formula": "eventos REVISAO e MUDANCA_RATING no livro",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Número de revisões do preço-alvo",
+      "point_in_time": true,
+      "unit": "count",
+      "value": 11.0
+    },
+    "cob.BR_TIM.retorno_desde_inicio": {
+      "fact_id": "cob.BR_TIM.retorno_desde_inicio",
+      "formatted": "+12,17%",
+      "formula": "P0 × fator de desdobramentos ÷ preço na iniciação − 1 (mesma linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Variação de preço desde o início da cobertura",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.12167101827676241
+    },
+    "cob.BR_TIM.variacao_alvo": {
+      "fact_id": "cob.BR_TIM.variacao_alvo",
+      "formatted": "+2,00%",
+      "formula": "TP atual ÷ TP anterior − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Variação do preço-alvo",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.01995254269952551
+    },
+    "cob.BR_VIVO.alvo_anterior": {
+      "fact_id": "cob.BR_VIVO.alvo_anterior",
+      "formatted": "R$ 22,13",
+      "formula": "evento anterior do livro da cobertura",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço-alvo anterior",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 22.1272
+    },
+    "cob.BR_VIVO.dias_desde_revisao": {
+      "fact_id": "cob.BR_VIVO.dias_desde_revisao",
+      "formatted": "10,0 dias",
+      "formula": "data − última revisão",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Dias desde a última revisão",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 10.0
+    },
+    "cob.BR_VIVO.n_revisoes": {
+      "fact_id": "cob.BR_VIVO.n_revisoes",
+      "formatted": "10",
+      "formula": "eventos REVISAO e MUDANCA_RATING no livro",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Número de revisões do preço-alvo",
+      "point_in_time": true,
+      "unit": "count",
+      "value": 10.0
+    },
+    "cob.BR_VIVO.retorno_desde_inicio": {
+      "fact_id": "cob.BR_VIVO.retorno_desde_inicio",
+      "formatted": "+10,60%",
+      "formula": "P0 × fator de desdobramentos ÷ preço na iniciação − 1 (mesma linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Variação de preço desde o início da cobertura",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.10602258469259729
+    },
+    "cob.BR_VIVO.variacao_alvo": {
+      "fact_id": "cob.BR_VIVO.variacao_alvo",
+      "formatted": "+2,03%",
+      "formula": "TP atual ÷ TP anterior − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Variação do preço-alvo",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.020264651650457433
+    },
+    "cob.MX_AMX.alvo_anterior": {
+      "fact_id": "cob.MX_AMX.alvo_anterior",
+      "formatted": "MXN 23,00",
+      "formula": "evento anterior do livro da cobertura",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço-alvo anterior",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 23.0035
+    },
+    "cob.MX_AMX.dias_desde_revisao": {
+      "fact_id": "cob.MX_AMX.dias_desde_revisao",
+      "formatted": "13,0 dias",
+      "formula": "data − última revisão",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Dias desde a última revisão",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 13.0
+    },
+    "cob.MX_AMX.n_revisoes": {
+      "fact_id": "cob.MX_AMX.n_revisoes",
+      "formatted": "12",
+      "formula": "eventos REVISAO e MUDANCA_RATING no livro",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Número de revisões do preço-alvo",
+      "point_in_time": true,
+      "unit": "count",
+      "value": 12.0
+    },
+    "cob.MX_AMX.retorno_desde_inicio": {
+      "fact_id": "cob.MX_AMX.retorno_desde_inicio",
+      "formatted": "+20,15%",
+      "formula": "P0 × fator de desdobramentos ÷ preço na iniciação − 1 (mesma linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Variação de preço desde o início da cobertura",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.2014888337468983
+    },
+    "cob.MX_AMX.variacao_alvo": {
+      "fact_id": "cob.MX_AMX.variacao_alvo",
+      "formatted": "+0,70%",
+      "formula": "TP atual ÷ TP anterior − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Variação do preço-alvo",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.00699458778012052
+    },
+    "cob.MX_MEGACABLE.alvo_anterior": {
+      "fact_id": "cob.MX_MEGACABLE.alvo_anterior",
+      "formatted": "MXN 63,21",
+      "formula": "evento anterior do livro da cobertura",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço-alvo anterior",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 63.2117
+    },
+    "cob.MX_MEGACABLE.dias_desde_revisao": {
+      "fact_id": "cob.MX_MEGACABLE.dias_desde_revisao",
+      "formatted": "10,0 dias",
+      "formula": "data − última revisão",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Dias desde a última revisão",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 10.0
+    },
+    "cob.MX_MEGACABLE.n_revisoes": {
+      "fact_id": "cob.MX_MEGACABLE.n_revisoes",
+      "formatted": "9",
+      "formula": "eventos REVISAO e MUDANCA_RATING no livro",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Número de revisões do preço-alvo",
+      "point_in_time": true,
+      "unit": "count",
+      "value": 9.0
+    },
+    "cob.MX_MEGACABLE.retorno_desde_inicio": {
+      "fact_id": "cob.MX_MEGACABLE.retorno_desde_inicio",
+      "formatted": "+10,75%",
+      "formula": "P0 × fator de desdobramentos ÷ preço na iniciação − 1 (mesma linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Variação de preço desde o início da cobertura",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.10752482811306341
+    },
+    "cob.MX_MEGACABLE.variacao_alvo": {
+      "fact_id": "cob.MX_MEGACABLE.variacao_alvo",
+      "formatted": "-2,41%",
+      "formula": "TP atual ÷ TP anterior − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Variação do preço-alvo",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.02406200118016133
+    },
+    "cob.MX_TELEVISA.alvo_anterior": {
+      "fact_id": "cob.MX_TELEVISA.alvo_anterior",
+      "formatted": "MXN 7,56",
+      "formula": "evento anterior do livro da cobertura",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço-alvo anterior",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 7.55664
+    },
+    "cob.MX_TELEVISA.dias_desde_revisao": {
+      "fact_id": "cob.MX_TELEVISA.dias_desde_revisao",
+      "formatted": "24,0 dias",
+      "formula": "data − última revisão",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Dias desde a última revisão",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 24.0
+    },
+    "cob.MX_TELEVISA.n_revisoes": {
+      "fact_id": "cob.MX_TELEVISA.n_revisoes",
+      "formatted": "11",
+      "formula": "eventos REVISAO e MUDANCA_RATING no livro",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Número de revisões do preço-alvo",
+      "point_in_time": true,
+      "unit": "count",
+      "value": 11.0
+    },
+    "cob.MX_TELEVISA.retorno_desde_inicio": {
+      "fact_id": "cob.MX_TELEVISA.retorno_desde_inicio",
+      "formatted": "-3,03%",
+      "formula": "P0 × fator de desdobramentos ÷ preço na iniciação − 1 (mesma linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Variação de preço desde o início da cobertura",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.030303030303030276
+    },
+    "cob.MX_TELEVISA.variacao_alvo": {
+      "fact_id": "cob.MX_TELEVISA.variacao_alvo",
+      "formatted": "-39,84%",
+      "formula": "TP atual ÷ TP anterior − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Variação do preço-alvo",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.3984297253805924
+    },
+    "etf.ARGT.cobertura": {
+      "fact_id": "etf.ARGT.cobertura",
+      "formatted": "7,31%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ARGT.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no ARGT",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0731
+    },
+    "etf.ARGT.preco_alvo": {
+      "fact_id": "etf.ARGT.preco_alvo",
+      "formatted": "US$ 66,56",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ARGT.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do ARGT",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 66.5639
+    },
+    "etf.ARGT.r_bu": {
+      "fact_id": "etf.ARGT.r_bu",
+      "formatted": "-2,82%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ARGT.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do ARGT",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.0281726
+    },
+    "etf.ARGT.r_td": {
+      "fact_id": "etf.ARGT.r_td",
+      "formatted": "-5,59%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ARGT.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do ARGT",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.0559209
+    },
+    "etf.ARGT.retorno_esperado": {
+      "fact_id": "etf.ARGT.retorno_esperado",
+      "formatted": "-5,48%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ARGT.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do ARGT",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.054794
+    },
+    "etf.ARGT.visao_ilf": {
+      "fact_id": "etf.ARGT.visao_ilf",
+      "formatted": "Negativa",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ARGT.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do ARGT relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": -0.482846
+    },
+    "etf.BOVA11.cobertura": {
+      "fact_id": "etf.BOVA11.cobertura",
+      "formatted": "61,23%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_BOVA11.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no BOVA11",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.61234
+    },
+    "etf.BOVA11.preco_alvo": {
+      "fact_id": "etf.BOVA11.preco_alvo",
+      "formatted": "R$ 177,69",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_BOVA11.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do BOVA11",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 177.693
+    },
+    "etf.BOVA11.r_bu": {
+      "fact_id": "etf.BOVA11.r_bu",
+      "formatted": "+11,17%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_BOVA11.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do BOVA11",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.111707
+    },
+    "etf.BOVA11.r_td": {
+      "fact_id": "etf.BOVA11.r_td",
+      "formatted": "+16,11%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_BOVA11.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do BOVA11",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.161149
+    },
+    "etf.BOVA11.retorno_esperado": {
+      "fact_id": "etf.BOVA11.retorno_esperado",
+      "formatted": "+14,43%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_BOVA11.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do BOVA11",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.144329
+    },
+    "etf.BOVA11.visao_ilf": {
+      "fact_id": "etf.BOVA11.visao_ilf",
+      "formatted": "Positiva",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_BOVA11.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do BOVA11 relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": 0.40094
+    },
+    "etf.COLO.cobertura": {
+      "fact_id": "etf.COLO.cobertura",
+      "formatted": "24,37%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_COLO.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no COLO",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.243699
+    },
+    "etf.COLO.preco_alvo": {
+      "fact_id": "etf.COLO.preco_alvo",
+      "formatted": "US$ 48,85",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_COLO.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do COLO",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 48.849
+    },
+    "etf.COLO.r_bu": {
+      "fact_id": "etf.COLO.r_bu",
+      "formatted": "+9,42%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_COLO.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do COLO",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0941791
+    },
+    "etf.COLO.r_td": {
+      "fact_id": "etf.COLO.r_td",
+      "formatted": "+21,92%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_COLO.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do COLO",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.219177
+    },
+    "etf.COLO.retorno_esperado": {
+      "fact_id": "etf.COLO.retorno_esperado",
+      "formatted": "+20,23%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_COLO.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do COLO",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.202254
+    },
+    "etf.COLO.visao_ilf": {
+      "fact_id": "etf.COLO.visao_ilf",
+      "formatted": "Positiva",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_COLO.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do COLO relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": 0.48935
+    },
+    "etf.ECH.cobertura": {
+      "fact_id": "etf.ECH.cobertura",
+      "formatted": "58,83%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ECH.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no ECH",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.588341
+    },
+    "etf.ECH.preco_alvo": {
+      "fact_id": "etf.ECH.preco_alvo",
+      "formatted": "US$ 37,06",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ECH.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do ECH",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 37.0639
+    },
+    "etf.ECH.r_bu": {
+      "fact_id": "etf.ECH.r_bu",
+      "formatted": "+3,76%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ECH.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do ECH",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0376429
+    },
+    "etf.ECH.r_td": {
+      "fact_id": "etf.ECH.r_td",
+      "formatted": "+11,64%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ECH.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do ECH",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.116417
+    },
+    "etf.ECH.retorno_esperado": {
+      "fact_id": "etf.ECH.retorno_esperado",
+      "formatted": "+9,07%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ECH.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do ECH",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0906692
+    },
+    "etf.ECH.visao_ilf": {
+      "fact_id": "etf.ECH.visao_ilf",
+      "formatted": "Neutra",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ECH.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do ECH relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": -0.0252327
+    },
+    "etf.EPU.cobertura": {
+      "fact_id": "etf.EPU.cobertura",
+      "formatted": "61,17%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EPU.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no EPU",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.611661
+    },
+    "etf.EPU.preco_alvo": {
+      "fact_id": "etf.EPU.preco_alvo",
+      "formatted": "US$ 74,09",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EPU.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do EPU",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 74.0873
+    },
+    "etf.EPU.r_bu": {
+      "fact_id": "etf.EPU.r_bu",
+      "formatted": "-6,87%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EPU.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do EPU",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.0686882
+    },
+    "etf.EPU.r_td": {
+      "fact_id": "etf.EPU.r_td",
+      "formatted": "+10,10%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EPU.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do EPU",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.101049
+    },
+    "etf.EPU.retorno_esperado": {
+      "fact_id": "etf.EPU.retorno_esperado",
+      "formatted": "+4,34%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EPU.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do EPU",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.04337
+    },
+    "etf.EPU.visao_ilf": {
+      "fact_id": "etf.EPU.visao_ilf",
+      "formatted": "Neutra",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EPU.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do EPU relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": -0.234126
+    },
+    "etf.EWW.cobertura": {
+      "fact_id": "etf.EWW.cobertura",
+      "formatted": "56,36%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWW.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no EWW",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.5636
+    },
+    "etf.EWW.preco_alvo": {
+      "fact_id": "etf.EWW.preco_alvo",
+      "formatted": "US$ 69,13",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWW.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do EWW",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 69.1262
+    },
+    "etf.EWW.r_bu": {
+      "fact_id": "etf.EWW.r_bu",
+      "formatted": "+6,00%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWW.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do EWW",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0599989
+    },
+    "etf.EWW.r_td": {
+      "fact_id": "etf.EWW.r_td",
+      "formatted": "+4,79%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWW.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do EWW",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0478891
+    },
+    "etf.EWW.retorno_esperado": {
+      "fact_id": "etf.EWW.retorno_esperado",
+      "formatted": "+5,17%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWW.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do EWW",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0516808
+    },
+    "etf.EWW.visao_ilf": {
+      "fact_id": "etf.EWW.visao_ilf",
+      "formatted": "Neutra",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWW.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do EWW relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": -0.238621
+    },
+    "etf.EWZ.cobertura": {
+      "fact_id": "etf.EWZ.cobertura",
+      "formatted": "65,61%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWZ.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no EWZ",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.6561
+    },
+    "etf.EWZ.preco_alvo": {
+      "fact_id": "etf.EWZ.preco_alvo",
+      "formatted": "US$ 31,72",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWZ.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do EWZ",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 31.7248
+    },
+    "etf.EWZ.r_bu": {
+      "fact_id": "etf.EWZ.r_bu",
+      "formatted": "+4,32%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWZ.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do EWZ",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0431849
+    },
+    "etf.EWZ.r_td": {
+      "fact_id": "etf.EWZ.r_td",
+      "formatted": "+17,58%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWZ.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do EWZ",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.175831
+    },
+    "etf.EWZ.retorno_esperado": {
+      "fact_id": "etf.EWZ.retorno_esperado",
+      "formatted": "+12,75%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWZ.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do EWZ",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.127482
+    },
+    "etf.EWZ.visao_ilf": {
+      "fact_id": "etf.EWZ.visao_ilf",
+      "formatted": "Neutra",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_EWZ.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do EWZ relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": 0.261137
+    },
+    "etf.ILF.cobertura": {
+      "fact_id": "etf.ILF.cobertura",
+      "formatted": "60,47%",
+      "formula": "Σ pesos com preço-alvo da casa",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ILF.json"
+      ],
+      "issuer_id": null,
+      "name": "Peso coberto por modelos da casa no ILF",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.60474
+    },
+    "etf.ILF.preco_alvo": {
+      "fact_id": "etf.ILF.preco_alvo",
+      "formatted": "US$ 30,32",
+      "formula": "TP_e = P_e × (1 + R_e − DY)",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ILF.json"
+      ],
+      "issuer_id": null,
+      "name": "Preço-alvo de 12 meses do ILF",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 30.3194
+    },
+    "etf.ILF.r_bu": {
+      "fact_id": "etf.ILF.r_bu",
+      "formatted": "+1,81%",
+      "formula": "alvos da casa por posição",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ILF.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno bottom-up do ILF",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.018052
+    },
+    "etf.ILF.r_td": {
+      "fact_id": "etf.ILF.r_td",
+      "formatted": "+13,46%",
+      "formula": "P/L justificado e Grinold–Kroner",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ILF.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno top-down do ILF",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.134568
+    },
+    "etf.ILF.retorno_esperado": {
+      "fact_id": "etf.ILF.retorno_esperado",
+      "formatted": "+9,54%",
+      "formula": "R_e = ω × R_BU + (1 − ω) × R_TD",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ILF.json"
+      ],
+      "issuer_id": null,
+      "name": "Retorno esperado de 12 meses do ILF",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0954228
+    },
+    "etf.ILF.visao_ilf": {
+      "fact_id": "etf.ILF.visao_ilf",
+      "formatted": "Referência",
+      "formula": "IR = (R_e − R_ILF) ÷ TE",
+      "inputs": [
+        "cobertura/2026-12-18/etfs/ETF_ILF.json"
+      ],
+      "issuer_id": null,
+      "name": "Visão do ILF relativa ao ILF",
+      "point_in_time": true,
+      "unit": "ratio",
+      "value": null
+    },
+    "evento.BR_TIM.dias_ate_resultado": {
+      "fact_id": "evento.BR_TIM.dias_ate_resultado",
+      "formatted": "56,0 dias",
+      "formula": "data do evento − data",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Dias até a próxima divulgação",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 56.0
+    },
+    "evento.BR_TIM.proximo_resultado": {
+      "fact_id": "evento.BR_TIM.proximo_resultado",
+      "formatted": "2027-02-22",
+      "formula": "calendário público de eventos corporativos",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Próxima divulgação de resultado",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 56.0
+    },
+    "evento.BR_VIVO.dias_ate_resultado": {
+      "fact_id": "evento.BR_VIVO.dias_ate_resultado",
+      "formatted": "56,0 dias",
+      "formula": "data do evento − data",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Dias até a próxima divulgação",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 56.0
+    },
+    "evento.BR_VIVO.proximo_resultado": {
+      "fact_id": "evento.BR_VIVO.proximo_resultado",
+      "formatted": "2027-02-22",
+      "formula": "calendário público de eventos corporativos",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Próxima divulgação de resultado (data estimada)",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 56.0
+    },
+    "evento.MX_AMX.dias_ate_resultado": {
+      "fact_id": "evento.MX_AMX.dias_ate_resultado",
+      "formatted": "43,0 dias",
+      "formula": "data do evento − data",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Dias até a próxima divulgação",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 43.0
+    },
+    "evento.MX_AMX.proximo_resultado": {
+      "fact_id": "evento.MX_AMX.proximo_resultado",
+      "formatted": "2027-02-09",
+      "formula": "calendário público de eventos corporativos",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Próxima divulgação de resultado (data estimada)",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 43.0
+    },
+    "evento.MX_MEGACABLE.dias_ate_resultado": {
+      "fact_id": "evento.MX_MEGACABLE.dias_ate_resultado",
+      "formatted": "54,0 dias",
+      "formula": "data do evento − data",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Dias até a próxima divulgação",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 54.0
+    },
+    "evento.MX_MEGACABLE.proximo_resultado": {
+      "fact_id": "evento.MX_MEGACABLE.proximo_resultado",
+      "formatted": "2027-02-20",
+      "formula": "calendário público de eventos corporativos",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Próxima divulgação de resultado (data estimada)",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 54.0
+    },
+    "evento.MX_TELEVISA.dias_ate_resultado": {
+      "fact_id": "evento.MX_TELEVISA.dias_ate_resultado",
+      "formatted": "59,0 dias",
+      "formula": "data do evento − data",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Dias até a próxima divulgação",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 59.0
+    },
+    "evento.MX_TELEVISA.proximo_resultado": {
+      "fact_id": "evento.MX_TELEVISA.proximo_resultado",
+      "formatted": "2027-02-25",
+      "formula": "calendário público de eventos corporativos",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Próxima divulgação de resultado (data estimada)",
+      "point_in_time": true,
+      "unit": "days",
+      "value": 59.0
+    },
+    "fx.ARS.ret_1m": {
+      "fact_id": "fx.ARS.ret_1m",
+      "formatted": "-1,78%",
+      "formula": "variação composta de USD por 1 ARS nos últimos 21 pregões até 2026-12-28; positivo = moeda local se valorizou; cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "fx[ARS]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Variação de 1 mês do ARS (USD por unidade)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.017785599976514743
+    },
+    "fx.BRL.ret_1m": {
+      "fact_id": "fx.BRL.ret_1m",
+      "formatted": "+0,07%",
+      "formula": "variação composta de USD por 1 BRL nos últimos 21 pregões até 2026-12-28; positivo = moeda local se valorizou; cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "fx[BRL]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Variação de 1 mês do BRL (USD por unidade)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0007437413381112812
+    },
+    "fx.CLP.ret_1m": {
+      "fact_id": "fx.CLP.ret_1m",
+      "formatted": "+2,19%",
+      "formula": "variação composta de USD por 1 CLP nos últimos 21 pregões até 2026-12-28; positivo = moeda local se valorizou; cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "fx[CLP]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Variação de 1 mês do CLP (USD por unidade)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.021918722630509535
+    },
+    "fx.COP.ret_1m": {
+      "fact_id": "fx.COP.ret_1m",
+      "formatted": "+4,30%",
+      "formula": "variação composta de USD por 1 COP nos últimos 21 pregões até 2026-12-28; positivo = moeda local se valorizou; cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "fx[COP]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Variação de 1 mês do COP (USD por unidade)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.04297825976782921
+    },
+    "fx.MXN.ret_1m": {
+      "fact_id": "fx.MXN.ret_1m",
+      "formatted": "-0,82%",
+      "formula": "variação composta de USD por 1 MXN nos últimos 21 pregões até 2026-12-28; positivo = moeda local se valorizou; cobertura 21/21 pregões (100%)",
+      "inputs": [
+        "fx[MXN]",
+        "janela=2026-11-27..2026-12-28"
+      ],
+      "issuer_id": null,
+      "name": "Variação de 1 mês do MXN (USD por unidade)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.008206787141849081
+    },
+    "rate.SELIC": {
+      "fact_id": "rate.SELIC",
+      "formatted": "13,75%",
+      "formula": "último valor disponível até 2026-12-28 (2026-12-28); decimal anual",
+      "inputs": [
+        "rates[SELIC]"
+      ],
+      "issuer_id": null,
+      "name": "Taxa SELIC (anual)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.1375
+    },
+    "rate.USD_3M": {
+      "fact_id": "rate.USD_3M",
+      "formatted": "4,31%",
+      "formula": "último valor disponível até 2026-12-28 (2026-12-28); decimal anual",
+      "inputs": [
+        "rates[USD_3M]"
+      ],
+      "issuer_id": null,
+      "name": "Taxa USD_3M (anual)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.04309999942779541
+    },
+    "val.BR_TIM.alpha": {
+      "fact_id": "val.BR_TIM.alpha",
+      "formatted": "-23,86%",
+      "formula": "PWR − ke (Monte Carlo dos direcionadores)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Alpha de valuation",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.238643
+    },
+    "val.BR_TIM.alpha_rel": {
+      "fact_id": "val.BR_TIM.alpha_rel",
+      "formatted": "0,00%",
+      "formula": "α − mediana(α do grupo de comparação registrado no modelo)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Alpha de valuation relativo aos pares",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.0
+    },
+    "val.BR_TIM.alvo_otimista": {
+      "fact_id": "val.BR_TIM.alvo_otimista",
+      "formatted": "R$ 18,93",
+      "formula": "percentil 90 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço-alvo otimista (P90)",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 18.9274
+    },
+    "val.BR_TIM.alvo_pessimista": {
+      "fact_id": "val.BR_TIM.alvo_pessimista",
+      "formatted": "R$ 15,11",
+      "formula": "percentil 10 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço-alvo pessimista (P10)",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 15.1094
+    },
+    "val.BR_TIM.confianca_codigo": {
+      "fact_id": "val.BR_TIM.confianca_codigo",
+      "formatted": "B",
+      "formula": "A = 3, B = 2, C = 1, Insuficiente = 0",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Confiança do modelo",
+      "point_in_time": true,
+      "unit": "score",
+      "value": 2.0
+    },
+    "val.BR_TIM.consenso_alvo": {
+      "fact_id": "val.BR_TIM.consenso_alvo",
+      "formatted": "R$ 24,32",
+      "formula": "consenso público Yahoo Finance (por unidade da linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço-alvo médio do consenso público",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 24.3214
+    },
+    "val.BR_TIM.cv_metodos": {
+      "fact_id": "val.BR_TIM.cv_metodos",
+      "formatted": "27,84%",
+      "formula": "desvio-padrão ÷ média dos V_m",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Dispersão entre métodos (CV)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.278383
+    },
+    "val.BR_TIM.diff_consenso": {
+      "fact_id": "val.BR_TIM.diff_consenso",
+      "formatted": "-30,37%",
+      "formula": "TP12 ÷ alvo médio do consenso − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço-alvo da casa contra o consenso",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.303669
+    },
+    "val.BR_TIM.etr": {
+      "fact_id": "val.BR_TIM.etr",
+      "formatted": "-11,44%",
+      "formula": "(TP12 + DPS12) ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Retorno total esperado em 12 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.114434
+    },
+    "val.BR_TIM.g": {
+      "fact_id": "val.BR_TIM.g",
+      "formatted": "5,29%",
+      "formula": "g = (1 + g_real)(1 + π) − 1, limitado",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Crescimento nominal na perpetuidade",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.052946
+    },
+    "val.BR_TIM.ke": {
+      "fact_id": "val.BR_TIM.ke",
+      "formatted": "12,75%",
+      "formula": "ke_USD = rf + β × ERP + λ × CRP, convertido pela inflação relativa",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Custo de capital próprio",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.127528
+    },
+    "val.BR_TIM.pb": {
+      "fact_id": "val.BR_TIM.pb",
+      "formatted": "2,0x",
+      "formula": "P0 ÷ patrimônio por ação",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço sobre valor patrimonial",
+      "point_in_time": true,
+      "unit": "x",
+      "value": 2.02245
+    },
+    "val.BR_TIM.pl_fwd": {
+      "fact_id": "val.BR_TIM.pl_fwd",
+      "formatted": "10,3x",
+      "formula": "P0 ÷ LPA de consenso do ano 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "P/L à frente (consenso público)",
+      "point_in_time": true,
+      "unit": "x",
+      "value": 10.2962
+    },
+    "val.BR_TIM.preco": {
+      "fact_id": "val.BR_TIM.preco",
+      "formatted": "R$ 21,48",
+      "formula": "fechamento de TIMS3.SA em 2026-12-17",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço de referência da cobertura",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 21.48
+    },
+    "val.BR_TIM.preco_alvo": {
+      "fact_id": "val.BR_TIM.preco_alvo",
+      "formatted": "R$ 16,94",
+      "formula": "TP12 = V0 × (1 + ke) − DPS12 (modelo aberto da cobertura)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Preço-alvo de 12 meses",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 16.9357
+    },
+    "val.BR_TIM.prob_otimista": {
+      "fact_id": "val.BR_TIM.prob_otimista",
+      "formatted": "n/d",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Probabilidade implícita pelo mercado de atingir o otimista",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": null
+    },
+    "val.BR_TIM.prob_pessimista": {
+      "fact_id": "val.BR_TIM.prob_pessimista",
+      "formatted": "n/d",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Probabilidade implícita pelo mercado de cair ao pessimista",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": null
+    },
+    "val.BR_TIM.rating_codigo": {
+      "fact_id": "val.BR_TIM.rating_codigo",
+      "formatted": "Neutro",
+      "formula": "Compra = 1, Neutro = 0, Venda = −1 (regra de α_rel por incerteza)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Rating da cobertura (12 meses)",
+      "point_in_time": true,
+      "unit": "score",
+      "value": 0.0
+    },
+    "val.BR_TIM.sens.ke_mais_100bp": {
+      "fact_id": "val.BR_TIM.sens.ke_mais_100bp",
+      "formatted": "-29,30%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Upside com ke +1 p.p.",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.293017
+    },
+    "val.BR_TIM.sens.ke_menos_100bp": {
+      "fact_id": "val.BR_TIM.sens.ke_menos_100bp",
+      "formatted": "-10,73%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Upside com ke −1 p.p.",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.107314
+    },
+    "val.BR_TIM.upside": {
+      "fact_id": "val.BR_TIM.upside",
+      "formatted": "-21,16%",
+      "formula": "TP12 ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Potencial até o preço-alvo",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.211557
+    },
+    "val.BR_TIM.wacc": {
+      "fact_id": "val.BR_TIM.wacc",
+      "formatted": "11,08%",
+      "formula": "WACC = E/V × ke + D/V × kd × (1 − t)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_TIM.json"
+      ],
+      "issuer_id": "BR_TIM",
+      "name": "Custo médio ponderado de capital",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.110755
+    },
+    "val.BR_VIVO.alpha": {
+      "fact_id": "val.BR_VIVO.alpha",
+      "formatted": "-41,21%",
+      "formula": "PWR − ke (Monte Carlo dos direcionadores)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Alpha de valuation",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.412096
+    },
+    "val.BR_VIVO.alpha_rel": {
+      "fact_id": "val.BR_VIVO.alpha_rel",
+      "formatted": "-17,35%",
+      "formula": "α − mediana(α do grupo de comparação registrado no modelo)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Alpha de valuation relativo aos pares",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.173454
+    },
+    "val.BR_VIVO.alvo_otimista": {
+      "fact_id": "val.BR_VIVO.alvo_otimista",
+      "formatted": "R$ 25,86",
+      "formula": "percentil 90 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço-alvo otimista (P90)",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 25.8571
+    },
+    "val.BR_VIVO.alvo_pessimista": {
+      "fact_id": "val.BR_VIVO.alvo_pessimista",
+      "formatted": "R$ 19,67",
+      "formula": "percentil 10 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço-alvo pessimista (P10)",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 19.6685
+    },
+    "val.BR_VIVO.confianca_codigo": {
+      "fact_id": "val.BR_VIVO.confianca_codigo",
+      "formatted": "B",
+      "formula": "A = 3, B = 2, C = 1, Insuficiente = 0",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Confiança do modelo",
+      "point_in_time": true,
+      "unit": "score",
+      "value": 2.0
+    },
+    "val.BR_VIVO.consenso_alvo": {
+      "fact_id": "val.BR_VIVO.consenso_alvo",
+      "formatted": "R$ 38,21",
+      "formula": "consenso público Yahoo Finance (por unidade da linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço-alvo médio do consenso público",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 38.2133
+    },
+    "val.BR_VIVO.cv_metodos": {
+      "fact_id": "val.BR_VIVO.cv_metodos",
+      "formatted": "32,11%",
+      "formula": "desvio-padrão ÷ média dos V_m",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Dispersão entre métodos (CV)",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.321096
+    },
+    "val.BR_VIVO.diff_consenso": {
+      "fact_id": "val.BR_VIVO.diff_consenso",
+      "formatted": "-40,92%",
+      "formula": "TP12 ÷ alvo médio do consenso − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço-alvo da casa contra o consenso",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.409221
+    },
+    "val.BR_VIVO.etr": {
+      "fact_id": "val.BR_VIVO.etr",
+      "formatted": "-28,82%",
+      "formula": "(TP12 + DPS12) ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Retorno total esperado em 12 meses",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.288152
+    },
+    "val.BR_VIVO.g": {
+      "fact_id": "val.BR_VIVO.g",
+      "formatted": "5,29%",
+      "formula": "g = (1 + g_real)(1 + π) − 1, limitado",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Crescimento nominal na perpetuidade",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.052946
+    },
+    "val.BR_VIVO.ke": {
+      "fact_id": "val.BR_VIVO.ke",
+      "formatted": "12,65%",
+      "formula": "ke_USD = rf + β × ERP + λ × CRP, convertido pela inflação relativa",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Custo de capital próprio",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.126521
+    },
+    "val.BR_VIVO.pb": {
+      "fact_id": "val.BR_VIVO.pb",
+      "formatted": "1,7x",
+      "formula": "P0 ÷ patrimônio por ação",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço sobre valor patrimonial",
+      "point_in_time": true,
+      "unit": "x",
+      "value": 1.6878
+    },
+    "val.BR_VIVO.pl_fwd": {
+      "fact_id": "val.BR_VIVO.pl_fwd",
+      "formatted": "11,8x",
+      "formula": "P0 ÷ LPA de consenso do ano 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "P/L à frente (consenso público)",
+      "point_in_time": true,
+      "unit": "x",
+      "value": 11.7741
+    },
+    "val.BR_VIVO.preco": {
+      "fact_id": "val.BR_VIVO.preco",
+      "formatted": "R$ 35,26",
+      "formula": "fechamento de VIVT3.SA em 2026-12-17",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço de referência da cobertura",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 35.26
+    },
+    "val.BR_VIVO.preco_alvo": {
+      "fact_id": "val.BR_VIVO.preco_alvo",
+      "formatted": "R$ 22,58",
+      "formula": "TP12 = V0 × (1 + ke) − DPS12 (modelo aberto da cobertura)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Preço-alvo de 12 meses",
+      "point_in_time": true,
+      "unit": "preco",
+      "value": 22.5756
+    },
+    "val.BR_VIVO.prob_otimista": {
+      "fact_id": "val.BR_VIVO.prob_otimista",
+      "formatted": "n/d",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Probabilidade implícita pelo mercado de atingir o otimista",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": null
+    },
+    "val.BR_VIVO.prob_pessimista": {
+      "fact_id": "val.BR_VIVO.prob_pessimista",
+      "formatted": "n/d",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Probabilidade implícita pelo mercado de cair ao pessimista",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": null
+    },
+    "val.BR_VIVO.rating_codigo": {
+      "fact_id": "val.BR_VIVO.rating_codigo",
+      "formatted": "Venda",
+      "formula": "Compra = 1, Neutro = 0, Venda = −1 (regra de α_rel por incerteza)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Rating da cobertura (12 meses)",
+      "point_in_time": true,
+      "unit": "score",
+      "value": -1.0
+    },
+    "val.BR_VIVO.sens.ke_mais_100bp": {
+      "fact_id": "val.BR_VIVO.sens.ke_mais_100bp",
+      "formatted": "-43,29%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Upside com ke +1 p.p.",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.432859
+    },
+    "val.BR_VIVO.sens.ke_menos_100bp": {
+      "fact_id": "val.BR_VIVO.sens.ke_menos_100bp",
+      "formatted": "-25,34%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Upside com ke −1 p.p.",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.253375
+    },
+    "val.BR_VIVO.upside": {
+      "fact_id": "val.BR_VIVO.upside",
+      "formatted": "-35,97%",
+      "formula": "TP12 ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Potencial até o preço-alvo",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": -0.359738
+    },
+    "val.BR_VIVO.wacc": {
+      "fact_id": "val.BR_VIVO.wacc",
+      "formatted": "11,54%",
+      "formula": "WACC = E/V × ke + D/V × kd × (1 − t)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/BR_VIVO.json"
+      ],
+      "issuer_id": "BR_VIVO",
+      "name": "Custo médio ponderado de capital",
+      "point_in_time": true,
+      "unit": "pct",
+      "value": 0.115411
+    },
+    "val.MX_AMX.alpha": {
+      "fact_id": "val.MX_AMX.alpha",
+      "formatted": "-11,30%",
+      "formula": "PWR − ke (Monte Carlo dos direcionadores)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Alpha de valuation",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.113005
+    },
+    "val.MX_AMX.alpha_rel": {
+      "fact_id": "val.MX_AMX.alpha_rel",
+      "formatted": "+12,56%",
+      "formula": "α − mediana(α do grupo de comparação registrado no modelo)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Alpha de valuation relativo aos pares",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.125638
+    },
+    "val.MX_AMX.alvo_otimista": {
+      "fact_id": "val.MX_AMX.alvo_otimista",
+      "formatted": "MXN 30,31",
+      "formula": "percentil 90 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço-alvo otimista (P90)",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 30.3074
+    },
+    "val.MX_AMX.alvo_pessimista": {
+      "fact_id": "val.MX_AMX.alvo_pessimista",
+      "formatted": "MXN 16,58",
+      "formula": "percentil 10 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço-alvo pessimista (P10)",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 16.5781
+    },
+    "val.MX_AMX.confianca_codigo": {
+      "fact_id": "val.MX_AMX.confianca_codigo",
+      "formatted": "C",
+      "formula": "A = 3, B = 2, C = 1, Insuficiente = 0",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Confiança do modelo",
+      "point_in_time": false,
+      "unit": "score",
+      "value": 1.0
+    },
+    "val.MX_AMX.consenso_alvo": {
+      "fact_id": "val.MX_AMX.consenso_alvo",
+      "formatted": "MXN 25,66",
+      "formula": "consenso público Yahoo Finance (por unidade da linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço-alvo médio do consenso público",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 25.6636
+    },
+    "val.MX_AMX.cv_metodos": {
+      "fact_id": "val.MX_AMX.cv_metodos",
+      "formatted": "41,64%",
+      "formula": "desvio-padrão ÷ média dos V_m",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Dispersão entre métodos (CV)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.416365
+    },
+    "val.MX_AMX.diff_consenso": {
+      "fact_id": "val.MX_AMX.diff_consenso",
+      "formatted": "-9,74%",
+      "formula": "TP12 ÷ alvo médio do consenso − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço-alvo da casa contra o consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.0973845
+    },
+    "val.MX_AMX.etr": {
+      "fact_id": "val.MX_AMX.etr",
+      "formatted": "-1,19%",
+      "formula": "(TP12 + DPS12) ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Retorno total esperado em 12 meses",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.0118871
+    },
+    "val.MX_AMX.g": {
+      "fact_id": "val.MX_AMX.g",
+      "formatted": "5,28%",
+      "formula": "g = (1 + g_real)(1 + π) − 1, limitado",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Crescimento nominal na perpetuidade",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.052844
+    },
+    "val.MX_AMX.ke": {
+      "fact_id": "val.MX_AMX.ke",
+      "formatted": "11,07%",
+      "formula": "ke_USD = rf + β × ERP + λ × CRP, convertido pela inflação relativa",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Custo de capital próprio",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.110702
+    },
+    "val.MX_AMX.pb": {
+      "fact_id": "val.MX_AMX.pb",
+      "formatted": "3,1x",
+      "formula": "P0 ÷ patrimônio por ação",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço sobre valor patrimonial",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 3.12166
+    },
+    "val.MX_AMX.pl_fwd": {
+      "fact_id": "val.MX_AMX.pl_fwd",
+      "formatted": "12,1x",
+      "formula": "P0 ÷ LPA de consenso do ano 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "P/L à frente (consenso público)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 12.0876
+    },
+    "val.MX_AMX.preco": {
+      "fact_id": "val.MX_AMX.preco",
+      "formatted": "MXN 24,21",
+      "formula": "fechamento de AMXB.MX em 2026-12-17",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço de referência da cobertura",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 24.21
+    },
+    "val.MX_AMX.preco_alvo": {
+      "fact_id": "val.MX_AMX.preco_alvo",
+      "formatted": "MXN 23,16",
+      "formula": "TP12 = V0 × (1 + ke) − DPS12 (modelo aberto da cobertura)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Preço-alvo de 12 meses",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 23.1644
+    },
+    "val.MX_AMX.prob_otimista": {
+      "fact_id": "val.MX_AMX.prob_otimista",
+      "formatted": "24,31%",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Probabilidade implícita pelo mercado de atingir o otimista",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.243099
+    },
+    "val.MX_AMX.prob_pessimista": {
+      "fact_id": "val.MX_AMX.prob_pessimista",
+      "formatted": "4,78%",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Probabilidade implícita pelo mercado de cair ao pessimista",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.0478498
+    },
+    "val.MX_AMX.rating_codigo": {
+      "fact_id": "val.MX_AMX.rating_codigo",
+      "formatted": "Neutro",
+      "formula": "Compra = 1, Neutro = 0, Venda = −1 (regra de α_rel por incerteza)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Rating da cobertura (12 meses)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": 0.0
+    },
+    "val.MX_AMX.sens.ke_mais_100bp": {
+      "fact_id": "val.MX_AMX.sens.ke_mais_100bp",
+      "formatted": "-20,26%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Upside com ke +1 p.p.",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.202635
+    },
+    "val.MX_AMX.sens.ke_menos_100bp": {
+      "fact_id": "val.MX_AMX.sens.ke_menos_100bp",
+      "formatted": "+17,77%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Upside com ke −1 p.p.",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.177679
+    },
+    "val.MX_AMX.upside": {
+      "fact_id": "val.MX_AMX.upside",
+      "formatted": "-4,32%",
+      "formula": "TP12 ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Potencial até o preço-alvo",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.0431903
+    },
+    "val.MX_AMX.wacc": {
+      "fact_id": "val.MX_AMX.wacc",
+      "formatted": "9,38%",
+      "formula": "WACC = E/V × ke + D/V × kd × (1 − t)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_AMX.json"
+      ],
+      "issuer_id": "MX_AMX",
+      "name": "Custo médio ponderado de capital",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.0938351
+    },
+    "val.MX_MEGACABLE.alpha": {
+      "fact_id": "val.MX_MEGACABLE.alpha",
+      "formatted": "+0,05%",
+      "formula": "PWR − ke (Monte Carlo dos direcionadores)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Alpha de valuation",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.000506524
+    },
+    "val.MX_MEGACABLE.alpha_rel": {
+      "fact_id": "val.MX_MEGACABLE.alpha_rel",
+      "formatted": "+23,91%",
+      "formula": "α − mediana(α do grupo de comparação registrado no modelo)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Alpha de valuation relativo aos pares",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.239149
+    },
+    "val.MX_MEGACABLE.alvo_otimista": {
+      "fact_id": "val.MX_MEGACABLE.alvo_otimista",
+      "formatted": "MXN 83,61",
+      "formula": "percentil 90 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço-alvo otimista (P90)",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 83.6058
+    },
+    "val.MX_MEGACABLE.alvo_pessimista": {
+      "fact_id": "val.MX_MEGACABLE.alvo_pessimista",
+      "formatted": "MXN 41,12",
+      "formula": "percentil 10 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço-alvo pessimista (P10)",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 41.1248
+    },
+    "val.MX_MEGACABLE.confianca_codigo": {
+      "fact_id": "val.MX_MEGACABLE.confianca_codigo",
+      "formatted": "B",
+      "formula": "A = 3, B = 2, C = 1, Insuficiente = 0",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Confiança do modelo",
+      "point_in_time": false,
+      "unit": "score",
+      "value": 2.0
+    },
+    "val.MX_MEGACABLE.consenso_alvo": {
+      "fact_id": "val.MX_MEGACABLE.consenso_alvo",
+      "formatted": "MXN 70,47",
+      "formula": "consenso público Yahoo Finance (por unidade da linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço-alvo médio do consenso público",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 70.4692
+    },
+    "val.MX_MEGACABLE.cv_metodos": {
+      "fact_id": "val.MX_MEGACABLE.cv_metodos",
+      "formatted": "46,94%",
+      "formula": "desvio-padrão ÷ média dos V_m",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Dispersão entre métodos (CV)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.469413
+    },
+    "val.MX_MEGACABLE.diff_consenso": {
+      "fact_id": "val.MX_MEGACABLE.diff_consenso",
+      "formatted": "-12,46%",
+      "formula": "TP12 ÷ alvo médio do consenso − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço-alvo da casa contra o consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.124572
+    },
+    "val.MX_MEGACABLE.etr": {
+      "fact_id": "val.MX_MEGACABLE.etr",
+      "formatted": "+10,74%",
+      "formula": "(TP12 + DPS12) ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Retorno total esperado em 12 meses",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.107363
+    },
+    "val.MX_MEGACABLE.g": {
+      "fact_id": "val.MX_MEGACABLE.g",
+      "formatted": "5,28%",
+      "formula": "g = (1 + g_real)(1 + π) − 1, limitado",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Crescimento nominal na perpetuidade",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.052844
+    },
+    "val.MX_MEGACABLE.ke": {
+      "fact_id": "val.MX_MEGACABLE.ke",
+      "formatted": "12,12%",
+      "formula": "ke_USD = rf + β × ERP + λ × CRP, convertido pela inflação relativa",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Custo de capital próprio",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.1212
+    },
+    "val.MX_MEGACABLE.pb": {
+      "fact_id": "val.MX_MEGACABLE.pb",
+      "formatted": "0,8x",
+      "formula": "P0 ÷ patrimônio por ação",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço sobre valor patrimonial",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 0.752756
+    },
+    "val.MX_MEGACABLE.pl_fwd": {
+      "fact_id": "val.MX_MEGACABLE.pl_fwd",
+      "formatted": "11,8x",
+      "formula": "P0 ÷ LPA de consenso do ano 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "P/L à frente (consenso público)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 11.7821
+    },
+    "val.MX_MEGACABLE.preco": {
+      "fact_id": "val.MX_MEGACABLE.preco",
+      "formatted": "MXN 57,99",
+      "formula": "fechamento de MEGACPO.MX em 2026-12-17",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço de referência da cobertura",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 57.99
+    },
+    "val.MX_MEGACABLE.preco_alvo": {
+      "fact_id": "val.MX_MEGACABLE.preco_alvo",
+      "formatted": "MXN 61,69",
+      "formula": "TP12 = V0 × (1 + ke) − DPS12 (modelo aberto da cobertura)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Preço-alvo de 12 meses",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 61.6907
+    },
+    "val.MX_MEGACABLE.prob_otimista": {
+      "fact_id": "val.MX_MEGACABLE.prob_otimista",
+      "formatted": "13,83%",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Probabilidade implícita pelo mercado de atingir o otimista",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.138283
+    },
+    "val.MX_MEGACABLE.prob_pessimista": {
+      "fact_id": "val.MX_MEGACABLE.prob_pessimista",
+      "formatted": "11,30%",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Probabilidade implícita pelo mercado de cair ao pessimista",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.112997
+    },
+    "val.MX_MEGACABLE.rating_codigo": {
+      "fact_id": "val.MX_MEGACABLE.rating_codigo",
+      "formatted": "Neutro",
+      "formula": "Compra = 1, Neutro = 0, Venda = −1 (regra de α_rel por incerteza)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Rating da cobertura (12 meses)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": 0.0
+    },
+    "val.MX_MEGACABLE.sens.ke_mais_100bp": {
+      "fact_id": "val.MX_MEGACABLE.sens.ke_mais_100bp",
+      "formatted": "-6,48%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Upside com ke +1 p.p.",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.0647974
+    },
+    "val.MX_MEGACABLE.sens.ke_menos_100bp": {
+      "fact_id": "val.MX_MEGACABLE.sens.ke_menos_100bp",
+      "formatted": "+30,07%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Upside com ke −1 p.p.",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.30066
+    },
+    "val.MX_MEGACABLE.upside": {
+      "fact_id": "val.MX_MEGACABLE.upside",
+      "formatted": "+6,38%",
+      "formula": "TP12 ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Potencial até o preço-alvo",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.0638161
+    },
+    "val.MX_MEGACABLE.wacc": {
+      "fact_id": "val.MX_MEGACABLE.wacc",
+      "formatted": "8,92%",
+      "formula": "WACC = E/V × ke + D/V × kd × (1 − t)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_MEGACABLE.json"
+      ],
+      "issuer_id": "MX_MEGACABLE",
+      "name": "Custo médio ponderado de capital",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.0891851
+    },
+    "val.MX_TELEVISA.alpha": {
+      "fact_id": "val.MX_TELEVISA.alpha",
+      "formatted": "-50,20%",
+      "formula": "PWR − ke (Monte Carlo dos direcionadores)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Alpha de valuation",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.501965
+    },
+    "val.MX_TELEVISA.alpha_rel": {
+      "fact_id": "val.MX_TELEVISA.alpha_rel",
+      "formatted": "-26,33%",
+      "formula": "α − mediana(α do grupo de comparação registrado no modelo)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Alpha de valuation relativo aos pares",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.263322
+    },
+    "val.MX_TELEVISA.alvo_otimista": {
+      "fact_id": "val.MX_TELEVISA.alvo_otimista",
+      "formatted": "MXN 7,33",
+      "formula": "percentil 90 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço-alvo otimista (P90)",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 7.33014
+    },
+    "val.MX_TELEVISA.alvo_pessimista": {
+      "fact_id": "val.MX_TELEVISA.alvo_pessimista",
+      "formatted": "MXN 2,68",
+      "formula": "percentil 10 do Monte Carlo dos direcionadores",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço-alvo pessimista (P10)",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 2.67522
+    },
+    "val.MX_TELEVISA.confianca_codigo": {
+      "fact_id": "val.MX_TELEVISA.confianca_codigo",
+      "formatted": "C",
+      "formula": "A = 3, B = 2, C = 1, Insuficiente = 0",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Confiança do modelo",
+      "point_in_time": false,
+      "unit": "score",
+      "value": 1.0
+    },
+    "val.MX_TELEVISA.consenso_alvo": {
+      "fact_id": "val.MX_TELEVISA.consenso_alvo",
+      "formatted": "MXN 14,28",
+      "formula": "consenso público Yahoo Finance (por unidade da linha)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço-alvo médio do consenso público",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 14.2764
+    },
+    "val.MX_TELEVISA.cv_metodos": {
+      "fact_id": "val.MX_TELEVISA.cv_metodos",
+      "formatted": "86,71%",
+      "formula": "desvio-padrão ÷ média dos V_m",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Dispersão entre métodos (CV)",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.867083
+    },
+    "val.MX_TELEVISA.diff_consenso": {
+      "fact_id": "val.MX_TELEVISA.diff_consenso",
+      "formatted": "-68,16%",
+      "formula": "TP12 ÷ alvo médio do consenso − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço-alvo da casa contra o consenso",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.681583
+    },
+    "val.MX_TELEVISA.etr": {
+      "fact_id": "val.MX_TELEVISA.etr",
+      "formatted": "-40,81%",
+      "formula": "(TP12 + DPS12) ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Retorno total esperado em 12 meses",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.408093
+    },
+    "val.MX_TELEVISA.g": {
+      "fact_id": "val.MX_TELEVISA.g",
+      "formatted": "5,28%",
+      "formula": "g = (1 + g_real)(1 + π) − 1, limitado",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Crescimento nominal na perpetuidade",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.052844
+    },
+    "val.MX_TELEVISA.ke": {
+      "fact_id": "val.MX_TELEVISA.ke",
+      "formatted": "13,18%",
+      "formula": "ke_USD = rf + β × ERP + λ × CRP, convertido pela inflação relativa",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Custo de capital próprio",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.131751
+    },
+    "val.MX_TELEVISA.pb": {
+      "fact_id": "val.MX_TELEVISA.pb",
+      "formatted": "0,4x",
+      "formula": "P0 ÷ patrimônio por ação",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço sobre valor patrimonial",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 0.383312
+    },
+    "val.MX_TELEVISA.pl_fwd": {
+      "fact_id": "val.MX_TELEVISA.pl_fwd",
+      "formatted": "12,7x",
+      "formula": "P0 ÷ LPA de consenso do ano 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "P/L à frente (consenso público)",
+      "point_in_time": false,
+      "unit": "x",
+      "value": 12.6938
+    },
+    "val.MX_TELEVISA.preco": {
+      "fact_id": "val.MX_TELEVISA.preco",
+      "formatted": "MXN 7,68",
+      "formula": "fechamento de TLEVISACPO.MX em 2026-12-17",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço de referência da cobertura",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 7.68
+    },
+    "val.MX_TELEVISA.preco_alvo": {
+      "fact_id": "val.MX_TELEVISA.preco_alvo",
+      "formatted": "MXN 4,55",
+      "formula": "TP12 = V0 × (1 + ke) − DPS12 (modelo aberto da cobertura)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Preço-alvo de 12 meses",
+      "point_in_time": false,
+      "unit": "preco",
+      "value": 4.54585
+    },
+    "val.MX_TELEVISA.prob_otimista": {
+      "fact_id": "val.MX_TELEVISA.prob_otimista",
+      "formatted": "n/d",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Probabilidade implícita pelo mercado de atingir o otimista",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "val.MX_TELEVISA.prob_pessimista": {
+      "fact_id": "val.MX_TELEVISA.prob_pessimista",
+      "formatted": "n/d",
+      "formula": "lognormal com drift ke e σ realizada de 12 meses",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Probabilidade implícita pelo mercado de cair ao pessimista",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": null
+    },
+    "val.MX_TELEVISA.rating_codigo": {
+      "fact_id": "val.MX_TELEVISA.rating_codigo",
+      "formatted": "Neutro",
+      "formula": "Compra = 1, Neutro = 0, Venda = −1 (regra de α_rel por incerteza)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Rating da cobertura (12 meses)",
+      "point_in_time": false,
+      "unit": "score",
+      "value": 0.0
+    },
+    "val.MX_TELEVISA.sens.ke_mais_100bp": {
+      "fact_id": "val.MX_TELEVISA.sens.ke_mais_100bp",
+      "formatted": "-48,66%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Upside com ke +1 p.p.",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.486613
+    },
+    "val.MX_TELEVISA.sens.ke_menos_100bp": {
+      "fact_id": "val.MX_TELEVISA.sens.ke_menos_100bp",
+      "formatted": "-31,21%",
+      "formula": "grade de sensibilidade do modelo aberto",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Upside com ke −1 p.p.",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.312125
+    },
+    "val.MX_TELEVISA.upside": {
+      "fact_id": "val.MX_TELEVISA.upside",
+      "formatted": "-40,81%",
+      "formula": "TP12 ÷ P0 − 1",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Potencial até o preço-alvo",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": -0.408093
+    },
+    "val.MX_TELEVISA.wacc": {
+      "fact_id": "val.MX_TELEVISA.wacc",
+      "formatted": "10,43%",
+      "formula": "WACC = E/V × ke + D/V × kd × (1 − t)",
+      "inputs": [
+        "cobertura/2026-12-18/modelos/MX_TELEVISA.json"
+      ],
+      "issuer_id": "MX_TELEVISA",
+      "name": "Custo médio ponderado de capital",
+      "point_in_time": false,
+      "unit": "pct",
+      "value": 0.104349
+    }
+  },
+  "is_synthetic": false,
+  "snapshot_id": "store-2026-10-02+60-2026-12-28"
+}

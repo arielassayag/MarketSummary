@@ -1,0 +1,398 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 2,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "25f87418fc039700a1770121c6b2b02bfedbfa6bf452511c965c4954e27fb3a5",
+    "factbook": "13eab27fb851d81dbdf0620588949b661dd58390e08b5fb88cd4305fb774209b",
+    "nota_json": "92825521e6372f0bc997542f879f29c4508e0a5412ea205c5d822dfc24a46de5"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_BB",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-17",
+  "published_at": "2026-12-30T01:39:50.555643+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A política anunciada preserva capital e condiciona a distribuição anual futura. Lucro ajustado e retorno esperado não equivalem a caixa disponível ao acionista.",
+        "titulo": "Remuneração condicionada"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-02-17",
+        "descricao": "Anúncio previsto do complemento de dividendos do exercício de 2026, sujeito à apuração anual; sem valor confirmado nesta leitura.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "tipo": "dividendos"
+      }
+    ],
+    "cenarios": {
+      "base": "Normalização gradual com restrição de distribuição; alvo R$ 26,95 preservado.",
+      "otimista": "Pagamentos e recuperação sustentam rentabilidade após perdas; alvo R$ 33,13.",
+      "pessimista": "Persistência das perdas restringe capital; alvo R$ 20,90. Probabilidades implícitas indisponíveis."
+    },
+    "comentario_valuation": "Referência R$ 15,17, alvo R$ 26,95, ke 14,56% e alpha relativo +57,61% pertencem ao modelo de 18/12/2026. O consenso público está em R$ 18,94, com divergência +42,31%; isso não identifica o que o mercado precifica. A confiança A do modelo não substitui a convicção qualitativa limitada sobre recebimentos e capital. Não reestimamos alvos nem métodos.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          },
+          {
+            "fato": "val.BR_BB.upside",
+            "nome": "Potencial até o preço-alvo",
+            "valor": "+77,66%"
+          }
+        ],
+        "texto": "A visão negativa perde suporte se cobrança e garantias se converterem em pagamentos, com recuperação da rentabilidade e capital. O alvo quantitativo positivo impede convicção elevada na leitura relativa negativa.",
+        "titulo": "Desconto pode antecipar melhora"
+      }
+    ],
+    "conviccao": 2,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.BR_BB.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 15,17"
+      },
+      {
+        "fato": "val.BR_BB.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 26,95"
+      },
+      {
+        "fato": "val.BR_BB.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+77,66%"
+      },
+      {
+        "fato": "val.BR_BB.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Compra"
+      },
+      {
+        "fato": "val.BR_BB.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "A"
+      },
+      {
+        "fato": "val.BR_BB.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 33,13"
+      },
+      {
+        "fato": "val.BR_BB.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BB.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 20,90"
+      },
+      {
+        "fato": "val.BR_BB.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BB.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "14,56%"
+      },
+      {
+        "fato": "val.BR_BB.wacc",
+        "rotulo": "WACC",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_BB.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_BB.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+85,55%"
+      },
+      {
+        "fato": "val.BR_BB.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+57,61%"
+      },
+      {
+        "fato": "val.BR_BB.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "6,0x"
+      },
+      {
+        "fato": "val.BR_BB.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "0,5x"
+      },
+      {
+        "fato": "val.BR_BB.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 18,94"
+      },
+      {
+        "fato": "val.BR_BB.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "+42,31%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "Banco do Brasil",
+        "publicado_em": "2026-11-11",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultado e qualidade do crédito",
+        "url": "https://imprensa.bb.com.br/bb-registra-lucro-liquido-ajustado-de-r-86-bilhoes-nos-9-meses-acumulados-de-2026/"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "CVM / Banco do Brasil",
+        "publicado_em": "2026-11-11",
+        "tipo": "Regulador",
+        "titulo": "Remuneração dos acionistas",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1587981&numSequencia=1112687&numVersao=1"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F3",
+        "instituicao": "Reuters / UOL",
+        "publicado_em": "2026-12-09",
+        "tipo": "Imprensa",
+        "titulo": "Estabilização depende do controle do crédito",
+        "url": "https://economia.uol.com.br/noticias/reuters/2026/12/09/bb-ve-chance-de-melhora-em-resultado-em-2027-desafio-e-controle-do-custo-do-credito.amp.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Melhora sustentada dos recebimentos rurais e da margem após perdas.",
+      "Mudança formal nas projeções de capital ou remuneração.",
+      "Nova divulgação reconcilia rentabilidade, perdas e ativos fiscais."
+    ],
+    "governanca": "O documento de remuneração de 11/11/2026 foi conferido diretamente na CVM. A distribuição futura está sujeita à avaliação de capital. Controle público exige acompanhar objetivos institucionais e direitos do acionista, sem inferir interferência específica.",
+    "guidance": "reduzido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar atrasos por safra, renegociações efetivamente pagas, recuperação de créditos, margem após perdas e capital após distribuição. Rever a cautela se a melhora persistir sem depender de reconhecimento extraordinário.",
+        "titulo": "Recebimentos, perdas e capital"
+      }
+    ],
+    "issuer_id": "BR_BB",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos posteriores ao último registro de 24/12/2026 pendentes.",
+      "WACC e probabilidades implícitas indisponíveis.",
+      "Recuperação por safra e realização de ativos fiscais não conciliadas integralmente.",
+      "Perspectiva de dezembro recebida em reportagem pública; não constitui guidance formal novo.",
+      "Próximo resultado do modelo não foi conciliado com calendário oficial; não adotado como compromisso."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Banco de crédito, serviços e participações sob controle público. A presença no agronegócio amplia relacionamentos, mas exige remuneração adequada do risco rural. A cobrança, as garantias e a seleção da originação precisam produzir recebimentos, além de alongar vencimentos (Banco do Brasil, resultado de 11/11/2026; Reuters, 09/12/2026).",
+    "nome": "Banco do Brasil",
+    "o_que_mudou": "Desde a nota de 24/11/2026, acrescentamos a perspectiva condicional apresentada em dezembro e verificamos na CVM o documento original de remuneração, resolvendo a lacuna de autenticação da reprodução anterior. Mantemos a visão qualitativa negativa; atualizamos a leitura do modelo corrente sem alterar seus alvos.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ABC",
+        "nome": "Banco ABC Brasil"
+      },
+      {
+        "issuer_id": "BR_B3",
+        "nome": "B3"
+      },
+      {
+        "issuer_id": "BR_BBSEG",
+        "nome": "BB Seguridade"
+      },
+      {
+        "issuer_id": "BR_BRADESCO",
+        "nome": "Banco Bradesco"
+      },
+      {
+        "issuer_id": "BR_BTG",
+        "nome": "BTG Pactual"
+      },
+      {
+        "issuer_id": "BR_CXSEG",
+        "nome": "Caixa Seguridade"
+      },
+      {
+        "issuer_id": "BR_INTER",
+        "nome": "Inter&Co"
+      },
+      {
+        "issuer_id": "BR_ITAU",
+        "nome": "Itaú Unibanco"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "No encontro com investidores de 09/12/2026, a gestão vinculou a estabilização ao controle do custo de crédito e da inadimplência rural. A declaração é uma perspectiva, não resultado observado. Exigimos evidência posterior de pagamentos e menor formação de atrasos.",
+        "titulo": "Recuperação condicionada ao crédito"
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.BR_BB.pb",
+            "nome": "Preço sobre valor patrimonial",
+            "valor": "0,5x"
+          },
+          {
+            "fato": "BR_BB.roe",
+            "nome": "Retorno sobre o patrimônio (ROE)",
+            "valor": "9,78%"
+          },
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O modelo apresenta P/VP de 0,5x e ROE observado de 9,78%. Bases de mercado e de resultado não são diretamente intercambiáveis. A revisão qualitativa permanece cautelosa enquanto perdas e capital limitarem a remuneração.",
+        "titulo": "Desconto exige rentabilidade sustentável"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A presença no agro e em serviços oferece canais comerciais. Sua contribuição econômica depende de margem após perdas e capital consumido, não apenas de escala de crédito.",
+        "titulo": "Relacionamento e risco rural"
+      }
+    ],
+    "publicada_em": "2026-12-30T01:39:50.555643+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O avanço de serviços não elimina a necessidade de recompor a geração após custo de crédito. Acompanhar recebimentos e recorrência antes de atribuir melhora estrutural ao lucro.",
+        "titulo": "Recuperação precisa aparecer após perdas"
+      }
+    ],
+    "resumo": "Mantemos visão qualitativa negativa, com convicção limitada. A perspectiva de estabilização depende do controle das perdas rurais; renegociação não comprova recuperação. O modelo de 18/12/2026 indica Compra, alvo R$ 26,95 e potencial +77,66%. Mercado até 28/12/2026 e fechamentos pendentes limitam a atualidade da leitura. O desconto não demonstra capacidade de distribuição.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Atrasos e renegociações sem recebimento podem prolongar perdas e pressionar capital."
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.BR_BB.preco_alvo",
+            "nome": "Preço-alvo de 12 meses",
+            "valor": "R$ 26,95"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "O alvo depende de normalização que o desconto de mercado, isoladamente, não comprova."
+      }
+    ],
+    "setor": "Financeiro",
+    "stance": -1,
+    "stance_pt": "negativa",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Banco do Brasil: recuperação exige pagamentos efetivos e preservação do capital",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "O 3T26, divulgado em 11/11/2026, apresentou pressão do custo de crédito ligada ao agronegócio e recuo da margem financeira no trimestre. Serviços cresceram no acumulado. A revisão então reduziu perspectivas de lucro e crescimento do crédito e elevou a despesa esperada de perdas; maior custo não representa melhora. A referência de guidance descreve aquela revisão, sem presumir nova confirmação em dezembro.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O resultado divulgado em novembro relaciona pressão de perdas à carteira rural. A normalização requer cobrança e recebimento; reconhecer renegociação como recuperação anteciparia evidência ainda não demonstrada.",
+        "vetor": "Qualidade da carteira rural"
+      },
+      {
+        "direcao": "negativo",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fato": "val.BR_BB.etr",
+            "nome": "Retorno total esperado em 12 meses",
+            "valor": "+85,55%"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A remuneração de 2027 foi condicionada às projeções de capital, sem dividendos intermediários. Não converter o retorno esperado de +85,55% em dividendo contratado.",
+        "vetor": "Capital distribuível"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": -1
+}

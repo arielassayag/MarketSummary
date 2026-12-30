@@ -1,0 +1,409 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "16df7f57908fa0f152a26dd12bdfda8d299d9d01b8554201c2e09e64f6d7b0c9",
+    "factbook": "803fde02639194e918378b6b3cac415a4c5739e76cb4914be2a7427faa918e34",
+    "nota_json": "81e1f490949104fe97c254b67bd8bcd4869d348bc84ae209219e3e07ce403d1f"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_SABESP",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-11",
+  "published_at": "2026-12-30T01:42:05.563344+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A expansão requer disciplina entre desembolso e remuneração. Examinar maturidade da dívida e geração após investimentos antes de atribuir retorno distribuível à execução física.",
+        "titulo": "Financiamento acompanha o ciclo das obras"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-01-01",
+        "descricao": "Início de vigência da tabela tarifária autorizada, sujeito à implementação contratual e ao recebimento.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "tipo": "regulatorio"
+      },
+      {
+        "data": null,
+        "descricao": "Auditoria regulatória dos indicadores anunciados para o Fator-U; sem prazo confirmado nesta consulta.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "tipo": "regulatorio"
+      }
+    ],
+    "cenarios": {
+      "base": "Expansão com equilíbrio de financiamento; alvo R$ 23,35 preservado.",
+      "otimista": "Entrega, remuneração e cobrança sustentam retorno após obras; alvo R$ 27,35.",
+      "pessimista": "Defasagens e encargos comprimem retorno; alvo R$ 20,00. Probabilidades implícitas indisponíveis."
+    },
+    "comentario_valuation": "Referência R$ 27,80, alvo R$ 23,35, WACC 10,20% e ke 12,33% pertencem ao modelo de 18/12/2026. A dispersão 40,84% e a confiança C limitam a força da leitura pontual. Consenso R$ 34,73 e diferença -32,76% não provam expectativas precificadas. Os pares incluem negócios com obrigações distintas; não há comparação normalizada de retorno após investimento.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "A neutralidade perde suporte se auditoria, implementação tarifária e caixa após obras confirmarem conjuntamente a transformação. A leitura favorável enfraquece se financiamento crescer sem remuneração realizável.",
+        "titulo": "Confirmação regulatória pode reduzir cautela"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.BR_SABESP.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 27,80"
+      },
+      {
+        "fato": "val.BR_SABESP.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 23,35"
+      },
+      {
+        "fato": "val.BR_SABESP.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-16,01%"
+      },
+      {
+        "fato": "val.BR_SABESP.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_SABESP.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_SABESP.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 27,35"
+      },
+      {
+        "fato": "val.BR_SABESP.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_SABESP.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 20,00"
+      },
+      {
+        "fato": "val.BR_SABESP.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_SABESP.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,33%"
+      },
+      {
+        "fato": "val.BR_SABESP.wacc",
+        "rotulo": "WACC",
+        "valor": "10,20%"
+      },
+      {
+        "fato": "val.BR_SABESP.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_SABESP.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-13,87%"
+      },
+      {
+        "fato": "val.BR_SABESP.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-12,06%"
+      },
+      {
+        "fato": "val.BR_SABESP.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "11,5x"
+      },
+      {
+        "fato": "val.BR_SABESP.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "2,1x"
+      },
+      {
+        "fato": "val.BR_SABESP.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 34,73"
+      },
+      {
+        "fato": "val.BR_SABESP.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-32,76%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "SEC / Sabesp",
+        "publicado_em": "2026-11-05",
+        "tipo": "Regulador",
+        "titulo": "Resultado trimestral e demonstrações",
+        "url": "https://www.sec.gov/Archives/edgar/data/1170858/000129281426005156/sbspr3q26_6k.htm"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "CVM / Sabesp",
+        "publicado_em": "2026-12-01",
+        "tipo": "Regulador",
+        "titulo": "Autorização do reajuste tarifário",
+        "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1595213&numSequencia=1119919&numVersao=1"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F3",
+        "instituicao": "Sabesp",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Indicadores de universalização sujeitos a validação",
+        "url": "https://ri.sabesp.com.br/universalizacao/"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F4",
+        "instituicao": "Sabesp / reprodução no Investidor Dez",
+        "publicado_em": "2026-12-22",
+        "tipo": "Dados públicos",
+        "titulo": "Anúncio de cumprimento das metas de universalização",
+        "url": "https://investidor10.com.br/acoes/link_comunicado/SBSP3/55344/"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Auditoria confirma ou altera o cumprimento das metas.",
+      "Implementação e recebimento tarifários divergem do previsto.",
+      "Caixa após juros e obras confirma ou contradiz a melhora operacional."
+    ],
+    "governanca": "O reconhecimento tarifário e a auditoria das metas cabem às instâncias regulatórias. A divulgação da companhia expressa sua avaliação. Não tratamos metas anunciadas como certificadas nem recursos previstos do FAUSP como recebidos.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "Confrontar conclusão física, validação regulatória, incorporação tarifária e recebimentos, incluindo o mecanismo do FAUSP. Rever se os prazos pressionarem liquidez ou qualidade do serviço.",
+        "titulo": "Da obra à cobrança"
+      }
+    ],
+    "issuer_id": "BR_SABESP",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Probabilidades implícitas indisponíveis.",
+      "Comunicado de metas recebido em reprodução pública, sem autenticação contra protocolo original.",
+      "Reconhecimento regulatório e fluxo do FAUSP não conciliados integralmente.",
+      "Página de universalização com referência de novembro difere temporalmente do anúncio de dezembro.",
+      "Próximo resultado não conciliado com calendário oficial nesta consulta."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Concessionária de água e esgotamento sanitário em São Paulo, com metas de universalização. A expansão precisa combinar qualidade do serviço, reconhecimento dos investimentos e cobrança. O desenho contratual separa a tarifa de equilíbrio da tarifa aplicada ao usuário (Sabesp, 01/12/2026).",
+    "nome": "Sabesp",
+    "o_que_mudou": "Desde a nota de 24/11/2026, incorporamos a autorização tarifária de dezembro e o anúncio posterior de metas, preservando sua condição de auditoria pendente. O retrato quantitativo é anterior ao anúncio de 22/12/2026; mantemos a neutralidade e não presumimos reavaliação econômica desse evento.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ALUPAR",
+        "nome": "Alupar"
+      },
+      {
+        "issuer_id": "BR_AUREN",
+        "nome": "Auren Energia"
+      },
+      {
+        "issuer_id": "BR_AXIA",
+        "nome": "Axia Energia (ex-Eletrobras)"
+      },
+      {
+        "issuer_id": "BR_CEMIG",
+        "nome": "Cemig"
+      },
+      {
+        "issuer_id": "BR_COMPASS",
+        "nome": "Compass Gás e Energia"
+      },
+      {
+        "issuer_id": "BR_COPASA",
+        "nome": "Copasa"
+      },
+      {
+        "issuer_id": "BR_COPEL",
+        "nome": "Copel"
+      },
+      {
+        "issuer_id": "BR_CPFL",
+        "nome": "CPFL Energia"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O fato relevante de 01/12/2026 informa autorização tarifária a partir de 01/01/2027 e cobertura da diferença entre tarifas pelo FAUSP. Acompanhar o fluxo efetivo e a conciliação contratual, sem antecipar receita recebida.",
+        "titulo": "Autorização não equivale a recebimento"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "O comunicado de 22/12/2026, recebido em reprodução pública, anuncia atendimento das metas do ciclo, mas ressalva auditoria regulatória. A página de universalização ainda apresenta referência de novembro; os recortes não devem ser fundidos.",
+        "titulo": "Entrega física aguarda validação"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "texto": "A ampliação do atendimento pode fortalecer a concessão, desde que metas por modalidade, segurança e qualidade sejam confirmadas. Indicadores agregados não demonstram execução uniforme em todas as áreas.",
+        "titulo": "Expansão com qualidade comprovada"
+      }
+    ],
+    "publicada_em": "2026-12-30T01:42:05.563344+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar EBITDA ajustado, juros pagos, capital de giro e obras. Transferências de ativos contratuais não equivalem por si a recebimento imediato.",
+        "titulo": "Resultado e liquidez separados"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. O reajuste com vigência em 01/01/2027 acrescenta visibilidade contratual, enquanto o anúncio de cumprimento do Fator-U permanece sujeito à auditoria regulatória. O modelo de 18/12/2026 indica Neutro, alvo R$ 23,35 e potencial -16,01%. Não há demonstração de incorporação integral dos acontecimentos posteriores nesse retrato.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Defasagem entre desembolso, reconhecimento regulatório e recebimento pode pressionar financiamento."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          },
+          {
+            "fonte": "F4"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Auditoria pode produzir avaliação distinta da divulgação empresarial sobre metas de universalização."
+      }
+    ],
+    "setor": "Utilidades públicas",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Sabesp: tarifa autorizada e expansão física exigem confirmação no caixa",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "O 3T26 divulgado em 05/11/2026 permanece a referência de resultado. A expansão do investimento e dos ativos contratuais exige confrontar geração operacional, juros pagos e financiamento. O aumento de EBITDA ajustado não deve ser tomado como caixa livre ao acionista. Não inferimos novo guidance de lucro a partir da autorização tarifária.",
+    "vetores": [
+      {
+        "direcao": "positivo",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "A autorização reduz incerteza sobre a tabela aplicável. Seu efeito econômico depende da implementação e dos recebimentos, sem reestimar o alvo quantitativo.",
+        "vetor": "Remuneração regulatória"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O resultado trimestral distingue obras em andamento, transferências de ativos e dívida. A geração após juros e investimento deve sustentar a expansão.",
+        "vetor": "Investimento e financiamento"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

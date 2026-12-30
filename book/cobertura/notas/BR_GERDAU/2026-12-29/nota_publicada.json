@@ -1,0 +1,363 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "d80d0a692cc09113f7ce63fec302a78252d60145a91a1dc7d2a4f50d7f4ad8aa",
+    "factbook": "2641e602da91eb9c1fc2087974b171097e9b42bd041484e2e6c4213da2ef1d4b",
+    "nota_json": "e3c6459afd98d49d6f0a7279e76616b36410a3db03d6903b2db5b7c30de8b0e2"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_GERDAU",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-16",
+  "published_at": "2026-12-30T01:54:24.171804+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Testar se execução do plano preserva desempenho dos ativos e remunera expansão. Menor capex planejado não prova eficiência nem adiamento, sem evidência por projeto.",
+        "titulo": "Manutenção e competitividade"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-02-16",
+        "descricao": "Divulgação do resultado anual indicada pela apresentação; difere do fato estimado de calendário e deve ser reconfirmada antes do evento.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fato": "evento.BR_GERDAU.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-02-22"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Normalização regional com disciplina de capital; alvo R$ 26,44.",
+      "otimista": "Margens e produtividade remuneram reinvestimento; cenário R$ 50,12.",
+      "pessimista": "Spreads e projetos pressionam retorno; cenário R$ 3,55, sem garantia de piso."
+    },
+    "comentario_valuation": "Referência R$ 24,02, alvo R$ 26,44, ke 12,83% e retorno esperado +15,28% pertencem ao modelo corrente. Confiança A não significa baixa incerteza operacional. A amplitude entre cenários exige testar caixa normalizado. O consenso R$ 30,74 e diferença -13,98% não revelam expectativas precificadas. Pares incluem holdings e outros materiais, sem equivalência direta de ciclo.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fato": "val.BR_GERDAU.wacc",
+            "nome": "Custo médio ponderado de capital",
+            "valor": "11,05%"
+          }
+        ],
+        "texto": "A cautela diminui se a geração após manutenção persistir através do ciclo. A hipótese favorável falha quando spreads elevados não remuneram o capital incremental.",
+        "titulo": "Margem cíclica pode mascarar retorno"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.BR_GERDAU.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 24,02"
+      },
+      {
+        "fato": "val.BR_GERDAU.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 26,44"
+      },
+      {
+        "fato": "val.BR_GERDAU.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+10,09%"
+      },
+      {
+        "fato": "val.BR_GERDAU.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_GERDAU.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "A"
+      },
+      {
+        "fato": "val.BR_GERDAU.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 50,12"
+      },
+      {
+        "fato": "val.BR_GERDAU.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "1,24%"
+      },
+      {
+        "fato": "val.BR_GERDAU.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 3,55"
+      },
+      {
+        "fato": "val.BR_GERDAU.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "0,00%"
+      },
+      {
+        "fato": "val.BR_GERDAU.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,83%"
+      },
+      {
+        "fato": "val.BR_GERDAU.wacc",
+        "rotulo": "WACC",
+        "valor": "11,05%"
+      },
+      {
+        "fato": "val.BR_GERDAU.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_GERDAU.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+15,28%"
+      },
+      {
+        "fato": "val.BR_GERDAU.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+11,74%"
+      },
+      {
+        "fato": "val.BR_GERDAU.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "6,7x"
+      },
+      {
+        "fato": "val.BR_GERDAU.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "0,9x"
+      },
+      {
+        "fato": "val.BR_GERDAU.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 30,74"
+      },
+      {
+        "fato": "val.BR_GERDAU.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-13,98%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "SEC / Gerdau",
+        "publicado_em": "2026-10-27",
+        "tipo": "Regulador",
+        "titulo": "Apresentação de resultado e perspectivas regionais",
+        "url": "https://www.sec.gov/Archives/edgar/data/1073404/000110465926118998/tm2628297d3_ex99-1.htm"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "SEC / Gerdau",
+        "publicado_em": "2026-11-30",
+        "tipo": "Regulador",
+        "titulo": "Plano de investimentos em capital",
+        "url": "https://www.sec.gov/Archives/edgar/data/1073404/000110465926132840/tm2630901d1_ex99-1.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Margens normalizadas deixam de remunerar capital regional.",
+      "Produção e caixa confirmam retorno dos projetos.",
+      "Mudança formal de investimento ou de calendário exige nova leitura."
+    ],
+    "governanca": "Separar a siderúrgica da holding e distinguir dividendos aprovados, pagamentos e recompras. O plano exclui investimentos de controladas em conjunto e coligadas, o que limita comparações com medidas proporcionais (Gerdau, 30/11/2026).",
+    "guidance": "reduzido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar spreads, utilização, giro, manutenção e retorno dos projetos. Confrontar perspectiva de início operacional com produção e caixa realizados.",
+        "titulo": "Retorno e caixa por região"
+      }
+    ],
+    "issuer_id": "BR_GERDAU",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Calendário da apresentação e fato estimado divergem; fontes originais preservadas.",
+      "Caixa por operação e retorno dos projetos não integralmente conciliados.",
+      "Pagamentos posteriores e execução integral do capex não confirmados.",
+      "Sem evidência suficiente de expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Produtora de aços nas Américas, com exposição industrial e de construção distinta por região. Preços, sucata, energia e utilização condicionam o retorno. Gerdau e Metalúrgica Gerdau têm direitos e perímetros próprios (Gerdau, apresentação de 27/10/2026).",
+    "nome": "Gerdau",
+    "o_que_mudou": "A nota de 26/10/2026 ainda não havia recebido o 3T26. Agora incorporamos a apresentação primária e a revisão de capex de novembro, sem atribuir automaticamente a revisão do alvo a esses eventos. Registramos a divergência de calendário: apresentação em 16/02/2027 e fato estimado em 22/02/2027.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_BRADESPAR",
+        "nome": "Bradespar"
+      },
+      {
+        "issuer_id": "BR_CBA",
+        "nome": "Companhia Brasileira de Alumínio"
+      },
+      {
+        "issuer_id": "BR_CMIN",
+        "nome": "CSN Mineração"
+      },
+      {
+        "issuer_id": "BR_CSN",
+        "nome": "CSN Siderúrgica Nacional"
+      },
+      {
+        "issuer_id": "BR_ERO",
+        "nome": "Ero Copper"
+      },
+      {
+        "issuer_id": "BR_GOAU",
+        "nome": "Metalúrgica Gerdau"
+      },
+      {
+        "issuer_id": "BR_VALE",
+        "nome": "Vale"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A apresentação do 3T26 destaca América do Norte e melhora mais gradual no Brasil, sob pressão de importados. A rentabilidade consolidada não comprova recuperação equivalente em cada operação.",
+        "titulo": "Resultado regional não é uniforme"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O fato relevante de 30/11/2026 reduz a previsão de capex de 2026 e apresenta o plano de 2027. Distingue manutenção e competitividade e exclui controladas em conjunto e coligadas. São perspectivas condicionais, não desembolsos realizados.",
+        "titulo": "Menor plano não comprova maior retorno"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A diversificação regional oferece exposições distintas. A hipótese competitiva exige custo entregue e retorno por operação, sem presumir compensação permanente entre geografias.",
+        "titulo": "Custo local e utilização"
+      }
+    ],
+    "publicada_em": "2026-12-30T01:54:24.171804+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A ponte de fluxo distingue participação proporcional de operações compartilhadas e dividendos recebidos. Preservar essa diferença ao avaliar disponibilidade ao acionista.",
+        "titulo": "EBITDA ajustado e caixa conciliados"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. O material primário do 3T26 e o plano de investimentos de novembro resolvem a ausência documental da nota anterior. O modelo de 18/12/2026 aponta Neutro, alvo R$ 26,44 e potencial +10,09%. Sustentação de margens e caixa após manutenção permanece o teste central.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Importações, custos metálicos e utilização menor podem comprimir margens e retorno dos projetos."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Redução de investimento sem preservação da capacidade produtiva pode antecipar caixa e limitar geração futura."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Gerdau: resultado recebido e plano de capital exigem retorno por operação",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "A apresentação de 27/10/2026 mostra melhora sequencial do EBITDA e lucro ajustados e fluxo livre positivo, com menor consumo de giro. O fluxo exige conciliação de capex, arrendamentos e operações compartilhadas. As perspectivas regionais estão explicitamente qualificadas como não constitutivas de guidance. A classificação reduzido abaixo refere-se exclusivamente à revisão formal do capex de 2026 em 30/11/2026.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Confrontar preço realizado, custo metálico e utilização na mesma região. O desempenho norte-americano não elimina riscos de manutenção e demanda.",
+        "vetor": "Spreads regionais"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "val.BR_GERDAU.wacc",
+            "nome": "Custo médio ponderado de capital",
+            "valor": "11,05%"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O WACC 11,05% exige retorno sustentável dos projetos. A revisão do capex não deve ser convertida automaticamente em melhora de lucro.",
+        "vetor": "Capital empregado"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

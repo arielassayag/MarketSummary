@@ -1,0 +1,383 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-29",
+  "hashes": {
+    "contexto": "2d0db2574765d1dd2c8f2a3616341a806dce881841320f4d9f988b18394480e6",
+    "factbook": "60bad9ab41b83e608548a3fe0ef6db75dad66fd657ae11e2c455aeca01829e43",
+    "nota_json": "a11bb4e62c4bc2fef23272c2cabd437e6926ecf6ac7c9380c9cbeb1cb0277215"
+  },
+  "is_synthetic": false,
+  "issuer_id": "MX_FEMSA",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-25",
+  "published_at": "2026-12-30T01:50:20.586785+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Confrontar distribuição com investimento necessário e caixa efetivamente transferível. Autorização e previsão de acerto não demonstram ganho por unidade realizado.",
+        "titulo": "Recompra sujeita a retorno e liquidez"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Confirmação do acerto final da recompra acelerada, previsto contratualmente para o encerramento de 2026, sem data exata confirmada.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "tipo": "capital"
+      }
+    ],
+    "cenarios": {
+      "base": "Cenário MXN 89,34 preservado; não inferimos direção antes da conciliação econômica.",
+      "otimista": "Operações remuneram investimento e distribuição; cenário quantitativo MXN 113,18, sujeito à conciliação de unidade.",
+      "pessimista": "Financiamento absorve geração; cenário MXN 69,99, sem interpretação de piso."
+    },
+    "comentario_valuation": "O consenso é MXN 265,92, com diferença -66,40% para o alvo próprio. O rating Neutro convive com potencial -63,19%; preservamos ambos sem forçar coerência narrativa. Ke 12,79%, WACC 11,19% e dispersão 14,25% não resolvem direitos por unidade nem dupla contagem da participação em Coca-Cola FEMSA. Consenso não prova expectativas precificadas.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A cautela enfraquece se melhora comercial se converter em caixa atribuível e as unidades forem conciliadas. A hipótese favorável perde suporte se distribuição consumir flexibilidade sem retorno incremental.",
+        "titulo": "Escala pode produzir retorno residual"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-29",
+    "ficha": [
+      {
+        "fato": "val.MX_FEMSA.preco",
+        "rotulo": "Preço de referência",
+        "valor": "MXN 242,71"
+      },
+      {
+        "fato": "val.MX_FEMSA.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "MXN 89,34"
+      },
+      {
+        "fato": "val.MX_FEMSA.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-63,19%"
+      },
+      {
+        "fato": "val.MX_FEMSA.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.MX_FEMSA.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.MX_FEMSA.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "MXN 113,18"
+      },
+      {
+        "fato": "val.MX_FEMSA.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.MX_FEMSA.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "MXN 69,99"
+      },
+      {
+        "fato": "val.MX_FEMSA.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.MX_FEMSA.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,79%"
+      },
+      {
+        "fato": "val.MX_FEMSA.wacc",
+        "rotulo": "WACC",
+        "valor": "11,19%"
+      },
+      {
+        "fato": "val.MX_FEMSA.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,28%"
+      },
+      {
+        "fato": "val.MX_FEMSA.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-59,37%"
+      },
+      {
+        "fato": "val.MX_FEMSA.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-45,23%"
+      },
+      {
+        "fato": "val.MX_FEMSA.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "26,1x"
+      },
+      {
+        "fato": "val.MX_FEMSA.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "3,7x"
+      },
+      {
+        "fato": "val.MX_FEMSA.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "MXN 265,92"
+      },
+      {
+        "fato": "val.MX_FEMSA.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-66,40%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F1",
+        "instituicao": "SEC / FEMSA",
+        "publicado_em": "2026-10-28",
+        "tipo": "Regulador",
+        "titulo": "Resultado trimestral e segmentos reportáveis",
+        "url": "https://www.sec.gov/Archives/edgar/data/1061736/000110465926119381/tm2628435d1_ex99-1.htm"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F2",
+        "instituicao": "FEMSA",
+        "publicado_em": "2026-09-14",
+        "tipo": "Relações com investidores",
+        "titulo": "Acordo de recompra acelerada",
+        "url": "https://femsa.gcs-web.com/news-releases/news-release-details/femsa-announces-accelerated-share-repurchase-agreement-2"
+      },
+      {
+        "consultado_em": "2026-12-29",
+        "id": "F3",
+        "instituicao": "FEMSA",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Comunicados públicos",
+        "url": "https://femsa.gcs-web.com/news-events/press-releases"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Conciliação de classes e participações altera a interpretação do alvo.",
+      "Acerto da recompra e fluxo da holding modificam flexibilidade financeira.",
+      "Margem e caixa por segmento confirmam retorno incremental."
+    ],
+    "governanca": "O acordo de recompra explicita a composição dos ADS e das unidades locais. Sua liquidação final depende dos termos e das condições de mercado. Não equiparamos previsão de entrega à execução confirmada (FEMSA, 14/09/2026).",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Monitorar tráfego, margem, maturação, investimento, dívida e caixa recebido pela holding. Conciliar minoritários e direitos antes de rever o juízo relativo.",
+        "titulo": "Retorno por unidade e segmento"
+      }
+    ],
+    "issuer_id": "MX_FEMSA",
+    "lacunas_de_dados": [
+      "Modelo de 18/12/2026 e mercado até 28/12/2026; fechamentos de 28/12/2026 e 29/12/2026 pendentes.",
+      "Unidades, participações e perímetro do valuation não conciliados integralmente.",
+      "Probabilidades implícitas indisponíveis.",
+      "Acerto final da recompra não confirmado.",
+      "Calendário do contexto e fato estimado divergem; sem compromisso adotado.",
+      "Sem evidência suficiente de expectativas precificadas."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Holding de varejo e bebidas, com OXXO, saúde, serviços digitais e participação em Coca-Cola FEMSA. Segmentos possuem moedas, margens e capital próprios. A estrutura societária e os direitos das unidades negociadas devem acompanhar qualquer comparação de valor (FEMSA, 14/09/2026 e 28/10/2026).",
+    "nome": "FEMSA",
+    "o_que_mudou": "Atualizamos o retrato quantitativo e reconsultamos o acordo de recompra e os comunicados. A conciliação econômica permanece aberta; não foi confirmada a liquidação final. Há divergência entre a data de resultado no contexto e no fato estimado, preservada sem catalisador datado.",
+    "pais": "México",
+    "pares": [
+      {
+        "issuer_id": "MX_AC",
+        "nome": "Arca Continental"
+      },
+      {
+        "issuer_id": "MX_BIMBO",
+        "nome": "Grupo Bimbo"
+      },
+      {
+        "issuer_id": "MX_CHEDRAUI",
+        "nome": "Grupo Comercial Chedraui"
+      },
+      {
+        "issuer_id": "MX_GENOMMA",
+        "nome": "Genomma Lab"
+      },
+      {
+        "issuer_id": "MX_GRUMA",
+        "nome": "Gruma"
+      },
+      {
+        "issuer_id": "MX_KIMBER",
+        "nome": "Kimberly-Clark de México"
+      },
+      {
+        "issuer_id": "MX_KOF",
+        "nome": "Coca-Cola FEMSA"
+      },
+      {
+        "issuer_id": "MX_SIGMA",
+        "nome": "Sigma Foods (ex-Alfa)"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O 3T26 apresenta expansão de OXXO México e bebidas, com contribuição desigual dos demais segmentos. A hipótese de criação de valor depende de resultado após maturação, investimento e participação de minoritários.",
+        "titulo": "Desempenho comercial exige conversão"
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.MX_FEMSA.preco_alvo",
+            "nome": "Preço-alvo de 12 meses",
+            "valor": "MXN 89,34"
+          },
+          {
+            "fato": "val.MX_FEMSA.confianca_codigo",
+            "nome": "Confiança do modelo",
+            "valor": "C"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O alvo MXN 89,34 e a confiança C permanecem os do modelo. A composição de ADS e unidades locais consta do comunicado de recompra, mas não foi conciliada integralmente ao valuation.",
+        "titulo": "Unidade e participação antes da direção"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O ecossistema OXXO e Spin oferece canais de relacionamento. A hipótese competitiva exige contribuição após custos, sem converter usuários em lucro presumido.",
+        "titulo": "Rede física e contribuição incremental"
+      }
+    ],
+    "publicada_em": "2026-12-30T01:50:20.586785+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A mudança na apresentação de segmentos exige comparativos compatíveis. Investigar efeitos financeiros e descontinuados antes de extrapolar a melhora consolidada.",
+        "titulo": "Perímetros e recorrência separados"
+      }
+    ],
+    "resumo": "Mantemos neutralidade e baixa convicção. O modelo de 18/12/2026 apresenta referência MXN 242,71, alvo MXN 89,34 e potencial -63,19%. A conciliação de unidade, participações e direitos econômicos precede interpretação direcional desses valores. A melhora comercial precisa produzir caixa atribuível após investimento e minoritários.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Crescimento comercial pode demandar capital sem elevar retorno atribuível."
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.MX_FEMSA.preco_alvo",
+            "nome": "Preço-alvo de 12 meses",
+            "valor": "MXN 89,34"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Leitura direcional do alvo sem conciliação de unidades e participações pode distorcer a avaliação econômica."
+      }
+    ],
+    "setor": "Consumo básico",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "FEMSA: retorno por unidade e liquidação da recompra seguem em diligência",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 divulgado em 28/10/2026 atualiza segmentos reportáveis. OXXO México e bebidas apresentaram melhora, enquanto outras operações pressionaram o conjunto. A leitura deve separar efeitos cambiais e de operações descontinuadas da recorrência. Não identificamos orientação agregada nova nesta reconsulta.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Avaliar geração depois de investimento, encargos e minoritários. O resultado consolidado não é caixa irrestrito da holding.",
+        "vetor": "Caixa atribuível"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "média",
+        "texto": "O acordo prevê acerto final condicionado antes do encerramento de 2026. Não foi recebida confirmação do acerto nesta consulta; o benefício por unidade não é presumido.",
+        "vetor": "Recompra acelerada"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

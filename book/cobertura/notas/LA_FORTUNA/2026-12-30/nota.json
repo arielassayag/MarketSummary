@@ -1,0 +1,55 @@
+{
+  "mind": "codex",
+  "issuer_id": "LA_FORTUNA",
+  "data": "2026-12-30",
+  "tipo": "atualizacao",
+  "titulo": "Fortuna: expansão exige caixa recorrente e disciplina de execução",
+  "resumo": "A atratividade quantitativa depende da conversão das minas em financiamento para o crescimento. O alvo é {{fact:val.LA_FORTUNA.preco_alvo}}, com potencial {{fact:val.LA_FORTUNA.upside}} e classificação {{fact:val.LA_FORTUNA.rating_codigo}}. A leitura qualitativa permanece neutra, de baixa convicção: custos pressionados, compromissos de expansão e etapas regulatórias ainda exigem acompanhamento. Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+  "negocio": "A Fortuna produz metais preciosos na América Latina e na África Ocidental. A avaliação depende da economia de cada mina, da reposição de reservas e do capital necessário aos projetos. A comunicação de dezembro sobre Kabewest acrescenta informação exploratória; não comprova reservas econômicas nem geração de caixa futura.",
+  "pilares_tese": [
+    {"titulo":"Produção e custo têm trajetórias distintas","texto":"No resultado divulgado em 2026-11-04, a administração indicou produção anual dentro da orientação, mas AISC acima da faixa prevista. Cumprir volume não basta para confirmar a rentabilidade das minas. A tese exige melhora de eficiência sem depender apenas do preço dos metais.","evidencias":["F1"]},
+    {"titulo":"Financiamento disputa capital com remuneração","texto":"Na teleconferência de novembro, a administração indicou pausa nas recompras para priorizar crescimento. A expectativa de financiar projetos sem emissão de ações é uma intenção prospectiva. A condição para uma visão mais favorável é que o caixa operacional sustente o programa sem deterioração financeira.","evidencias":["F2"]},
+    {"titulo":"Exploração requer comprovação econômica","texto":"O comunicado de 2026-12-10 apresenta resultados de sondagem em Kabewest e prevê uma estimativa inicial de recursos inferidos em 1T27, sujeita à conclusão e revisão técnica. A leitura mais recente prevalece sobre o calendário anterior. Descoberta geológica exige avaliação econômica antes de receber crédito integral na tese.","evidencias":["F3"]}
+  ],
+  "vetores": [
+    {"vetor":"Custos e regularidade das minas","direcao":"incerto","sensibilidade":"alta","texto":"A melhora operacional deve aparecer no custo e no caixa após manutenção, tributos e obrigações locais. O preço do ouro pode encobrir perda de eficiência.","evidencias":["F1"]},
+    {"vetor":"Conversão de recursos em projetos rentáveis","direcao":"incerto","sensibilidade":"alta","texto":"A estimativa de Kabewest será um insumo técnico, não comprovação de reserva ou financiamento. A proximidade com Diamba Sud deve ser testada por estudos e execução.","evidencias":["F3"]},
+    {"vetor":"Custo de capital","direcao":"incerto","sensibilidade":"alta","texto":"O ke é {{fact:val.LA_FORTUNA.ke}} e a dispersão entre métodos {{fact:val.LA_FORTUNA.cv_metodos}}. O programa de crescimento torna relevante a adequação dessas premissas ao risco de execução.","evidencias":["val.LA_FORTUNA.ke","val.LA_FORTUNA.cv_metodos","F2"]}
+  ],
+  "catalisadores": [
+    {"descricao":"Estimativa inicial de recursos inferidos de Kabewest prevista para 1T27; calendário sujeito à conclusão técnica.","data":null,"tipo":"outro","direcao":"incerto","evidencias":["F3"]},
+    {"descricao":"Próximo resultado estimado em {{fact:evento.LA_FORTUNA.proximo_resultado}}; confirmar calendário com o emissor.","data":null,"tipo":"resultado","direcao":"incerto","evidencias":["evento.LA_FORTUNA.proximo_resultado"]}
+  ],
+  "riscos": [
+    {"texto":"Custos persistentemente elevados podem reduzir o caixa disponível para expansão, mesmo com produção dentro da orientação.","probabilidade":"alta","impacto":"alto","evidencias":["F1"]},
+    {"texto":"Licenças, estudos e execução podem exigir mais capital ou adiar retorno dos projetos. A expectativa de autofinanciamento não elimina risco de diluição.","probabilidade":"media","impacto":"alto","evidencias":["F1","F2","F3"]}
+  ],
+  "cenarios": {
+    "otimista":"Eficiência e caixa recorrente financiam expansão rentável, enquanto estudos e autorizações confirmam a viabilidade dos projetos. Cenário calculado em {{fact:val.LA_FORTUNA.alvo_otimista}}; probabilidade implícita {{fact:val.LA_FORTUNA.prob_otimista}}.",
+    "base":"O modelo aponta {{fact:val.LA_FORTUNA.preco_alvo}} e retorno total esperado {{fact:val.LA_FORTUNA.etr}}. A leitura neutra exige comprovação do custo, do caixa disponível e do financiamento antes de aumentar a convicção.",
+    "pessimista":"Custos e compromissos crescem enquanto projetos atrasam, consumindo liquidez e restringindo remuneração. Cenário calculado em {{fact:val.LA_FORTUNA.alvo_pessimista}}; probabilidade implícita {{fact:val.LA_FORTUNA.prob_pessimista}}. Esse cenário do modelo não constitui piso de cotação."
+  },
+  "comentario_valuation":"Referência {{fact:val.LA_FORTUNA.preco}}, alvo {{fact:val.LA_FORTUNA.preco_alvo}}, retorno esperado {{fact:val.LA_FORTUNA.etr}} e alpha relativo aos pares {{fact:val.LA_FORTUNA.alpha_rel}}. P/L à frente {{fact:val.LA_FORTUNA.pl_fwd}}, contra {{fact:val.BR_ERO.pl_fwd}} da Ero Copper; a comparação não controla composição mineral, jurisdição ou fase dos projetos. O consenso público aponta {{fact:val.LA_FORTUNA.consenso_alvo}}, com diferença {{fact:val.LA_FORTUNA.diff_consenso}} frente ao alvo interno. Confiança quantitativa {{fact:val.LA_FORTUNA.confianca_codigo}} não substitui diligência técnica nem demonstra percepção do mercado. Não se atribui valor adicional aos resultados de sondagem nesta nota.",
+  "ultimo_resultado":"O resultado de 3T26 mostrou lucro ajustado e EBITDA abaixo do trimestre anterior, enquanto o fluxo de caixa livre das operações continuadas melhorou com influência de tributos e manutenção. A decisão de investimento na expansão de Séguéla amplia a exigência de execução. O aviso de admissibilidade de Diamba Sud relatado em novembro era uma etapa anterior à licença final, cuja concessão não foi comprovada nesta pesquisa. A leitura separa caixa corrente de capacidade futura.",
+  "guidance":"nd",
+  "tom_gestao":"positivo",
+  "governanca":"A pausa nas recompras coloca o retorno dos projetos no centro da alocação de capital. A administração deve conciliar compromissos, autorizações e liquidez antes de demonstrar capacidade de retomar distribuição. A aprovação interna de investimento não equivale à conclusão do empreendimento.",
+  "posicao_competitiva":{"titulo":"Economia das minas e potencial exploratório","texto":"A expansão geológica em Kabewest pode ampliar opções de desenvolvimento. A posição competitiva exige comprovar custo, recuperação, vida útil e acesso à infraestrutura; sondagens isoladas não demonstram vantagem sustentável.","evidencias":["F3"]},
+  "qualidade_resultados":{"titulo":"Caixa observado e repetibilidade","texto":"A melhora do fluxo livre não deve ser extrapolada sem testar o calendário tributário e a manutenção normalizada. O indicador das operações continuadas também precisa ser confrontado com todos os compromissos de crescimento.","evidencias":["F1"]},
+  "alocacao_capital":{"titulo":"Crescimento antes da recompra","texto":"A pausa anunciada nas recompras reforça a necessidade de acompanhar a liquidez durante os investimentos. O retorno ao acionista depende da execução e do capital efetivamente empregado, não apenas da intenção de evitar emissão.","evidencias":["F2"]},
+  "contratese":{"titulo":"Crescimento sem caixa distribuível","texto":"Mesmo com novos recursos, custos e investimentos podem absorver o valor gerado pelas minas. A tese enfraquece se o crescimento não remunerar o capital após manutenção, tributos e financiamento.","evidencias":["F1","F2","F3"]},
+  "indicadores_monitoramento":[
+    {"titulo":"Custo e financiamento","texto":"Confrontar produção, AISC e caixa após manutenção com compromissos de expansão. Revisar a neutralidade se o financiamento depender de deterioração financeira persistente.","evidencias":["F1","F2"]},
+    {"titulo":"Evolução técnica e regulatória","texto":"Verificar estudo de recursos de Kabewest e evidência específica das autorizações de Diamba Sud. Não antecipar conclusão de etapas pelo simples término do período previsto.","evidencias":["F1","F3"]}
+  ],
+  "o_que_mudou":"Desde a iniciação de 2026-10-11, entraram o resultado financeiro de 3T26, a indicação de pausa nas recompras e o comunicado de sondagem de dezembro. A leitura passa a distinguir produção dentro da orientação de custos pressionados, e o calendário mais recente de recursos de Kabewest da expectativa anterior. Mantêm-se neutralidade e baixa convicção, sem alterar alvos quantitativos.",
+  "gatilhos_revisao":["Custos e caixa após manutenção confirmam ou refutam capacidade de financiar crescimento.","Estudos, autorizações ou cronogramas alteram a viabilidade dos projetos.","Compromissos exigem financiamento que comprometa o retorno ao acionista."],
+  "lacunas_de_dados":["Modelo de 2026-12-18; mercado até 2026-12-28 e fechamentos posteriores a 2026-12-24 pendentes.","Probabilidades implícitas dos cenários indisponíveis.","Licença final de Diamba Sud não comprovada nas fontes consultadas.","Reservas e custos comparáveis por mina exigem diligência técnica completa.","Ponte prospectiva integral de investimentos e financiamento não reconciliada.","Sem evidência suficiente para atribuir percepção variante ao mercado."],
+  "stance":0,
+  "conviccao":1,
+  "fontes":[
+    {"id":"F1","tipo":"relacoes_com_investidores","instituicao":"Fortuna Mining","titulo":"Resultado trimestral e atualização dos projetos","url":"https://fortunamining.com/news/fortuna-reports-results-for-the-third-quarter-2026/","publicado_em":"2026-11-04","consultado_em":"2026-12-30"},
+    {"id":"F2","tipo":"relacoes_com_investidores","instituicao":"Fortuna Mining","titulo":"Transcrição da teleconferência de resultados","url":"https://fortunamining.com/wp-content/uploads/2026/11/Fortuna_54698.pdf","publicado_em":"2026-11-05","consultado_em":"2026-12-30"},
+    {"id":"F3","tipo":"relacoes_com_investidores","instituicao":"Fortuna Mining","titulo":"Resultados de sondagem e perspectivas para Kabewest","url":"https://fortunamining.com/news/fortuna-intersects-2-1-g-t-gold-over-29-1-meters-in-final-results-from-phase-1-drilling-at-kabewest-bambadji-project-senegal/","publicado_em":"2026-12-10","consultado_em":"2026-12-30"}
+  ]
+}

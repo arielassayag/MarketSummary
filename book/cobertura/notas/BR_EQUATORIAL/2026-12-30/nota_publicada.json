@@ -1,0 +1,320 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "29dcb2205c0488ef811442b10cbc5b2853002d08fafe5b2020b50584dd4abaa3",
+    "factbook": "2e5c2f3755ba90f583ca102ef229f97bb127ee25241c8e0bdfad861896be2fed",
+    "nota_json": "a98b6953b4c9d80d38b222917345ae900b6fff8f2d691df849c1eb9af0f5d386"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_EQUATORIAL",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-24",
+  "published_at": "2026-12-31T01:51:01.425922+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Exigir que dividendos das participadas e caixa das operacionais remunerem aportes e juros. Comparar dívida econômica e investimento, preservando definições contratuais próprias.",
+        "titulo": "Retorno da holding"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": "2027-03-24",
+        "descricao": "Nova divulgação de resultados para testar operação e caixa, indicada no contexto para 2027-03-24.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.BR_EQUATORIAL.proximo_resultado",
+            "nome": "Próxima divulgação de resultado",
+            "valor": "2027-03-24"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Geração operacional com investimento e dívida elevados; alvo R$ 17,40.",
+      "otimista": "Eficiência e recebimentos remuneram financiamento e obras; alvo R$ 21,23.",
+      "pessimista": "Juros, perdas e atrasos de recebimento pressionam valor; alvo R$ 14,15. Cenários não são pisos de mercado."
+    },
+    "comentario_valuation": "Preço R$ 35,22, alvo R$ 17,40, potencial -50,60% e ke 12,87%. Confiança B, dispersão 41,07% e diferença ante consenso -67,34%. A distância exige testar perímetro e recebimentos, sem alterar o modelo ou inferir consenso sobre o preço atual. Probabilidades implícitas ausentes permanecem ausentes.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A hipótese falha se melhorias operacionais coexistirem com investimento e financiamento que absorvam o caixa. Compensações reconhecidas sem recebimento não resolvem esse teste.",
+        "titulo": "Eficiência sem transmissão ao acionista"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.BR_EQUATORIAL.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 35,22"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 17,40"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-50,60%"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 21,23"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 14,15"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,87%"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.wacc",
+        "rotulo": "WACC",
+        "valor": "10,27%"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-49,63%"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-48,41%"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "21,6x"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,6x"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 53,28"
+      },
+      {
+        "fato": "val.BR_EQUATORIAL.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-67,34%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "Grupo Equatorial",
+        "publicado_em": "2026-11-11",
+        "tipo": "Relações com investidores",
+        "titulo": "Release de resultados e reconciliação financeira",
+        "url": "https://filemanager-cdn.mziq.com/published/62b21cba-838c-49a4-aaef-e0fb2350c169/41fe683d-6e07-4574-8667-fd2c7b567cd1"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Renda não faturada ou compensações não chegam ao caixa.",
+      "Obras e juros absorvem a melhora das concessões.",
+      "Perímetro das investidas ou dívida altera valor atribuível."
+    ],
+    "governanca": "Conferir direitos econômicos e restrições de transferência nas participadas. Covenant e equivalência não substituem avaliação de caixa disponível depois da dívida de cada entidade.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar perdas, continuidade, arrecadação, renda não faturada, compensações recebidas, obras, juros e dividendos efetivos das participadas.",
+        "titulo": "Operação, cobrança e capital"
+      }
+    ],
+    "issuer_id": "BR_EQUATORIAL",
+    "lacunas_de_dados": [
+      "Caixa por entidade, restrições e direitos das participadas não integralmente conciliados.",
+      "Probabilidades implícitas indisponíveis; guidance agregado atual não qualificado.",
+      "Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes.",
+      "Não há evidência suficiente de percepção variante do mercado."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Holding de distribuição elétrica, renováveis, saneamento e serviços. Tarifas, perdas, qualidade do atendimento e capital de manutenção condicionam retorno; equivalência de investidas não representa caixa recebido automaticamente.",
+    "nome": "Equatorial",
+    "o_que_mudou": "O 3T26 substitui a leitura anterior do 2T26, trazendo detalhamento de compensações, faturamento e definições de alavancagem. A ponte de caixa por entidade permanece aberta.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_ALUPAR",
+        "nome": "Alupar"
+      },
+      {
+        "issuer_id": "BR_AUREN",
+        "nome": "Auren Energia"
+      },
+      {
+        "issuer_id": "BR_AXIA",
+        "nome": "Axia Energia (ex-Eletrobras)"
+      },
+      {
+        "issuer_id": "BR_CEMIG",
+        "nome": "Cemig"
+      },
+      {
+        "issuer_id": "BR_COMPASS",
+        "nome": "Compass Gás e Energia"
+      },
+      {
+        "issuer_id": "BR_COPASA",
+        "nome": "Copasa"
+      },
+      {
+        "issuer_id": "BR_COPEL",
+        "nome": "Copel"
+      },
+      {
+        "issuer_id": "BR_CPFL",
+        "nome": "CPFL Energia"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A divulgação de 2026-11-11 mostra perdas consolidadas abaixo da referência regulatória. A hipótese exige continuidade do serviço e retorno após investimento, sem extrapolar médias do grupo para cada concessão.",
+        "titulo": "Eficiência tem de remunerar o capital"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O lucro ajustado caiu e a dívida líquida aumentou na comparação anual. A redução do índice contratual de alavancagem não demonstra redução da dívida econômica.",
+        "titulo": "Lucro e dívida pedem conciliação"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A vantagem operacional deve aparecer em perdas, continuidade e arrecadação por distribuidora. Escala não elimina obrigações de qualidade nem investimentos regulatórios.",
+        "titulo": "Execução por concessão"
+      }
+    ],
+    "publicada_em": "2026-12-31T01:51:01.425922+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Conferir cobrança de renda não faturada e recebimento de compensações. Separar efeitos contábeis de recuperação recorrente da operação.",
+        "titulo": "Reconhecido não é recebido"
+      }
+    ],
+    "resumo": "O 3T26 combina avanço do EBITDA ajustado com queda do lucro ajustado e dívida maior. Eficiência das concessões precisa alcançar caixa atribuível após obras e financiamento. Visão neutra, convicção baixa, preservando rating Venda do modelo. Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Juros e obras podem absorver margem; compensações e renda ainda não faturada podem postergar conversão em caixa."
+      }
+    ],
+    "setor": "Utilidades públicas",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Equatorial: eficiência operacional precisa superar juros e ajustes contábeis",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "No 3T26, EBITDA ajustado cresceu, enquanto lucro ajustado caiu. O release distingue reconhecimento de compensações de geração, renda não faturada e equivalência de saneamento; também apresenta alavancagem contratual com ganho de transmissão e sem esse ganho. A comparação precisa preservar essas definições.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Monitorar o recebimento tarifário e a remuneração dos investimentos. Resultados de participadas e compensações precisam chegar ao caixa da holding.",
+        "vetor": "Margem regulada após obras e juros"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

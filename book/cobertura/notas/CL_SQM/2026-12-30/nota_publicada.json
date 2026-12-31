@@ -1,0 +1,330 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "8d0c1969617b0dcbe23124e9f1c9e699af10785f53d33d1c0137daf06b2a1b8a",
+    "factbook": "5cb207f20b59b35268dedbb498187c56d2c27859fc9d856d5f2f6efeddd7638c",
+    "nota_json": "43fa52203a0c875bc9b69d6536e929c91cb607b0338d9aec0947d345c22bbc8d"
+  },
+  "is_synthetic": false,
+  "issuer_id": "CL_SQM",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-26",
+  "published_at": "2026-12-31T01:54:05.508595+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Testar financiamento e retorno dos projetos em condições conservadoras de realização. Capacidade futura não representa produção vendida nem caixa distribuível.",
+        "titulo": "Expansão sob preço incerto"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próximo resultado para testar realização e caixa; divergência entre calendário contextual e estimativa do modelo ainda não conciliada.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.CL_SQM.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-02-19"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Recuperação parcial do ciclo, com capital e obrigações relevantes; alvo US$ 53,93.",
+      "otimista": "Realização e eficiência remuneram expansão e direitos contratuais; alvo US$ 69,61.",
+      "pessimista": "Menor realização e execução pressionam caixa atribuível; alvo US$ 39,06."
+    },
+    "comentario_valuation": "Preço US$ 49,00, alvo US$ 53,93, potencial +10,07% e retorno total esperado +11,01%. Ke 11,01%, rating Neutro e confiança B. A diferença de -25,08% ante o consenso não demonstra o que o mercado precifica. Pares de materiais exigem controle por produto, jurisdição e estágio.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A tese enfraquece se a expansão de oferta e o capital exigido absorverem os ganhos de volume, ou se direitos contratuais reduzirem o valor transmitido à companhia listada.",
+        "titulo": "Demanda crescente não garante margem"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.CL_SQM.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 49,00"
+      },
+      {
+        "fato": "val.CL_SQM.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 53,93"
+      },
+      {
+        "fato": "val.CL_SQM.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+10,07%"
+      },
+      {
+        "fato": "val.CL_SQM.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.CL_SQM.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.CL_SQM.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 69,61"
+      },
+      {
+        "fato": "val.CL_SQM.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "21,90%"
+      },
+      {
+        "fato": "val.CL_SQM.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 39,06"
+      },
+      {
+        "fato": "val.CL_SQM.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "31,39%"
+      },
+      {
+        "fato": "val.CL_SQM.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "11,01%"
+      },
+      {
+        "fato": "val.CL_SQM.wacc",
+        "rotulo": "WACC",
+        "valor": "9,10%"
+      },
+      {
+        "fato": "val.CL_SQM.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.CL_SQM.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+11,01%"
+      },
+      {
+        "fato": "val.CL_SQM.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "+7,92%"
+      },
+      {
+        "fato": "val.CL_SQM.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "9,2x"
+      },
+      {
+        "fato": "val.CL_SQM.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "2,0x"
+      },
+      {
+        "fato": "val.CL_SQM.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 71,99"
+      },
+      {
+        "fato": "val.CL_SQM.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-25,08%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "SQM",
+        "publicado_em": "2026-11-17",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultados trimestrais, segmentos e perspectivas",
+        "url": "https://ir.sqm.com/static-files/7d60c9c8-d723-4b0b-9e9c-4b77c21b2ba8"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F2",
+        "instituicao": "SQM",
+        "publicado_em": "2026-11-17",
+        "tipo": "Relações com investidores",
+        "titulo": "Versão inglesa do comunicado trimestral",
+        "url": "https://ir.sqm.com/system/files-encrypted/nasdaq_kms/assets/2026/11/17/18-57-21/6-K_3Q2026%20Earnings%20release_eng_VF.pdf"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Menor realização deteriora caixa após obrigações.",
+      "Expansão exige capital sem retorno atribuível comprovado.",
+      "Novos contratos alteram direitos e duração econômica."
+    ],
+    "governanca": "Conferir direitos econômicos da parceria, classes de ação e recibos antes de avaliar retorno por instrumento. Identidade corporativa renovada não demonstra alteração autônoma dos direitos dos acionistas.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar preço e vendas por produto, custo comum alocado, royalties, tributos, caixa por parceria, desembolsos e marcos industriais.",
+        "titulo": "Realização, obrigações e capital"
+      }
+    ],
+    "issuer_id": "CL_SQM",
+    "lacunas_de_dados": [
+      "Contrato completo, preferências econômicas e caixa da parceria não integralmente reconciliados.",
+      "Contexto indica resultado em 2027-02-26; fato estimado indica 2027-02-19. Divergência preservada.",
+      "Guidance de volumes agrícolas reduzido; direção agregada do grupo não qualificada.",
+      "Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes.",
+      "Versão inglesa contém rótulo temporal divergente na abertura; versão espanhola identifica o trimestre corretamente."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Produção de lítio, iodo, nutrição vegetal e químicos, com operações e parcerias no Chile e na Austrália. Recursos e capacidade industrial precisam ser avaliados após direitos contratuais e participação econômica.",
+    "nome": "SQM",
+    "o_que_mudou": "O 3T26 substitui o resultado anterior e explicita pressão sequencial no lítio e revisão de volumes agrícolas. A leitura passa a enfatizar essa assimetria entre melhora anual e realização corrente.",
+    "pais": "Chile",
+    "pares": [
+      {
+        "issuer_id": "AR_LAR",
+        "nome": "Lithium Argentina"
+      },
+      {
+        "issuer_id": "BR_BRADESPAR",
+        "nome": "Bradespar"
+      },
+      {
+        "issuer_id": "BR_CBA",
+        "nome": "Companhia Brasileira de Alumínio"
+      },
+      {
+        "issuer_id": "BR_CMIN",
+        "nome": "CSN Mineração"
+      },
+      {
+        "issuer_id": "BR_CSN",
+        "nome": "CSN Siderúrgica Nacional"
+      },
+      {
+        "issuer_id": "BR_ERO",
+        "nome": "Ero Copper"
+      },
+      {
+        "issuer_id": "BR_GERDAU",
+        "nome": "Gerdau"
+      },
+      {
+        "issuer_id": "BR_GOAU",
+        "nome": "Metalúrgica Gerdau"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A divulgação de 2026-11-17 descreve queda sequencial do preço realizado do lítio e risco de redução adicional no trimestre seguinte. Recuperação anual não comprova manutenção da margem recente.",
+        "titulo": "Ciclo e realização permanecem decisivos"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A divisão Novandino opera em parceria com Codelco. A leitura de valor exige conferir preferências econômicas e obrigações, sem multiplicar produção por participação nominal.",
+        "titulo": "Produção não equivale a caixa atribuível"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A vantagem depende de recuperação, especificação do produto e custo após água, obrigações e reinvestimento. Expansão de capacidade precisa mostrar retorno atribuível.",
+        "titulo": "Recurso e conversão industrial"
+      }
+    ],
+    "publicada_em": "2026-12-31T01:54:05.508595+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release explicita alocação aproximada de custos comuns. Exigir conciliação com fluxos, tributos e capital antes de comparar margens entre produtos.",
+        "titulo": "Margens por segmento são aproximações"
+      }
+    ],
+    "resumo": "O 3T26 registra recuperação anual dos resultados, mas o release alerta para menor realização do lítio e reduz a perspectiva de volumes de nutrição vegetal. A tese depende de caixa atribuível após obrigações e expansão. Visão neutra, convicção baixa. Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Queda de preço, atrasos industriais e obrigações contratuais podem absorver o caixa; clima e demanda agrícola afetam nutrição vegetal."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "SQM: recuperação anual convive com pressão sequencial no lítio",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "Receita e lucro cresceram anualmente no 3T26. O documento relata lítio realizado abaixo do trimestre anterior e reduz a expectativa de crescimento dos volumes de nutrição vegetal. A redução refere-se a esse segmento; não se atribui direção agregada ao guidance do grupo.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Testar retorno após royalties, tributos e capital. A demanda favorável pode coexistir com maior oferta e menor preço realizado.",
+        "vetor": "Realização mineral e expansão"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

@@ -1,0 +1,416 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "9fcd00a1ca098bd7e48cfdbb9c284849bc9be2ba037e7ea197f7143aa4a1fc69",
+    "factbook": "352d0437b4e61eae3bec3d237f0762825b3c6d216021adf4fd8d36afbd59df9b",
+    "nota_json": "e6a8e782d4cecb01e3db2e2407b92bcda0b8ee710393825a1986348fa5fcfdba"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_VIVO",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-22",
+  "published_at": "2026-12-31T02:05:45.349464+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A política reafirmada deve ser confrontada com manutenção, expansão e obrigações de uso. A intenção de remunerar o acionista não constitui prova independente da rentabilidade do investimento.",
+        "titulo": "Remuneração após capital integral"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próximo resultado estimado em 2027-02-22; confirmar data com o emissor.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.BR_VIVO.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-02-22"
+          }
+        ],
+        "tipo": "resultado"
+      },
+      {
+        "data": null,
+        "descricao": "Execução da remuneração declarada e das recompras disponíveis; acompanhar comprovação dos desembolsos sem presumir pagamento pelo anúncio.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "tipo": "capital"
+      }
+    ],
+    "cenarios": {
+      "base": "Caso-base R$ 22,58, retorno esperado -28,82%. A leitura neutra de baixa convicção exige normalizar resultado e reconciliar capital econômico antes de atribuir maior força à narrativa operacional.",
+      "otimista": "Qualidade e convergência sustentam preço, retenção e ocupação da fibra, com caixa após todas as obrigações. Cenário calculado R$ 25,86, probabilidade implícita n/d. A classificação otimista é relativa aos cenários internos e não implica valorização frente à referência.",
+      "pessimista": "Competição e reinvestimento absorvem a monetização, enquanto efeitos temporários deixam de sustentar lucro e caixa. Cenário calculado R$ 19,67, com probabilidade implícita n/d."
+    },
+    "comentario_valuation": "Referência R$ 35,26, alvo R$ 22,58, potencial -35,97% e alpha relativo aos pares -17,35%. O P/L à frente é 11,8x, frente a 10,3x da TIM Brasil; diferenças de mix, arrendamentos e obrigações precisam ser preservadas. Ke 12,65%, dispersão entre métodos 32,11% e confiança quantitativa B não encerram a diligência. Consenso público R$ 38,21, com diferença -40,92% frente ao alvo interno. Essa comparação não estabelece expectativa implícita da cotação. Os alvos são mantidos como recebidos, na unidade local da cobertura.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A receita pode crescer enquanto investimento, arrendamentos e atendimento absorvem o benefício. Se ganhos contábeis e eventos temporários sustentarem a maior parte da melhora, a capacidade recorrente de remunerar capital fica menos demonstrada.",
+        "titulo": "Monetização sem caixa econômico suficiente"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.BR_VIVO.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 35,26"
+      },
+      {
+        "fato": "val.BR_VIVO.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 22,58"
+      },
+      {
+        "fato": "val.BR_VIVO.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-35,97%"
+      },
+      {
+        "fato": "val.BR_VIVO.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Venda"
+      },
+      {
+        "fato": "val.BR_VIVO.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_VIVO.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 25,86"
+      },
+      {
+        "fato": "val.BR_VIVO.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_VIVO.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 19,67"
+      },
+      {
+        "fato": "val.BR_VIVO.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_VIVO.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,65%"
+      },
+      {
+        "fato": "val.BR_VIVO.wacc",
+        "rotulo": "WACC",
+        "valor": "11,54%"
+      },
+      {
+        "fato": "val.BR_VIVO.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_VIVO.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-28,82%"
+      },
+      {
+        "fato": "val.BR_VIVO.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-17,35%"
+      },
+      {
+        "fato": "val.BR_VIVO.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "11,8x"
+      },
+      {
+        "fato": "val.BR_VIVO.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,7x"
+      },
+      {
+        "fato": "val.BR_VIVO.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 38,21"
+      },
+      {
+        "fato": "val.BR_VIVO.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-40,92%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "Telefônica Brasil",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Release trimestral de resultados",
+        "url": "https://filemanager-cdn.mziq.com/published/24165f81-24d6-4648-bf9f-66712905d5a2/c47a1c0b-dd90-4d38-8948-c5734658e3b3"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F2",
+        "instituicao": "Telefônica Brasil",
+        "publicado_em": "2026-11-10",
+        "tipo": "Relações com investidores",
+        "titulo": "Comentário corporativo sobre desempenho e monetização",
+        "url": "https://www.telefonica.com.br/noticias/2026/novembro/lucro-vivo-cresce-no-3-trimestre"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F3",
+        "instituicao": "Telefônica Brasil",
+        "publicado_em": "2026-11-11",
+        "tipo": "Relações com investidores",
+        "titulo": "Transcrição da teleconferência de resultados",
+        "url": "https://filemanager-cdn.mziq.com/published/24165f81-24d6-4648-bf9f-66712905d5a2/bc73a26d-4b38-44fd-8f0f-f31f4e584066"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F4",
+        "instituicao": "Telefônica Brasil",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Estrutura societária",
+        "url": "https://ri.telefonica.com.br/a-empresa/estrutura-societaria/"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Monetização e retenção deixam de sustentar retorno após capital incremental.",
+      "Caixa normalizado diverge persistentemente da melhora do lucro.",
+      "Obrigações regulatórias, arrendamentos ou transações alteram a capacidade de remuneração."
+    ],
+    "governanca": "A estrutura societária de dezembro confirma o controle do grupo Telefónica e ações em tesouraria. Distribuição, recompra e negócios relacionados devem ser avaliados pela contribuição econômica e pelo tratamento dos minoritários. Valores declarados, autorização para recomprar e pagamentos efetivos são etapas distintas.",
+    "guidance": "mantido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Acompanhar retenção, monetização e utilização da fibra no mesmo perímetro. Revisar convicção se a convergência exigir subsídios sem retorno ou perder qualidade de serviço.",
+        "titulo": "Base, receita e ocupação"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Confrontar geração livre normalizada com manutenção, expansão, licenças, arrendamentos e distribuição. Distinguir saldo financeiro, recebíveis do fundo de crédito e recursos efetivamente disponíveis.",
+        "titulo": "Caixa e obrigações"
+      }
+    ],
+    "issuer_id": "BR_VIVO",
+    "lacunas_de_dados": [
+      "Modelo de 2026-12-18; mercado até 2026-12-28 e fechamentos posteriores a 2026-12-24 pendentes.",
+      "Probabilidades implícitas dos cenários indisponíveis.",
+      "Retorno incremental dos serviços digitais e comparação independente por serviço não concluídos.",
+      "Ponte integral de caixa após obrigações e capital econômico não reconciliada.",
+      "Sem comprovação de todos os pagamentos anunciados ou execução integral das recompras.",
+      "Sem suporte suficiente para percepção variante do mercado."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "A Telefônica Brasil presta serviços móveis, fibra e soluções digitais para consumidores e empresas sob a marca Vivo. A convergência busca ampliar relacionamento, retenção e receita por cliente. A escala comercial precisa produzir caixa depois de rede, atendimento, arrendamentos e obrigações regulatórias; crescimento do ecossistema não comprova retorno incremental de cada serviço.",
+    "nome": "Telefônica Brasil (Vivo)",
+    "o_que_mudou": "Desde a iniciação de 2026-10-11, a pesquisa incorpora o resultado de 3T26 e a teleconferência de novembro. A análise agora identifica realocação de receitas convergentes, venda de ativos, menor depreciação e efeitos de calendário no caixa. Distingue caixa sem arrendamentos de dívida com obrigações de uso e preserva o alcance da política de remuneração reafirmada. Mantêm-se neutralidade e baixa convicção.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_TIM",
+        "nome": "TIM Brasil"
+      },
+      {
+        "issuer_id": "MX_AMX",
+        "nome": "América Móvil"
+      },
+      {
+        "issuer_id": "MX_MEGACABLE",
+        "nome": "Megacable"
+      },
+      {
+        "issuer_id": "MX_TELEVISA",
+        "nome": "Grupo Televisa"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A comunicação de novembro relata avanço do pós-pago, da fibra e do Vivo Total. A hipótese é que relacionamento e qualidade sustentem retenção sem subsídio comercial excessivo. A validação exige ocupação das redes e contribuição econômica depois do capital necessário.",
+        "titulo": "Convergência deve traduzir expansão em retorno"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A teleconferência de 2026-11-11 identifica ganhos com venda de cobre e imóveis e explica a redução da depreciação de tecnologias legadas. O resultado precisa ser normalizado antes de inferir capacidade permanente de remunerar capital.",
+        "titulo": "Lucro incorpora fatores além da operação recorrente"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release distingue caixa líquido sem arrendamentos de dívida líquida quando eles são incluídos. A métrica divulgada de dívida exclui o passivo da TFF do FISTEL. O financiamento deve ser examinado com essas definições, sem transformar a medida líquida em caixa irrestrito disponível.",
+        "titulo": "Capital econômico inclui obrigações de uso"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A companhia apresenta expansão de pós-pago, conexão de domicílios e serviços associados. A condição de vantagem sustentável é preservar qualidade e retenção enquanto melhora a utilização da rede; presença comercial não substitui comparação econômica independente.",
+        "titulo": "Rede e relacionamento com clientes"
+      }
+    ],
+    "publicada_em": "2026-12-31T02:05:45.349464+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A gestão informou realocação de receita entre móvel e fibra dentro do Vivo Total, sem mudança na receita total. A análise dos segmentos deve preservar esse efeito e distinguir crescimento econômico de mudança de alocação.",
+        "titulo": "Comparabilidade por serviço"
+      }
+    ],
+    "resumo": "O crescimento de pós-pago, fibra e serviços amplia a capacidade de monetização. A análise de valor exige separar operação recorrente de venda de ativos, depreciação e efeitos de calendário no caixa. Visão neutra, baixa convicção; o modelo classifica Venda, com alvo R$ 22,58 e retorno esperado -28,82%. Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Competição e aquisição de clientes podem exigir capital e subsídios sem contribuição incremental suficiente."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Extrapolar ganhos de alienação, menor depreciação ou liberação de depósitos pode superestimar lucro recorrente e caixa distribuível."
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Obrigações regulatórias, licenças e arrendamentos podem consumir caixa não capturado por uma leitura restrita de dívida ou capex."
+      }
+    ],
+    "setor": "Comunicações",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Vivo: monetização avança, mas recorrência e capital total exigem disciplina",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O 3T26 mostrou crescimento anual de receita, EBITDA e lucro líquido. A comunicação corporativa destaca pós-pago, fibra e serviços. A geração livre recebeu influência de reversões de depósitos judiciais e menores pagamentos tributários, com compensação parcial de capital de giro. A incorporação da FiBrasil trouxe dívida assumida, de modo que nem toda variação é orgânica. A gestão reafirmou a orientação de remuneração ao acionista em novembro; essa manutenção se refere à política de capital, sem atribuir nova orientação operacional quantitativa.",
+    "vetores": [
+      {
+        "direcao": "positivo",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Acompanhar qualidade, preço e cancelamentos de móvel e fibra. A oferta convergente pode reduzir fricção comercial, desde que a receita incremental remunere aquisição e atendimento.",
+        "vetor": "Retenção e monetização da base"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Ganhos com alienação de ativos não devem ser extrapolados como margem recorrente. O fim da depreciação acelerada melhora lucro contábil sem representar entrada equivalente de caixa.",
+        "vetor": "Recorrência do resultado"
+      },
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O capex divulgado exclui arrendamentos e licenças. Sua redução anual, acompanhada de maiores adições de arrendamentos, não comprova menor investimento econômico total.",
+        "vetor": "Investimento e compromissos contratuais"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

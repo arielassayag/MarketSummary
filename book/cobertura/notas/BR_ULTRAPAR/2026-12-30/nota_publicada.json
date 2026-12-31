@@ -1,0 +1,304 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "7e1a2c297afebaf7a3cd40dd7553618e7639d08ec09dd67396b58bc5c8c6a2dd",
+    "factbook": "83440393609d87a2ba644ad543b3204949ab14f5ec49162dfcf02501875aa676",
+    "nota_json": "dec4499de67167815a77c96f624be0b9308e845902cba490bf7dad680b0d3201"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_ULTRAPAR",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-03",
+  "published_at": "2026-12-31T01:57:20.550272+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Testar investimento após exclusividade, manutenção, dívida e minoritários. Expansões precisam justificar capital empregado antes de elevar a convicção.",
+        "titulo": "Retorno por negócio"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próxima divulgação para conferir caixa após giro, estimada em 2027-03-03.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.BR_ULTRAPAR.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-03-03"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Normalização parcial com investimento e giro relevantes; alvo R$ 45,73.",
+      "otimista": "Operação sustenta caixa após manutenção e compromissos; alvo R$ 60,01.",
+      "pessimista": "Giro e margens absorvem geração; cenário R$ 33,54, sem garantia de piso."
+    },
+    "comentario_valuation": "Preço em reais R$ 32,13, potencial +42,33%, rating Neutro e confiança B. Ke 13,42%, dispersão 42,41% e alpha relativo -4,58%. A diferença ante consenso +15,80% não comprova percepção de mercado. Comparar distribuição e produtores requer ajustar reinvestimento e perímetro.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A tese enfraquece se benefícios temporários de suprimento e créditos explicarem a margem enquanto giro e infraestrutura exigirem financiamento persistente.",
+        "titulo": "Rentabilidade sem recorrência de caixa"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.BR_ULTRAPAR.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 32,13"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 45,73"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+42,33%"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 60,01"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 33,54"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,42%"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.wacc",
+        "rotulo": "WACC",
+        "valor": "10,57%"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+45,46%"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-4,58%"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "9,5x"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,8x"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 39,49"
+      },
+      {
+        "fato": "val.BR_ULTRAPAR.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "+15,80%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "Ultrapar",
+        "publicado_em": "2026-11-11",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultados por negócio, ajustes e fluxo de caixa",
+        "url": "https://filemanager-cdn.mziq.com/published/4282e939-a6dc-401d-a873-e3c28b7e48df/6c73156d-2087-4a8e-86f7-ae828ccb8894"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Margem normalizada não remunera o capital.",
+      "Recebíveis e subvenções não se realizam no caixa.",
+      "Projetos e minoritários restringem recursos atribuíveis."
+    ],
+    "governanca": "Conciliar minoritários e recursos transferíveis à holding. Os quadros por segmento incluem transações entre negócios e não devem ser somados como se fossem o consolidado.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Monitorar margem recorrente, giro, realização de subvenções, fornecedores, exclusividade, utilização logística e recursos recebidos pela holding.",
+        "titulo": "Caixa após obrigações"
+      }
+    ],
+    "issuer_id": "BR_ULTRAPAR",
+    "lacunas_de_dados": [
+      "Caixa atribuível por entidade e realização integral de créditos pendentes.",
+      "Retorno das novas capacidades não demonstrado nesta consulta.",
+      "Probabilidades implícitas ausentes; guidance atual não qualificado.",
+      "Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Distribuição de combustíveis e GLP, armazenagem e logística por Ipiranga, Ultragaz, Ultracargo e Hidrovias. Cada negócio exige controlar capital, ciclo de demanda e direitos dos minoritários.",
+    "nome": "Ultrapar",
+    "o_que_mudou": "O 3T26 substitui a leitura anterior do 2T26 e confirma entrada operacional das capacidades antes previstas. A ponte de giro e a distinção entre lucro e caixa ganham centralidade; entrada em operação não comprova retorno realizado.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_COSAN",
+        "nome": "Cosan"
+      },
+      {
+        "issuer_id": "BR_PRIO",
+        "nome": "PRIO"
+      },
+      {
+        "issuer_id": "BR_RECV",
+        "nome": "PetroRecôncavo"
+      },
+      {
+        "issuer_id": "BR_VIBRA",
+        "nome": "Vibra Energia"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "No resultado de 2026-11-11, o EBITDA recorrente aumenta anualmente e recua frente ao trimestre anterior. O teste é preservar caixa depois de suprimento, giro e compromissos comerciais.",
+        "titulo": "Margem deve persistir após normalização"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O lucro inclui créditos fiscais extraordinários. A leitura deve separar reconhecimento, realização e geração recorrente antes de avaliar retorno ao acionista.",
+        "titulo": "Lucro não mede disponibilidade"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Rede e terminais podem sustentar abastecimento, mas sua vantagem exige retenção rentável e utilização econômica. Capacidade operacional não demonstra retorno por si.",
+        "titulo": "Confiabilidade precisa remunerar infraestrutura"
+      }
+    ],
+    "publicada_em": "2026-12-31T01:57:20.550272+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Conferir créditos fiscais, giro e fornecedores contra pagamentos efetivos. A visão de caixa sem efeitos específicos serve de ponte analítica, sem substituir disponibilidade realizada.",
+        "titulo": "Ajustes não apagam compromissos"
+      }
+    ],
+    "resumo": "O 3T26 traz melhora anual do EBITDA recorrente, com redução sequencial e caixa operacional afetado por giro. A tese depende da geração após obrigações comerciais. Visão neutra, convicção baixa. Alvo R$ 45,73 no modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Giro, margem normalizada e obrigações dos negócios podem limitar caixa atribuível mesmo com lucro elevado."
+      }
+    ],
+    "setor": "Energia",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Ultrapar: lucro e caixa exigem separar créditos fiscais, giro e recorrência",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O release explica caixa operacional reduzido pela liquidação de fornecedores convênio e constituição de subvenções a receber. Apresenta também visão excluindo esses efeitos, que não substitui o fluxo efetivo. A comunicação informa entrada das capacidades de Suape e Itaqui; retorno econômico realizado permanece a testar.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O caixa deve ser testado após estoques, recebíveis, fornecedores e pagamentos de exclusividade. Ajustar despesas contábeis não elimina seus compromissos econômicos.",
+        "vetor": "Margem da distribuição e capital de giro"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

@@ -1,0 +1,57 @@
+{
+  "mind":"codex",
+  "issuer_id":"BR_VIVO",
+  "data":"2026-12-30",
+  "tipo":"atualizacao",
+  "titulo":"Vivo: monetização avança, mas recorrência e capital total exigem disciplina",
+  "resumo":"O crescimento de pós-pago, fibra e serviços amplia a capacidade de monetização. A análise de valor exige separar operação recorrente de venda de ativos, depreciação e efeitos de calendário no caixa. Visão neutra, baixa convicção; o modelo classifica {{fact:val.BR_VIVO.rating_codigo}}, com alvo {{fact:val.BR_VIVO.preco_alvo}} e retorno esperado {{fact:val.BR_VIVO.etr}}. Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+  "negocio":"A Telefônica Brasil presta serviços móveis, fibra e soluções digitais para consumidores e empresas sob a marca Vivo. A convergência busca ampliar relacionamento, retenção e receita por cliente. A escala comercial precisa produzir caixa depois de rede, atendimento, arrendamentos e obrigações regulatórias; crescimento do ecossistema não comprova retorno incremental de cada serviço.",
+  "pilares_tese":[
+    {"titulo":"Convergência deve traduzir expansão em retorno","texto":"A comunicação de novembro relata avanço do pós-pago, da fibra e do Vivo Total. A hipótese é que relacionamento e qualidade sustentem retenção sem subsídio comercial excessivo. A validação exige ocupação das redes e contribuição econômica depois do capital necessário.","evidencias":["F2"]},
+    {"titulo":"Lucro incorpora fatores além da operação recorrente","texto":"A teleconferência de 2026-11-11 identifica ganhos com venda de cobre e imóveis e explica a redução da depreciação de tecnologias legadas. O resultado precisa ser normalizado antes de inferir capacidade permanente de remunerar capital.","evidencias":["F3"]},
+    {"titulo":"Capital econômico inclui obrigações de uso","texto":"O release distingue caixa líquido sem arrendamentos de dívida líquida quando eles são incluídos. A métrica divulgada de dívida exclui o passivo da TFF do FISTEL. O financiamento deve ser examinado com essas definições, sem transformar a medida líquida em caixa irrestrito disponível.","evidencias":["F1"]}
+  ],
+  "vetores":[
+    {"vetor":"Retenção e monetização da base","direcao":"positivo","sensibilidade":"alta","texto":"Acompanhar qualidade, preço e cancelamentos de móvel e fibra. A oferta convergente pode reduzir fricção comercial, desde que a receita incremental remunere aquisição e atendimento.","evidencias":["F2"]},
+    {"vetor":"Recorrência do resultado","direcao":"incerto","sensibilidade":"alta","texto":"Ganhos com alienação de ativos não devem ser extrapolados como margem recorrente. O fim da depreciação acelerada melhora lucro contábil sem representar entrada equivalente de caixa.","evidencias":["F3"]},
+    {"vetor":"Investimento e compromissos contratuais","direcao":"incerto","sensibilidade":"alta","texto":"O capex divulgado exclui arrendamentos e licenças. Sua redução anual, acompanhada de maiores adições de arrendamentos, não comprova menor investimento econômico total.","evidencias":["F1"]}
+  ],
+  "catalisadores":[
+    {"descricao":"Próximo resultado estimado em {{fact:evento.BR_VIVO.proximo_resultado}}; confirmar data com o emissor.","data":null,"tipo":"resultado","direcao":"incerto","evidencias":["evento.BR_VIVO.proximo_resultado"]},
+    {"descricao":"Execução da remuneração declarada e das recompras disponíveis; acompanhar comprovação dos desembolsos sem presumir pagamento pelo anúncio.","data":null,"tipo":"capital","direcao":"incerto","evidencias":["F3"]}
+  ],
+  "riscos":[
+    {"texto":"Competição e aquisição de clientes podem exigir capital e subsídios sem contribuição incremental suficiente.","probabilidade":"media","impacto":"alto","evidencias":["F2"]},
+    {"texto":"Extrapolar ganhos de alienação, menor depreciação ou liberação de depósitos pode superestimar lucro recorrente e caixa distribuível.","probabilidade":"media","impacto":"alto","evidencias":["F1","F3"]},
+    {"texto":"Obrigações regulatórias, licenças e arrendamentos podem consumir caixa não capturado por uma leitura restrita de dívida ou capex.","probabilidade":"media","impacto":"alto","evidencias":["F1"]}
+  ],
+  "cenarios":{
+    "otimista":"Qualidade e convergência sustentam preço, retenção e ocupação da fibra, com caixa após todas as obrigações. Cenário calculado {{fact:val.BR_VIVO.alvo_otimista}}, probabilidade implícita {{fact:val.BR_VIVO.prob_otimista}}. A classificação otimista é relativa aos cenários internos e não implica valorização frente à referência.",
+    "base":"Caso-base {{fact:val.BR_VIVO.preco_alvo}}, retorno esperado {{fact:val.BR_VIVO.etr}}. A leitura neutra de baixa convicção exige normalizar resultado e reconciliar capital econômico antes de atribuir maior força à narrativa operacional.",
+    "pessimista":"Competição e reinvestimento absorvem a monetização, enquanto efeitos temporários deixam de sustentar lucro e caixa. Cenário calculado {{fact:val.BR_VIVO.alvo_pessimista}}, com probabilidade implícita {{fact:val.BR_VIVO.prob_pessimista}}."
+  },
+  "comentario_valuation":"Referência {{fact:val.BR_VIVO.preco}}, alvo {{fact:val.BR_VIVO.preco_alvo}}, potencial {{fact:val.BR_VIVO.upside}} e alpha relativo aos pares {{fact:val.BR_VIVO.alpha_rel}}. O P/L à frente é {{fact:val.BR_VIVO.pl_fwd}}, frente a {{fact:val.BR_TIM.pl_fwd}} da TIM Brasil; diferenças de mix, arrendamentos e obrigações precisam ser preservadas. Ke {{fact:val.BR_VIVO.ke}}, dispersão entre métodos {{fact:val.BR_VIVO.cv_metodos}} e confiança quantitativa {{fact:val.BR_VIVO.confianca_codigo}} não encerram a diligência. Consenso público {{fact:val.BR_VIVO.consenso_alvo}}, com diferença {{fact:val.BR_VIVO.diff_consenso}} frente ao alvo interno. Essa comparação não estabelece expectativa implícita da cotação. Os alvos são mantidos como recebidos, na unidade local da cobertura.",
+  "ultimo_resultado":"O 3T26 mostrou crescimento anual de receita, EBITDA e lucro líquido. A comunicação corporativa destaca pós-pago, fibra e serviços. A geração livre recebeu influência de reversões de depósitos judiciais e menores pagamentos tributários, com compensação parcial de capital de giro. A incorporação da FiBrasil trouxe dívida assumida, de modo que nem toda variação é orgânica. A gestão reafirmou a orientação de remuneração ao acionista em novembro; essa manutenção se refere à política de capital, sem atribuir nova orientação operacional quantitativa.",
+  "guidance":"mantido",
+  "tom_gestao":"positivo",
+  "governanca":"A estrutura societária de dezembro confirma o controle do grupo Telefónica e ações em tesouraria. Distribuição, recompra e negócios relacionados devem ser avaliados pela contribuição econômica e pelo tratamento dos minoritários. Valores declarados, autorização para recomprar e pagamentos efetivos são etapas distintas.",
+  "posicao_competitiva":{"titulo":"Rede e relacionamento com clientes","texto":"A companhia apresenta expansão de pós-pago, conexão de domicílios e serviços associados. A condição de vantagem sustentável é preservar qualidade e retenção enquanto melhora a utilização da rede; presença comercial não substitui comparação econômica independente.","evidencias":["F2"]},
+  "qualidade_resultados":{"titulo":"Comparabilidade por serviço","texto":"A gestão informou realocação de receita entre móvel e fibra dentro do Vivo Total, sem mudança na receita total. A análise dos segmentos deve preservar esse efeito e distinguir crescimento econômico de mudança de alocação.","evidencias":["F3"]},
+  "alocacao_capital":{"titulo":"Remuneração após capital integral","texto":"A política reafirmada deve ser confrontada com manutenção, expansão e obrigações de uso. A intenção de remunerar o acionista não constitui prova independente da rentabilidade do investimento.","evidencias":["F3"]},
+  "contratese":{"titulo":"Monetização sem caixa econômico suficiente","texto":"A receita pode crescer enquanto investimento, arrendamentos e atendimento absorvem o benefício. Se ganhos contábeis e eventos temporários sustentarem a maior parte da melhora, a capacidade recorrente de remunerar capital fica menos demonstrada.","evidencias":["F1","F2","F3"]},
+  "indicadores_monitoramento":[
+    {"titulo":"Base, receita e ocupação","texto":"Acompanhar retenção, monetização e utilização da fibra no mesmo perímetro. Revisar convicção se a convergência exigir subsídios sem retorno ou perder qualidade de serviço.","evidencias":["F2","F3"]},
+    {"titulo":"Caixa e obrigações","texto":"Confrontar geração livre normalizada com manutenção, expansão, licenças, arrendamentos e distribuição. Distinguir saldo financeiro, recebíveis do fundo de crédito e recursos efetivamente disponíveis.","evidencias":["F1"]}
+  ],
+  "o_que_mudou":"Desde a iniciação de 2026-10-11, a pesquisa incorpora o resultado de 3T26 e a teleconferência de novembro. A análise agora identifica realocação de receitas convergentes, venda de ativos, menor depreciação e efeitos de calendário no caixa. Distingue caixa sem arrendamentos de dívida com obrigações de uso e preserva o alcance da política de remuneração reafirmada. Mantêm-se neutralidade e baixa convicção.",
+  "gatilhos_revisao":["Monetização e retenção deixam de sustentar retorno após capital incremental.","Caixa normalizado diverge persistentemente da melhora do lucro.","Obrigações regulatórias, arrendamentos ou transações alteram a capacidade de remuneração."],
+  "lacunas_de_dados":["Modelo de 2026-12-18; mercado até 2026-12-28 e fechamentos posteriores a 2026-12-24 pendentes.","Probabilidades implícitas dos cenários indisponíveis.","Retorno incremental dos serviços digitais e comparação independente por serviço não concluídos.","Ponte integral de caixa após obrigações e capital econômico não reconciliada.","Sem comprovação de todos os pagamentos anunciados ou execução integral das recompras.","Sem suporte suficiente para percepção variante do mercado."],
+  "stance":0,
+  "conviccao":1,
+  "fontes":[
+    {"id":"F1","tipo":"relacoes_com_investidores","instituicao":"Telefônica Brasil","titulo":"Release trimestral de resultados","url":"https://filemanager-cdn.mziq.com/published/24165f81-24d6-4648-bf9f-66712905d5a2/c47a1c0b-dd90-4d38-8948-c5734658e3b3","publicado_em":null,"consultado_em":"2026-12-30"},
+    {"id":"F2","tipo":"relacoes_com_investidores","instituicao":"Telefônica Brasil","titulo":"Comentário corporativo sobre desempenho e monetização","url":"https://www.telefonica.com.br/noticias/2026/novembro/lucro-vivo-cresce-no-3-trimestre","publicado_em":"2026-11-10","consultado_em":"2026-12-30"},
+    {"id":"F3","tipo":"relacoes_com_investidores","instituicao":"Telefônica Brasil","titulo":"Transcrição da teleconferência de resultados","url":"https://filemanager-cdn.mziq.com/published/24165f81-24d6-4648-bf9f-66712905d5a2/bc73a26d-4b38-44fd-8f0f-f31f4e584066","publicado_em":"2026-11-11","consultado_em":"2026-12-30"},
+    {"id":"F4","tipo":"relacoes_com_investidores","instituicao":"Telefônica Brasil","titulo":"Estrutura societária","url":"https://ri.telefonica.com.br/a-empresa/estrutura-societaria/","publicado_em":null,"consultado_em":"2026-12-30"}
+  ]
+}

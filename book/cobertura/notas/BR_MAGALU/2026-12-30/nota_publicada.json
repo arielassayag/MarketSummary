@@ -1,0 +1,344 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "4280a2d054a400252ad10e21fb06247bb854337f69bfcdab1268036b7f8a8ab2",
+    "factbook": "b6b3f67e9dec508565e216117e9359ac4751c33f36507cd0c78e211acd61fcc6",
+    "nota_json": "1b910209c0c03edfb1a8c4a28fdf03c914a5ae5f38ef784569c2905b09db969a"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_MAGALU",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-11",
+  "published_at": "2026-12-31T01:41:00.121880+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A parceria não exige investimentos relevantes segundo o comunicado, mas seu resultado incremental não é mensurável antecipadamente. Monitorar estoques e capital empregado por canal.",
+        "titulo": "Crescimento sem retorno presumido"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próximo balanço para testar vendas de fim de ano, contribuição digital e caixa; data estimada no modelo em 2027-03-11.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.BR_MAGALU.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-03-11"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Recuperação parcial, com financiamento e concorrência limitando retorno; alvo R$ 6,25.",
+      "otimista": "Canais físicos e parceiros convertem crescimento em caixa após juros e investimentos; alvo R$ 17,23.",
+      "pessimista": "Pressão de demanda e crédito deteriora valor residual; cenário calculado em R$ 0,00. Valor de cenário não é previsão de insolvência."
+    },
+    "comentario_valuation": "Referência R$ 8,80, potencial -28,94%, retorno total esperado -25,17% e ke 15,61%. Rating Neutro preservado. A diferença de -44,06% ante o consenso público requer conciliar financiamento e caixa, sem inferir o que está precificado. Pares quantitativos abrangem negócios distintos; não são comparáveis operacionais diretos.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O aumento de audiência pode não compensar comissões, juros e perdas de crédito. Sem melhora do caixa após financiamento, volume adicional não confirma retorno econômico.",
+        "titulo": "Crescimento pode ser caro"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.BR_MAGALU.preco",
+        "rotulo": "Preço de referência",
+        "valor": "R$ 8,80"
+      },
+      {
+        "fato": "val.BR_MAGALU.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "R$ 6,25"
+      },
+      {
+        "fato": "val.BR_MAGALU.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "-28,94%"
+      },
+      {
+        "fato": "val.BR_MAGALU.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.BR_MAGALU.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_MAGALU.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "R$ 17,23"
+      },
+      {
+        "fato": "val.BR_MAGALU.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "14,51%"
+      },
+      {
+        "fato": "val.BR_MAGALU.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "R$ 0,00"
+      },
+      {
+        "fato": "val.BR_MAGALU.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.BR_MAGALU.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "15,61%"
+      },
+      {
+        "fato": "val.BR_MAGALU.wacc",
+        "rotulo": "WACC",
+        "valor": "10,21%"
+      },
+      {
+        "fato": "val.BR_MAGALU.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,29%"
+      },
+      {
+        "fato": "val.BR_MAGALU.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "-25,17%"
+      },
+      {
+        "fato": "val.BR_MAGALU.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-41,77%"
+      },
+      {
+        "fato": "val.BR_MAGALU.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "13,2x"
+      },
+      {
+        "fato": "val.BR_MAGALU.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "0,6x"
+      },
+      {
+        "fato": "val.BR_MAGALU.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "R$ 11,18"
+      },
+      {
+        "fato": "val.BR_MAGALU.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-44,06%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "Magazine Luiza",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Release de desempenho trimestral",
+        "url": "https://ri.magazineluiza.com.br/Download/Release-de-Resultado?=gNnNtRxMqMRXnX%2Fgy4M1sA%3D%3D&linguagem=pt"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F2",
+        "instituicao": "Magazine Luiza",
+        "publicado_em": "2026-10-19",
+        "tipo": "Relações com investidores",
+        "titulo": "Esclarecimento sobre parceria e expectativas comerciais",
+        "url": "https://ri.magazineluiza.com.br/Download/MGLU---Resposta-ao-Oficio-233_2026_CVM-2?=4xs6Kb2DRfKlJW+sDZx2Yw%3D%3D"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F3",
+        "instituicao": "InvestNews",
+        "publicado_em": "2026-12-02",
+        "tipo": "Imprensa",
+        "titulo": "Mudança estatutária e proteção por participação acionária",
+        "url": "https://investnews.com.br/negocios/magazine-luiza-opa-poison-pill-estatuto/"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Crescimento digital não melhora contribuição e caixa.",
+      "Antecipações ou crédito sustentam liquidez sem reduzir financiamento.",
+      "Ata ou estatuto alteram direitos econômicos e de controle."
+    ],
+    "governanca": "O comunicado de 2026-10-19 nega guidance quantitativo para a estratégia de parcerias. A imprensa de 2026-12-02 noticia retirada da proteção estatutária por participação; isso não comprova entrada de sócio nem transferência de controle. Ata e estatuto atualizados ainda exigem leitura integral.",
+    "guidance": "sem guidance formal",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar contribuição digital, estoques, recebíveis, antecipações, provisões de crédito, arrendamentos e investimento. Não somar recursos de financeiras à liquidez irrestrita do varejo.",
+        "titulo": "Margem por canal e caixa após financiamento"
+      }
+    ],
+    "issuer_id": "BR_MAGALU",
+    "lacunas_de_dados": [
+      "Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes.",
+      "Ponte integral entre cartões, financeiras, fornecedores e caixa irrestrito pendente.",
+      "Ata e estatuto posteriores à assembleia de dezembro não conciliados nesta consulta.",
+      "Probabilidade implícita pessimista indisponível; percepção de mercado não demonstrada."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Varejo físico e digital, marketplace, logística e serviços financeiros. Estoque próprio, comissões e crédito apresentam exigências diferentes de capital e reconhecimento de receita.",
+    "nome": "Magazine Luiza",
+    "o_que_mudou": "Desde a iniciação de 2026-10-11, o 3T26 trouxe resultado ajustado positivo e a parceria com a Shopee foi formalizada e esclarecida. A notícia de mudança estatutária amplia a diligência de governança, sem comprovar transação societária.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_AFYA",
+        "nome": "Afya"
+      },
+      {
+        "issuer_id": "BR_ALPARGATAS",
+        "nome": "Alpargatas"
+      },
+      {
+        "issuer_id": "BR_AZZAS",
+        "nome": "Azzas 2154"
+      },
+      {
+        "issuer_id": "BR_COGNA",
+        "nome": "Cogna"
+      },
+      {
+        "issuer_id": "BR_CURY",
+        "nome": "Cury"
+      },
+      {
+        "issuer_id": "BR_CYRELA",
+        "nome": "Cyrela"
+      },
+      {
+        "issuer_id": "BR_DIRECIONAL",
+        "nome": "Direcional"
+      },
+      {
+        "issuer_id": "BR_GRENDENE",
+        "nome": "Grendene"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release do 3T26 aponta crescimento das lojas e queda do comércio eletrônico. A recuperação consolidada exige contribuição após frete, comissão e financiamento, não apenas volume vendido.",
+        "titulo": "Lojas e canais têm trajetórias diferentes"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "No esclarecimento de 2026-10-19, a companhia descreve a parceria com a Shopee como não exclusiva e sem compromissos mínimos de volume; as expectativas comerciais são qualitativas. Não se presume ganho econômico contratado.",
+        "titulo": "Parcerias não constituem guidance"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A presença física oferece apoio ao atendimento, mas a queda digital mostra que capilaridade não assegura crescimento em todos os canais. Testar rentabilidade e retenção nas plataformas parceiras.",
+        "titulo": "Alcance com economia por canal"
+      }
+    ],
+    "publicada_em": "2026-12-31T01:41:00.121880+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Resultado ajustado positivo coexistiu com prejuízo contábil. Conciliar ajustes, cartões, fornecedores e crédito antes de avaliar geração de caixa atribuível ao acionista.",
+        "titulo": "Lucro ajustado e disponibilidade"
+      }
+    ],
+    "resumo": "O resultado do 3T26 combina crescimento físico com retração digital e lucro ajustado positivo, mas prejuízo contábil. Parcerias ampliam alcance sem comprovar retorno incremental. Visão neutra e convicção baixa. Alvo R$ 6,25, com confiança C. Modelo de 2026-12-18 e mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "alta",
+        "texto": "Juros, arrendamentos, crédito e competição podem absorver a melhora operacional e exigir financiamento adicional."
+      }
+    ],
+    "setor": "Consumo discricionário",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Magalu: recuperação física e novos canais ainda precisam remunerar o capital",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "No 3T26, o release distingue crescimento físico de queda digital, estabilidade da margem EBITDA ajustada e redução do lucro ajustado. O resultado contábil permaneceu negativo. A conciliação de ajustes e a diferença entre lucro ajustado e contábil impedem tratar EBITDA como caixa disponível.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Audiência adicional pode aumentar utilização logística; comissões e atendimento podem absorver o benefício. Testar caixa depois do custo completo.",
+        "vetor": "Contribuição dos canais parceiros"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

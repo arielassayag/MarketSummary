@@ -1,0 +1,362 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "a9a66536892bc817a7d94aea18e3af85d3f1cbf9b459a5dc15b7aa794c7c7bc5",
+    "factbook": "029a64d57c57ad72c1cac74d4ad12ae6f9c3e37d27802e26fd39fd433228d0b4",
+    "nota_json": "4cc919510bec7456e40210f5b21ac443304c92614d0af1f0ff57e415174886d9"
+  },
+  "is_synthetic": false,
+  "issuer_id": "MX_GAP",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-02-22",
+  "published_at": "2026-12-31T01:55:45.471400+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "O comunicado de 2026-12-18 anuncia linha HSBC para giro e fins corporativos. Contratação não comprova saque; confrontar prazo e rolagem com obrigações e caixa após obras.",
+        "titulo": "Crédito não é caixa gerado"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próximo resultado, estimado em 2027-02-22, para conferir tráfego, combinação e caixa por ação.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.MX_GAP.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-02-22"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Caixa condicionado a tráfego e obrigações; avaliação própria permanece em revisão.",
+      "otimista": "Integração e demanda sustentam retorno após todo o investimento; alvo quantitativo indisponível.",
+      "pessimista": "Tráfego e financiamento deterioram retorno por ação; não se atribui preço ou probabilidade ausentes."
+    },
+    "comentario_valuation": "Referência em pesos mexicanos de MXN 435,27, P/L à frente 19,3x e ke 12,16%. Alvo Em revisão e rating Em revisão. O consenso MXN 465,06 não substitui o modelo indisponível. Pares industriais não são comparáveis aeroportuários diretos; não se conclui desconto por múltiplos sem ajuste de perímetro.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "A hipótese enfraquece se ganhos adquiridos não remunerarem o capital ou se demanda e dívida consumirem a margem operacional.",
+        "titulo": "Integração sem criação de valor por ação"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.MX_GAP.preco",
+        "rotulo": "Preço de referência",
+        "valor": "MXN 435,27"
+      },
+      {
+        "fato": "val.MX_GAP.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "B"
+      },
+      {
+        "fato": "val.MX_GAP.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "12,16%"
+      },
+      {
+        "fato": "val.MX_GAP.wacc",
+        "rotulo": "WACC",
+        "valor": "10,87%"
+      },
+      {
+        "fato": "val.MX_GAP.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "5,28%"
+      },
+      {
+        "fato": "val.MX_GAP.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.MX_GAP.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "19,3x"
+      },
+      {
+        "fato": "val.MX_GAP.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "4,7x"
+      },
+      {
+        "fato": "val.MX_GAP.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "MXN 465,06"
+      },
+      {
+        "fato": "val.MX_GAP.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "Em revisão"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "Grupo Aeroportuario del Pacífico",
+        "publicado_em": "2026-10-19",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultado trimestral e combinação de negócios",
+        "url": "https://www.aeropuertosgap.com.mx/files/PR_3Q26_ENG_19Oct26_VF_DEF.pdf"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F2",
+        "instituicao": "Grupo Aeroportuario del Pacífico",
+        "publicado_em": "2026-12-04",
+        "tipo": "Relações com investidores",
+        "titulo": "Tráfego preliminar de novembro",
+        "url": "https://www.aeropuertosgap.com.mx/files/PR_TRAFFIC_NOV_2026_ENG.pdf"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F3",
+        "instituicao": "Grupo Aeroportuario del Pacífico",
+        "publicado_em": "2026-12-18",
+        "tipo": "Relações com investidores",
+        "titulo": "Contratação de linha bancária",
+        "url": "https://www.aeropuertosgap.com.mx/files/18_12_2026_PR_FINANCING_ENG.pdf"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Tráfego fraco não sustenta retorno após obras.",
+      "Alocação final altera capital e valor por ação.",
+      "Rolagem ou juros restringem distribuição."
+    ],
+    "governanca": "Conferir base acionária e alocação final da combinação antes de atribuir crescimento consolidado ao acionista. Receita de construção e medidas sem esse efeito precisam conservar definições próprias.",
+    "guidance": "não avaliado",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          },
+          {
+            "fonte": "F3"
+          }
+        ],
+        "texto": "Monitorar tráfego por aeroporto, receitas sem construção, CBX, base acionária, capital pago, juros e utilização efetiva das linhas.",
+        "titulo": "Tráfego e caixa comparável"
+      }
+    ],
+    "issuer_id": "MX_GAP",
+    "lacunas_de_dados": [
+      "Alvo, rating, cenários, probabilidades, retorno esperado e alpha em revisão.",
+      "Alocação final da combinação não comprovada.",
+      "Saque da linha e retorno integral por ação não conciliados.",
+      "Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Operadora aeroportuária no México e na Jamaica, com receitas aeronáuticas, comerciais e CBX. Obrigações de concessão e investimento condicionam o caixa distribuível.",
+    "nome": "Grupo Aeroportuario del Pacífico",
+    "o_que_mudou": "Desde 2026-10-20, o tráfego preliminar de novembro e a linha anunciada em dezembro acrescentam evidência operacional e financeira. A avaliação própria permanece em revisão; não se recupera alvo histórico.",
+    "pais": "México",
+    "pares": [
+      {
+        "issuer_id": "BR_EMBRAER",
+        "nome": "Embraer"
+      },
+      {
+        "issuer_id": "BR_GPS",
+        "nome": "GPS Participações"
+      },
+      {
+        "issuer_id": "BR_LOCALIZA",
+        "nome": "Localiza"
+      },
+      {
+        "issuer_id": "BR_MILLS",
+        "nome": "Mills"
+      },
+      {
+        "issuer_id": "BR_RANDON",
+        "nome": "Randoncorp"
+      },
+      {
+        "issuer_id": "BR_RUMO",
+        "nome": "Rumo"
+      },
+      {
+        "issuer_id": "BR_TUPY",
+        "nome": "Tupy"
+      },
+      {
+        "issuer_id": "CL_EISA",
+        "nome": "Echeverría Izquierdo"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O release de 2026-10-19 separa a contribuição do CBX e mantém preliminar a alocação da combinação. O retorno deve ser medido por ação depois do capital investido.",
+        "titulo": "Integração e crescimento orgânico são distintos"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "O comunicado de 2026-12-04 indica tráfego mexicano menor e recuperação de Montego Bay sobre base afetada por furacão. A leitura consolidada não demonstra recuperação homogênea.",
+        "titulo": "Tráfego pede cautela com a margem"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A localização e o CBX podem favorecer monetização, mas tráfego e obrigações de concessão determinam a economia após capital. Não presumir poder de preço ilimitado.",
+        "titulo": "Conectividade precisa gerar retorno"
+      }
+    ],
+    "publicada_em": "2026-12-31T01:55:45.471400+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Separar receita de construção, CBX e crescimento comparável. Na Jamaica, a base excepcional do tráfego exige cuidado ao interpretar recuperação.",
+        "titulo": "Perímetro e bases de comparação"
+      }
+    ],
+    "resumo": "O 3T26 cresce com o CBX, enquanto o tráfego preliminar de novembro mantém pressão no México. Crédito contratado oferece financiamento, sem comprovar saque nem retorno econômico. Alvo e cenários continuam em revisão. Visão neutra e convicção baixa. Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Demanda fraca e obras podem ampliar necessidade de dívida, enquanto a combinação preliminar limita a comparabilidade do capital."
+      }
+    ],
+    "setor": "Industriais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "GAP: integração do CBX não resolve fraqueza de tráfego e revisão de valor",
+    "tom_gestao": "neutro",
+    "ultimo_resultado": "O 3T26 apresenta crescimento de receita e EBITDA com contribuição do CBX e efeitos próprios das receitas de construção. A combinação inclui internalização de assistência técnica; os valores de ativos e passivos permaneciam preliminares no release. Não foi comprovada sua conclusão posterior nesta consulta.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Receita por passageiro precisa remunerar concessão, obras e financiamento. Não inferir melhora de demanda a partir do resultado adquirido.",
+        "vetor": "Monetização após investimento obrigatório"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

@@ -1,0 +1,331 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "cfb5d3b07306cc343b66c1c542e09d564dbfccbc163b52ae54ad888917e34d48",
+    "factbook": "e92efbd170346fb9f61eeeec71381b18f03722dda3ef24af07596b4a194a3018",
+    "nota_json": "bca543807c4f21bb4d771d05de3108321335526b1bde6c4e07af3b8fbb4b11de"
+  },
+  "is_synthetic": false,
+  "issuer_id": "MX_VISTA",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": "2027-03-03",
+  "published_at": "2026-12-31T01:52:28.705826+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Exigir produtividade e caixa atribuível que remunerem aquisição e investimento. Recompras devem ser confrontadas com vencimentos e necessidade de desenvolvimento.",
+        "titulo": "Aquisição e novas safras"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Próxima divulgação, estimada no modelo em 2027-03-03, para testar produtividade, caixa e dívida.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fato": "evento.MX_VISTA.proximo_resultado",
+            "nome": "Próxima divulgação de resultado (data estimada)",
+            "valor": "2027-03-03"
+          }
+        ],
+        "tipo": "resultado"
+      }
+    ],
+    "cenarios": {
+      "base": "Crescimento com reinvestimento relevante; alvo US$ 74,51.",
+      "otimista": "Poços e logística sustentam retorno após reposição; alvo US$ 96,79.",
+      "pessimista": "Realização e produtividade frustram caixa após desenvolvimento; cenário US$ 52,36, sem caráter de piso de mercado."
+    },
+    "comentario_valuation": "Referência US$ 51,31, potencial +45,22%, ke 17,72% e dispersão 28,06%. Rating Neutro com confiança C. O consenso em US$ 90,57 não demonstra expectativa de mercado. Probabilidades implícitas ausentes não são estimadas nesta nota.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A tese enfraquece se reposição e infraestrutura absorverem o ganho de escala ou se o financiamento impedir retorno suficiente ao capital próprio.",
+        "titulo": "Volume sem caixa por ação"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.MX_VISTA.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 51,31"
+      },
+      {
+        "fato": "val.MX_VISTA.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "US$ 74,51"
+      },
+      {
+        "fato": "val.MX_VISTA.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "+45,22%"
+      },
+      {
+        "fato": "val.MX_VISTA.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Neutro"
+      },
+      {
+        "fato": "val.MX_VISTA.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.MX_VISTA.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "US$ 96,79"
+      },
+      {
+        "fato": "val.MX_VISTA.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.MX_VISTA.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "US$ 52,36"
+      },
+      {
+        "fato": "val.MX_VISTA.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "n/d"
+      },
+      {
+        "fato": "val.MX_VISTA.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "17,72%"
+      },
+      {
+        "fato": "val.MX_VISTA.wacc",
+        "rotulo": "WACC",
+        "valor": "13,57%"
+      },
+      {
+        "fato": "val.MX_VISTA.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.MX_VISTA.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "+45,22%"
+      },
+      {
+        "fato": "val.MX_VISTA.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "-3,12%"
+      },
+      {
+        "fato": "val.MX_VISTA.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "4,7x"
+      },
+      {
+        "fato": "val.MX_VISTA.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "1,5x"
+      },
+      {
+        "fato": "val.MX_VISTA.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 90,57"
+      },
+      {
+        "fato": "val.MX_VISTA.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "-17,73%"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "Vista Energy",
+        "publicado_em": null,
+        "tipo": "Relações com investidores",
+        "titulo": "Apresentação de resultados e definições financeiras",
+        "url": "https://www.vistaenergy.com/docs/vista-earnings-webcast-q32026-1gw9pv8.pdf"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F2",
+        "instituicao": "Vista Energy",
+        "publicado_em": "2026-05-07",
+        "tipo": "Relações com investidores",
+        "titulo": "Fechamento de aquisição de ativos da Equinor",
+        "url": "https://www.vistaenergy.com/docs/vista-closingoftheacquisitionof-equinor-sassetsin-vaca-muerta-1kd0neh.pdf"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Reposição de declínio não gera retorno após todo o capital.",
+      "Minoritários ou dívida restringem caixa atribuível.",
+      "Realização líquida não sustenta o plano de investimento."
+    ],
+    "governanca": "Conferir minoritários, áreas não operadas e direitos do ADS na transmissão do caixa. O comunicado de 2026-05-07 confirma o fechamento da aquisição de ativos da Equinor, sem por si demonstrar retorno realizado sobre o capital pago.",
+    "guidance": "mantido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Acompanhar produtividade, declínio, preço após frete e proteção, capital pago, minoritários, recompra e dívida em bases históricas comparáveis.",
+        "titulo": "Safras e recursos atribuíveis"
+      }
+    ],
+    "issuer_id": "MX_VISTA",
+    "lacunas_de_dados": [
+      "Produtividade por safra e retorno integral por poço não reconciliados.",
+      "Ponte completa entre caixa consolidado e atribuível permanece aberta.",
+      "Probabilidades implícitas ausentes; percepção variante não demonstrada.",
+      "Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Produtora concentrada em Vaca Muerta, com áreas operadas e participações não operadas. Produtividade de poços e acesso ao escoamento condicionam o retorno após desenvolvimento.",
+    "nome": "Vista Energy",
+    "o_que_mudou": "A apresentação posterior ao release complementa a nota de 2026-10-28 e declara aderência ao guidance vigente. Isso permite classificar a orientação no documento consultado; não demonstra elevação posterior nem elimina as lacunas de retorno por poço.",
+    "pais": "Argentina",
+    "pares": [
+      {
+        "issuer_id": "BR_COSAN",
+        "nome": "Cosan"
+      },
+      {
+        "issuer_id": "BR_PRIO",
+        "nome": "PRIO"
+      },
+      {
+        "issuer_id": "BR_RECV",
+        "nome": "PetroRecôncavo"
+      },
+      {
+        "issuer_id": "BR_ULTRAPAR",
+        "nome": "Ultrapar"
+      },
+      {
+        "issuer_id": "BR_VIBRA",
+        "nome": "Vibra Energia"
+      },
+      {
+        "issuer_id": "CL_COPEC",
+        "nome": "Empresas Copec"
+      },
+      {
+        "issuer_id": "CO_GEOPARK",
+        "nome": "GeoPark"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A apresentação atribui expansão a novos poços e consolidação dos ativos adquiridos. A hipótese favorável exige separar crescimento orgânico e aquisição e testar caixa após reposição do declínio.",
+        "titulo": "Produtividade após reposição"
+      },
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Os indicadores ajustam minoritários de Bandurria Sur e distinguem alavancagem histórica e pro forma. Não se transfere integralmente produção consolidada ao acionista da holding.",
+        "titulo": "Participação econômica é a base relevante"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Diluição de transporte pode favorecer a operação; o teste decisivo é retorno após desenvolvimento e reposição. Escala adquirida não equivale a melhoria orgânica de produtividade.",
+        "titulo": "Escala precisa sobreviver ao custo completo"
+      }
+    ],
+    "publicada_em": "2026-12-31T01:52:28.705826+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Conciliar resultado consolidado, medidas ajustadas e recursos dos minoritários antes de inferir disponibilidade para distribuição. Não confundir caixa livre antes de financiamento com caixa final.",
+        "titulo": "Fluxo e participação atribuível"
+      }
+    ],
+    "resumo": "A apresentação do 3T26 mostra produção e EBITDA ajustado maiores sequencialmente, com caixa livre positivo. O retorno depende de reinvestimento e participação econômica, não apenas de escala. Visão neutra, convicção baixa. Alvo US$ 74,51 no modelo de 2026-12-18; mercado até 2026-12-28 e fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Declínio, petróleo e desenvolvimento podem exigir capital adicional; alavancagem pro forma pode reduzir a percepção da exigência financeira histórica."
+      }
+    ],
+    "setor": "Energia",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Vista: crescimento precisa preservar caixa após declínio e minoritários",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "A apresentação do 3T26 registra produção e EBITDA ajustado maiores, lucro líquido menor sequencialmente e fluxo livre positivo. O caixa livre apresentado antecede o fluxo de financiamento; o capital reconhecido difere do desembolso. A gestão afirma aderência ao guidance de 2026 na apresentação, sem que isso represente revisão para o exercício seguinte.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "O preço líquido após frete e proteção deve cobrir perfuração, completação e infraestrutura. Custo de extração não mede o custo econômico completo.",
+        "vetor": "Realização líquida e reinvestimento"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

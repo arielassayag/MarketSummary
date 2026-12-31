@@ -1,0 +1,336 @@
+{
+  "autoria": "mente",
+  "cobertura": {
+    "as_of": "2026-12-18",
+    "manifest_sha256": "a18aefd2531528abc0cfc3d323e891669d2a0d0dfb5ef5bc750de48ae81eab72",
+    "modelo_as_of": "2026-12-18"
+  },
+  "conviccao": 1,
+  "data": "2026-12-30",
+  "hashes": {
+    "contexto": "41d7e16b4e2fc0f2cb16c7a7e510309d5f4157ac02ab21c104392e33aa6aeab4",
+    "factbook": "076930fa1a7e0f571c8c12e2bda30abba96df5e2cbe1644a82545c63317dc249",
+    "nota_json": "c1c0ebd920a3c5e8ab0c52f66748ecd1f06088457dbadd98e308cd0335317190"
+  },
+  "is_synthetic": false,
+  "issuer_id": "BR_AURA",
+  "mind": "codex",
+  "modelo_ia": null,
+  "problems": [],
+  "proximo_resultado": null,
+  "published_at": "2026-12-31T01:42:32.069446+00:00",
+  "rendered": {
+    "alocacao_capital": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "Exigir retorno incremental de Era Dorada e das ampliações, com financiamento e obrigações da frota conciliados. Caixa recorrente anterior à expansão não é automaticamente distribuível.",
+        "titulo": "Expansão concorre com distribuição"
+      }
+    ],
+    "autoria": "mente",
+    "autoria_pt": "Narrativa da gestão (IA)",
+    "aviso": "Nota de pesquisa do CDP — Cabra da Peste: leitura qualitativa da gestão sobre modelos quantitativos internos, a partir de dados públicos. Não constitui relatório de análise (Resolução CVM nº 20/2021), oferta ou recomendação de investimento. Todos os números foram calculados por código; a narrativa apenas os cita.",
+    "catalisadores": [
+      {
+        "data": null,
+        "descricao": "Transição da frota anunciada para 2027, sujeita às condições de fechamento informadas no resultado; não presumir conclusão nem economia realizada.",
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "tipo": "m_a"
+      }
+    ],
+    "cenarios": {
+      "base": "Crescimento com exigência elevada de capital e avaliação ainda em revisão.",
+      "otimista": "Melhora operacional sustenta caixa após reposição e expansão; alvo quantitativo indisponível nesta data.",
+      "pessimista": "Custos, proteção e atrasos reduzem caixa atribuível; cenário quantitativo indisponível, sem valor substituto."
+    },
+    "comentario_valuation": "Preço de referência US$ 66,73, P/L à frente 9,2x e ke 13,95%. Rating Em revisão. Alvos, retorno esperado, probabilidades e alpha relativo indisponíveis. O consenso público em US$ 91,94 não supre essas lacunas. Pares de materiais possuem exposições minerais e estágios diferentes.",
+    "contratese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A hipótese favorável enfraquece se expansão e manutenção absorverem o ganho operacional ou se a frota transferir obrigações sem a economia esperada.",
+        "titulo": "Produção maior pode não elevar valor por ação"
+      }
+    ],
+    "conviccao": 1,
+    "dados_ate": "2026-12-28",
+    "dados_simulados": false,
+    "data": "2026-12-30",
+    "ficha": [
+      {
+        "fato": "val.BR_AURA.preco",
+        "rotulo": "Preço de referência",
+        "valor": "US$ 66,73"
+      },
+      {
+        "fato": "val.BR_AURA.preco_alvo",
+        "rotulo": "Preço-alvo de 12 meses",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.upside",
+        "rotulo": "Potencial até o alvo",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.rating_codigo",
+        "rotulo": "Rating da cobertura",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.confianca_codigo",
+        "rotulo": "Confiança do modelo",
+        "valor": "C"
+      },
+      {
+        "fato": "val.BR_AURA.alvo_otimista",
+        "rotulo": "Cenário otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.prob_otimista",
+        "rotulo": "Probabilidade implícita do otimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.alvo_pessimista",
+        "rotulo": "Cenário pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.prob_pessimista",
+        "rotulo": "Probabilidade implícita do pessimista",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.ke",
+        "rotulo": "Custo de capital próprio (ke)",
+        "valor": "13,95%"
+      },
+      {
+        "fato": "val.BR_AURA.wacc",
+        "rotulo": "WACC",
+        "valor": "13,00%"
+      },
+      {
+        "fato": "val.BR_AURA.g",
+        "rotulo": "Crescimento na perpetuidade",
+        "valor": "4,40%"
+      },
+      {
+        "fato": "val.BR_AURA.etr",
+        "rotulo": "Retorno total esperado",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.alpha_rel",
+        "rotulo": "Alpha relativo aos pares",
+        "valor": "Em revisão"
+      },
+      {
+        "fato": "val.BR_AURA.pl_fwd",
+        "rotulo": "P/L à frente",
+        "valor": "9,2x"
+      },
+      {
+        "fato": "val.BR_AURA.pb",
+        "rotulo": "Preço sobre valor patrimonial",
+        "valor": "10,6x"
+      },
+      {
+        "fato": "val.BR_AURA.consenso_alvo",
+        "rotulo": "Alvo médio do consenso público",
+        "valor": "US$ 91,94"
+      },
+      {
+        "fato": "val.BR_AURA.diff_consenso",
+        "rotulo": "Alvo da casa contra o consenso",
+        "valor": "Em revisão"
+      }
+    ],
+    "fontes": [
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F1",
+        "instituicao": "Aura Minerals",
+        "publicado_em": "2026-11-05",
+        "tipo": "Relações com investidores",
+        "titulo": "Resultado financeiro e operacional trimestral",
+        "url": "https://filemanager-cdn.mziq.com/published/7e088be0-b725-4cba-ab5e-4969a4ac92af/33dd315a-84a9-4f9c-a11c-9dba7b37795c"
+      },
+      {
+        "consultado_em": "2026-12-30",
+        "id": "F2",
+        "instituicao": "SEC — Aura Minerals",
+        "publicado_em": null,
+        "tipo": "Regulador",
+        "titulo": "Comunicado de produção preliminar das minas",
+        "url": "https://www.sec.gov/Archives/edgar/data/1468642/000117184326006547/exh_991.htm"
+      }
+    ],
+    "gatilhos_revisao": [
+      "Melhora física não persiste no caixa após reposição.",
+      "Frota ou projetos excedem a capacidade de financiamento.",
+      "Modelo conclui a revisão de valor com base e unidade conciliadas."
+    ],
+    "governanca": "Conferir direitos entre ação e recibo, condições de aquisição da frota, arrendamentos e pagamentos contingentes antes de atribuir economias aos acionistas. Aprovação e desembolso permanecem estados distintos.",
+    "guidance": "mantido",
+    "indicadores_monitoramento": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          },
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "Acompanhar teor, recuperação, vendas, custo completo, proteção liquidada, desenvolvimento de mina e caixa após expansão. Reabrir a avaliação apenas com modelo concluído.",
+        "titulo": "Produtividade e caixa após investimentos"
+      }
+    ],
+    "issuer_id": "BR_AURA",
+    "lacunas_de_dados": [
+      "Alvos, rating, retorno esperado, alpha e probabilidades estão em revisão.",
+      "Fechamento e economia realizada da frota não comprovados nesta consulta.",
+      "Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes.",
+      "Abertura do release menciona junho enquanto título e tabelas tratam setembro; divergência documental preservada.",
+      "Revisões posteriores, reservas e caixa por entidade não foram integralmente conciliados."
+    ],
+    "modelo_de_cobertura": "2026-12-18",
+    "negocio": "Mineração de ouro e cobre nas Américas. A produtividade depende de teor, recuperação e sequenciamento; a comparação em ouro equivalente também depende dos preços utilizados na conversão.",
+    "nome": "Aura Minerals",
+    "o_que_mudou": "Desde 2026-10-11, o resultado financeiro do 3T26 complementa a produção preliminar e permite distinguir lucro, proteção e caixa. A revisão de valuation permanece aberta; não se reaproveita alvo histórico.",
+    "pais": "Brasil",
+    "pares": [
+      {
+        "issuer_id": "BR_BRADESPAR",
+        "nome": "Bradespar"
+      },
+      {
+        "issuer_id": "BR_CBA",
+        "nome": "Companhia Brasileira de Alumínio"
+      },
+      {
+        "issuer_id": "BR_CMIN",
+        "nome": "CSN Mineração"
+      },
+      {
+        "issuer_id": "BR_CSN",
+        "nome": "CSN Siderúrgica Nacional"
+      },
+      {
+        "issuer_id": "BR_ERO",
+        "nome": "Ero Copper"
+      },
+      {
+        "issuer_id": "BR_GERDAU",
+        "nome": "Gerdau"
+      },
+      {
+        "issuer_id": "BR_GOAU",
+        "nome": "Metalúrgica Gerdau"
+      },
+      {
+        "issuer_id": "BR_VALE",
+        "nome": "Vale"
+      }
+    ],
+    "pilares_tese": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "A divulgação de 2026-11-05 relata melhora em Borborema e Serra Grande. A tese depende de sustentação da produtividade depois de desenvolvimento de mina, manutenção e capital de expansão.",
+        "titulo": "Produtividade deve remunerar reinvestimento"
+      },
+      {
+        "evidencias": [
+          {
+            "fato": "val.BR_AURA.preco_alvo",
+            "nome": "Preço-alvo de 12 meses",
+            "valor": "Em revisão"
+          }
+        ],
+        "texto": "O preço-alvo está Em revisão. Múltiplos ou consenso não substituem a avaliação indisponível nem autorizam reconstruir o alvo anterior.",
+        "titulo": "Valor ainda não concluído"
+      }
+    ],
+    "posicao_competitiva": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F2"
+          }
+        ],
+        "texto": "A produção preliminar identifica trajetórias distintas entre minas. A comparação competitiva precisa controlar teor, método, estágio e metal, em vez de equiparar volume equivalente a eficiência.",
+        "titulo": "Execução técnica por operação"
+      }
+    ],
+    "publicada_em": "2026-12-31T01:42:32.069446+00:00",
+    "qualidade_resultados": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "texto": "O lucro inclui marcação não realizada de proteção. Examinar separadamente liquidações e fluxo após investimentos para avaliar recorrência.",
+        "titulo": "Derivativos e caixa"
+      }
+    ],
+    "resumo": "O 3T26 traz avanço operacional e financeiro, mas a avaliação da cobertura permanece em revisão. Visão neutra, convicção baixa, com foco em caixa após proteção de preços e expansão. Modelo de 2026-12-18 e mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+    "riscos": [
+      {
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "impacto": "alto",
+        "probabilidade": "média",
+        "texto": "Teores, gargalos e custo de expansão podem consumir caixa; a proteção de preços pode limitar realização mesmo com metal valorizado."
+      }
+    ],
+    "setor": "Materiais",
+    "stance": 0,
+    "stance_pt": "neutra",
+    "tipo": "atualizacao",
+    "tipo_pt": "Atualização",
+    "titulo": "Aura: avanço operacional não encerra a revisão do valuation",
+    "tom_gestao": "positivo",
+    "ultimo_resultado": "O release do 3T26 registra produção e EBITDA ajustado maiores sequencialmente, lucro contábil menor por redução de ganhos não realizados com derivativos e melhora do caixa recorrente. A administração declarou aderência à orientação anual de produção. Essa classificação refere-se ao anúncio de 2026-11-05, sem reafirmação posterior presumida.",
+    "vetores": [
+      {
+        "direcao": "incerto",
+        "evidencias": [
+          {
+            "fonte": "F1"
+          }
+        ],
+        "sensibilidade": "alta",
+        "texto": "Separar ganhos de teor e recuperação dos efeitos de preço e perímetro. Testar a continuidade do caixa após proteção liquidada e expansão.",
+        "vetor": "Custos por mina e realização do metal"
+      }
+    ]
+  },
+  "schema": "cdp.nota.publicada/v1",
+  "stance": 0
+}

@@ -1,0 +1,58 @@
+{
+  "mind":"codex",
+  "issuer_id":"BR_MOTIVA",
+  "data":"2026-12-30",
+  "tipo":"atualizacao",
+  "titulo":"Motiva: intervenção aumenta a exigência de execução e disciplina financeira",
+  "resumo":"A venda dos aeroportos simplificou o portfólio, mas a intervenção na ViaMobilidade acrescenta incerteza operacional e regulatória. A companhia informou não identificar vencimento antecipado ou impacto relevante imediato de liquidez decorrente da medida em si; essa avaliação não elimina riscos posteriores. Visão neutra, baixa convicção. Alvo e rating do modelo estão {{fact:val.BR_MOTIVA.rating_codigo}}. Modelo de 2026-12-18; mercado até 2026-12-28; fechamentos posteriores a 2026-12-24 pendentes. Carteira simulada; DADOS SIMULADOS nas posições e resultados.",
+  "negocio":"A Motiva atua em concessões de rodovias e sistemas sobre trilhos. O valor econômico depende de tarifa, demanda, qualidade de serviço e execução das obrigações contratuais. A alienação concluída da plataforma de aeroportos muda o perímetro: o resultado da venda e os recursos recebidos precisam ser separados da operação remanescente.",
+  "pilares_tese":[
+    {"titulo":"Intervenção altera o risco de execução","texto":"O Governo de São Paulo anunciou a intervenção na concessão metropolitana em dezembro, diante de falhas de serviço. O evento aumenta a importância de comprovar regularidade operacional e cumprimento contratual. A recuperação da qualidade de serviço passa a ser condição para reduzir a incerteza qualitativa.","evidencias":["F4"]},
+    {"titulo":"Avaliação financeira da companhia exige acompanhamento","texto":"No esclarecimento de 2026-12-17, a Motiva afirmou que a intervenção não aciona vencimento antecipado ou inadimplemento cruzado e não altera, por si, aportes. Ressalvou possível uso do seguro-garantia se receitas não cobrirem custos da intervenção. A ausência de impacto imediato relatado não encerra a análise dos atos futuros.","evidencias":["F3"]},
+    {"titulo":"Reciclagem de capital deve remunerar obrigações","texto":"A venda dos aeroportos e o resgate de debêntures reduziram a dívida da holding. A tese exige que os contratos remanescentes gerem caixa depois de obras e financiamento. Ganho de alienação e alavancagem menor não comprovam, isoladamente, retorno adequado do capital.","evidencias":["F1","F2"]}
+  ],
+  "vetores":[
+    {"vetor":"Qualidade do serviço e resposta regulatória","direcao":"incerto","sensibilidade":"alta","texto":"Acompanhar o diagnóstico e os atos do interventor, custos de recuperação e exigências contratuais. A intervenção não deve ser equiparada automaticamente à extinção do contrato nem à resolução das falhas.","evidencias":["F3","F4"]},
+    {"vetor":"Caixa das concessões após investimentos","direcao":"incerto","sensibilidade":"alta","texto":"Novos ativos, pórticos e tarifas contribuem para o resultado. O crescimento deve remunerar investimento contratado e dívida; a análise precisa preservar o perímetro comparável.","evidencias":["F1"]},
+    {"vetor":"Custo financeiro e duração contratual","direcao":"incerto","sensibilidade":"alta","texto":"O WACC recebido é {{fact:val.BR_MOTIVA.wacc}}. Avaliar retorno por concessão e distribuição de risco entre controladora e ativos antes de interpretar a capacidade de remuneração.","evidencias":["val.BR_MOTIVA.wacc","F1","F3"]}
+  ],
+  "catalisadores":[
+    {"descricao":"Desdobramentos da intervenção, diagnóstico operacional e eventuais exigências de recuperação do serviço; sem data conclusiva confirmada.","data":null,"tipo":"regulatorio","direcao":"incerto","evidencias":["F3","F4"]},
+    {"descricao":"Divulgação do próximo resultado em {{fact:evento.BR_MOTIVA.proximo_resultado}}, indicada também no calendário de RI; acompanhar eventual alteração.","data":"2027-02-24","tipo":"resultado","direcao":"incerto","evidencias":["evento.BR_MOTIVA.proximo_resultado","F5"]}
+  ],
+  "riscos":[
+    {"texto":"Recuperação do serviço, medidas do interventor ou novas exigências podem elevar custos e capital comprometido.","probabilidade":"media","impacto":"alto","evidencias":["F3","F4"]},
+    {"texto":"Novas concessões e obras podem consumir o benefício financeiro da alienação antes de gerar retorno econômico suficiente.","probabilidade":"media","impacto":"alto","evidencias":["F1","F2"]},
+    {"texto":"Alvo, retorno esperado e cenários internos estão em revisão; métricas anteriores ou consenso não substituem uma avaliação vigente.","probabilidade":"alta","impacto":"alto","evidencias":["val.BR_MOTIVA.preco_alvo","val.BR_MOTIVA.etr","val.BR_MOTIVA.alvo_otimista"]}
+  ],
+  "cenarios":{
+    "otimista":"Regularidade do serviço, disciplina de obras e caixa após dívida permitem reduzir incerteza e remunerar capital. Cenário quantitativo {{fact:val.BR_MOTIVA.alvo_otimista}}; não se importa o alvo da nota anterior.",
+    "base":"A análise permanece condicionada ao retorno por concessão e aos desdobramentos da intervenção. Alvo {{fact:val.BR_MOTIVA.preco_alvo}} e retorno esperado {{fact:val.BR_MOTIVA.etr}}; não há estimativa substituta nesta nota.",
+    "pessimista":"Falhas persistentes e novas obrigações pressionam caixa e financiamento, comprometendo o benefício da simplificação. Cenário quantitativo {{fact:val.BR_MOTIVA.alvo_pessimista}} e probabilidade {{fact:val.BR_MOTIVA.prob_pessimista}}."
+  },
+  "comentario_valuation":"Referência {{fact:val.BR_MOTIVA.preco}}, P/L à frente {{fact:val.BR_MOTIVA.pl_fwd}} e EV/EBITDA {{fact:BR_MOTIVA.ev_ebitda}}. O alvo interno {{fact:val.BR_MOTIVA.preco_alvo}}, o potencial {{fact:val.BR_MOTIVA.upside}} e o alpha relativo {{fact:val.BR_MOTIVA.alpha_rel}} permanecem em revisão. O consenso público em {{fact:val.BR_MOTIVA.consenso_alvo}} não permite preencher essas lacunas nem afirmar o que a cotação embute. Os pares definidos incluem negócios com diferentes contratos, ciclos e necessidades de capital; uma comparação mecânica de múltiplos não resolve o risco específico. A análise deve preservar duração das concessões, obrigações e perímetro após a venda.",
+  "ultimo_resultado":"O 3T26 apresentou avanço anual de receita, EBITDA e lucro ajustados. A comparação operacional considera o perímetro sem aeroportos e exclui construção nas métricas ajustadas. A melhora societária inclui ganho da alienação. A dívida líquida da holding caiu; a dívida líquida consolidada ficou acima da base anual, apesar da menor alavancagem. Os movimentos não devem ser confundidos. Não foi identificada nova orientação formal nos materiais de resultado examinados.",
+  "guidance":"sem_guidance",
+  "tom_gestao":"positivo",
+  "governanca":"A qualidade de serviço e a execução contratual precisam acompanhar a disciplina financeira. O esclarecimento de dezembro limita a vedação de dividendos à concessionária interveniente, ainda em investimento; não autoriza presumir proibição de distribuição em todo o grupo. A avaliação da administração sobre liquidez é datada e deve ser reavaliada conforme os atos da intervenção.",
+  "posicao_competitiva":{"titulo":"Experiência operacional sob teste","texto":"A escala rodoviária e ferroviária cria oportunidades de eficiência. A intervenção mostra que o acesso aos contratos não substitui qualidade de serviço. A vantagem econômica exige execução verificável e retorno após obrigações.","evidencias":["F1","F4"]},
+  "qualidade_resultados":{"titulo":"Operação remanescente e ganho da venda","texto":"Separar lucro societário, ajustes, receitas de construção e caixa recebido. A venda concluída explica parte do resultado e não deve ser tratada como lucro operacional repetível.","evidencias":["F1","F2"]},
+  "alocacao_capital":{"titulo":"Recursos liberados e capital contratado","texto":"O recebimento da transação e a amortização da holding devem ser confrontados com obras e aportes futuros. Valor da firma da alienação inclui componentes distintos dos recursos efetivamente recebidos pelos acionistas do ativo.","evidencias":["F1","F2"]},
+  "contratese":{"titulo":"Simplificação sem retorno sustentável","texto":"Liquidez da venda pode ser absorvida por obras, custos de serviço ou novas concessões sem remuneração suficiente. A tese enfraquece se o caixa recorrente não sustentar o capital comprometido.","evidencias":["F1","F3","F4"]},
+  "indicadores_monitoramento":[
+    {"titulo":"Intervenção e financiamento","texto":"Acompanhar atos do interventor, qualidade de serviço, custos e comunicações de credores. Revisar a neutralidade se surgirem obrigações adicionais ou restrições financeiras não contempladas no esclarecimento.","evidencias":["F3","F4"]},
+    {"titulo":"Retorno por concessão","texto":"Confrontar tráfego comparável, tarifa, investimento e caixa após dívida no mesmo perímetro. Exigir comprovação econômica antes de aumentar convicção.","evidencias":["F1"]}
+  ],
+  "o_que_mudou":"Desde a nota de 2026-10-28, a intervenção de dezembro e os esclarecimentos financeiros tornaram-se centrais para a pesquisa. O modelo recebido agora mantém alvos, rating e cenários em revisão, preservados como indisponíveis. A análise distingue redução da dívida da holding de dívida consolidada e o risco operacional da ausência de vencimento antecipado imediato informada pela companhia. Mantêm-se visão neutra e baixa convicção.",
+  "gatilhos_revisao":["Atos da intervenção alteram custos, obrigações, financiamento ou continuidade contratual.","Caixa das concessões deixa de remunerar investimentos e dívida.","Avaliação quantitativa volta a estar disponível e permite testar retorno e risco."],
+  "lacunas_de_dados":["Alvo, upside, rating, retorno esperado, alpha e cenários internos permanecem em revisão.","Modelo de 2026-12-18; mercado até 2026-12-28 e fechamentos posteriores a 2026-12-24 pendentes.","Impactos finais da intervenção e custos de recuperação não reconciliados.","Esclarecimento da companhia consultado em reprodução pública, não no endereço original da CVM.","Caixa e obrigações por concessão exigem reconciliação integral.","Sem suporte suficiente para atribuir percepção variante ao mercado."],
+  "stance":0,
+  "conviccao":1,
+  "fontes":[
+    {"id":"F1","tipo":"relacoes_com_investidores","instituicao":"Motiva","titulo":"Release de resultados trimestrais","url":"https://filemanager-cdn.mziq.com/published/8516d569-e11b-4864-a777-68eca8245423/3aa9a106-a6f5-48d2-9783-1bc027806bd3","publicado_em":"2026-10-28","consultado_em":"2026-12-30"},
+    {"id":"F2","tipo":"relacoes_com_investidores","instituicao":"Motiva","titulo":"Comentário corporativo sobre resultado e simplificação do portfólio","url":"https://www.motiva.com.br/noticias/motiva-lucro-terceiro-trimestre-2026/","publicado_em":"2026-10-29","consultado_em":"2026-12-30"},
+    {"id":"F3","tipo":"outro","instituicao":"Motiva — documento reproduzido pelo Investidor Dez","titulo":"Esclarecimentos sobre intervenção e efeitos financeiros","url":"https://investidor10.com.br/acoes/link_comunicado/MOTV3/55077/","publicado_em":"2026-12-17","consultado_em":"2026-12-30"},
+    {"id":"F4","tipo":"regulatorio","instituicao":"Governo do Estado de São Paulo — Casa Civil","titulo":"Anúncio de intervenção na concessão metropolitana","url":"https://www.casacivil.sp.gov.br/sec_casa_civil/noticias/intervencao","publicado_em":"2026-12-16","consultado_em":"2026-12-30"},
+    {"id":"F5","tipo":"relacoes_com_investidores","instituicao":"Motiva","titulo":"Central de relações com investidores e calendário","url":"https://ri.motiva.com.br/","publicado_em":null,"consultado_em":"2026-12-30"}
+  ]
+}

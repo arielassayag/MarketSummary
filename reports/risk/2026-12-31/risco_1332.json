@@ -1,0 +1,975 @@
+{
+  "fundo": "CDP — Cabra da Peste",
+  "gerado_em": "2026-12-31T13:32:33.176918-03:00",
+  "data": "2026-12-31",
+  "modo": "último fechamento",
+  "kill_switch": {
+    "ativo": false
+  },
+  "decisao_pendente": {
+    "semana": "2026-12-31",
+    "decidida_em": "2026-12-31T14:47:50.109683+00:00",
+    "execucao": "fechamento de 2026-12-31 (MOC) pela rotina diária",
+    "executavel_no_pregao": true,
+    "vol_ex_ante": 0.03293724563597466,
+    "beta": 0.005115587943705785,
+    "gross": 0.8776935783748897,
+    "net": 0.014724373768718147,
+    "n_long": 46,
+    "n_short": 51,
+    "falhas_hard": [],
+    "falhas_soft": []
+  },
+  "status": "ok",
+  "aviso": "DADOS SIMULADOS de posições, execução e resultados — Dados reais de mercado (Yahoo Finance, B3, FINRA, BCB); carteira simulada com execução hipotética no leilão de fechamento e custos do modelo.",
+  "base": {
+    "registro": "2026-12-24",
+    "registro_hash": "2c8634a193f06ece6ec06682f9de6bc567e6ce8c801f4c3d43812ba3cc6274b8",
+    "semana_vigente": "2026-12-18",
+    "proposta_vigente": "CDP-2026-12-18-cdp-restricoes"
+  },
+  "nav": {
+    "fechamento_usd": 1004469.9262984272,
+    "pico_usd": 1009635.8174443794,
+    "retorno_dia": 0.0006724911728280498,
+    "retorno_acumulado": 0.004469926298427129,
+    "nav_inicial_usd": 1000000.0
+  },
+  "drawdown": {
+    "fechamento": -0.005116588631956742,
+    "estagio": "normal",
+    "escada": {
+      "soft_stop": -0.025,
+      "hard_stop": -0.05,
+      "stop_out": -0.075
+    }
+  },
+  "risco": {
+    "vol_ex_ante": 0.03301983236645515,
+    "vol_alvo": 0.05,
+    "banda_vol": [
+      0.03,
+      0.07
+    ],
+    "dentro_da_banda": true,
+    "beta": 0.0054417250656480995,
+    "beta_limite": 0.05,
+    "net": 0.014724373768718158,
+    "net_limite": 0.01,
+    "gross": 0.8776935783748897,
+    "gross_limites": [
+      0.5,
+      2.5
+    ],
+    "long": 0.446208976071804,
+    "short": -0.4314846023030857,
+    "n_long": 46,
+    "n_short": 51,
+    "var_1d_99": 0.0055294855392044595,
+    "var_limite": 0.01,
+    "es_1d_99": 0.00640184058383998,
+    "es_limite": 0.0125,
+    "vol_realizada_21d": 0.04310811598911311,
+    "vol_realizada_63d": null
+  },
+  "idio": {
+    "data": "2026-12-24",
+    "ex_ante": 0.938519,
+    "realizada_63d": 0.865924,
+    "sem_modelo_63d": 0.882542,
+    "sem_modelo_banda": 0.0996833,
+    "sem_modelo_obs": 53,
+    "meta": 0.9,
+    "piso": 0.85,
+    "kappa_f": 1.45,
+    "janela_pregoes": 63,
+    "registros": 55,
+    "regressores": [
+      "ILF",
+      "EWZ",
+      "EWW",
+      "ECH",
+      "EPU",
+      "COLO",
+      "ARGT",
+      "BZ=F",
+      "HG=F",
+      "GC=F",
+      "DX-Y.NYB"
+    ],
+    "base_vinculante": "base",
+    "medidas_base_evento": {
+      "base": {
+        "complete": true,
+        "factor_vol": 0.006865079614645507,
+        "idio": 0.9567743604132474,
+        "idio_kf": 0.93851872788854,
+        "missing_macro": [],
+        "outside_model": [],
+        "reasons": [],
+        "specific_vol": 0.032298297345113684,
+        "vol": 0.03301983236645515,
+        "vol_kf": 0.03333942894922975
+      },
+      "evento": {
+        "complete": true,
+        "factor_vol": 0.006865079614645507,
+        "idio": 0.9567743604132474,
+        "idio_kf": 0.93851872788854,
+        "missing_macro": [],
+        "outside_model": [],
+        "reasons": [],
+        "specific_vol": 0.032298297345113684,
+        "vol": 0.03301983236645515,
+        "vol_kf": 0.03333942894922975
+      }
+    }
+  },
+  "exposicoes": [
+    {
+      "grupo": "country",
+      "nome": "AR",
+      "net": -0.0005711370500006818,
+      "gross": 0.08866048660115511,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "country",
+      "nome": "BR",
+      "net": 0.005379212850845933,
+      "gross": 0.6008292319387768,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "country",
+      "nome": "CL",
+      "net": 0.004944498545943808,
+      "gross": 0.01842305096240092,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "country",
+      "nome": "LATAM",
+      "net": 0.004948399132633811,
+      "gross": 0.041358135264028185,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "country",
+      "nome": "MX",
+      "net": -0.00155504458186872,
+      "gross": 0.09475817176296099,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "country",
+      "nome": "PA",
+      "net": 0.005106454310740949,
+      "gross": 0.005106454310740949,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "country",
+      "nome": "PE",
+      "net": 0.0011998372800367833,
+      "gross": 0.023830200815213094,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "country",
+      "nome": "UY",
+      "net": -0.0047278467196137375,
+      "gross": 0.0047278467196137375,
+      "limite": 0.02,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Communication Services",
+      "net": 0.016528814108170246,
+      "gross": 0.05377999145471554,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Consumer Discretionary",
+      "net": -0.011880027897100045,
+      "gross": 0.0901565141071146,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Consumer Staples",
+      "net": 0.015911711726124485,
+      "gross": 0.04813635118566262,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Energy",
+      "net": -0.011151776609236868,
+      "gross": 0.07322929422584395,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Financials",
+      "net": -0.005965781862423485,
+      "gross": 0.19697928102825887,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Health Care",
+      "net": -0.0013295778577597202,
+      "gross": 0.03767118273388535,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Industrials",
+      "net": 0.015890953243553108,
+      "gross": 0.12382011847303302,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Information Technology",
+      "net": 0.0004255976064899275,
+      "gross": 0.00954642850638386,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Materials",
+      "net": -0.001713535505570342,
+      "gross": 0.13071839906045477,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Real Estate",
+      "net": 0.010084078217587774,
+      "gross": 0.010084078217587774,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "sector",
+      "nome": "Utilities",
+      "net": -0.012076081401116929,
+      "gross": 0.10357193938194939,
+      "limite": 0.025,
+      "excede": false
+    },
+    {
+      "grupo": "style",
+      "nome": "beta",
+      "net": -0.005969983028558241,
+      "gross": 0.005969983028558241,
+      "limite": 0.1,
+      "excede": false
+    },
+    {
+      "grupo": "style",
+      "nome": "size",
+      "net": -0.05774076517165068,
+      "gross": 0.05774076517165068,
+      "limite": 0.1,
+      "excede": false
+    },
+    {
+      "grupo": "style",
+      "nome": "momentum",
+      "net": -0.003751791179110134,
+      "gross": 0.003751791179110134,
+      "limite": 0.1,
+      "excede": false
+    },
+    {
+      "grupo": "style",
+      "nome": "resvol",
+      "net": 0.058077037168081644,
+      "gross": 0.058077037168081644,
+      "limite": 0.1,
+      "excede": false
+    },
+    {
+      "grupo": "style",
+      "nome": "value",
+      "net": -0.03050909105702153,
+      "gross": 0.03050909105702153,
+      "limite": 0.1,
+      "excede": false
+    },
+    {
+      "grupo": "style",
+      "nome": "liquidity",
+      "net": -0.026467435039063316,
+      "gross": 0.026467435039063316,
+      "limite": 0.1,
+      "excede": false
+    },
+    {
+      "grupo": "style",
+      "nome": "fx_sens",
+      "net": 0.00793374915097142,
+      "gross": 0.00793374915097142,
+      "limite": 0.1,
+      "excede": false
+    }
+  ],
+  "exposicoes_acima_do_limite": [],
+  "liquidez": {
+    "max_dias_para_liquidar": 0.30971624183915314,
+    "pct_gross_liquido_1d": 1.0,
+    "unidade": "fechamentos",
+    "posicoes_acima_do_limite": [],
+    "sem_adtv": [],
+    "fonte_adtv": "capacidade de fechamento gravada na decisão da semana vigente"
+  },
+  "squeeze": {
+    "shorts_high": [],
+    "n_high_no_fechamento": 1,
+    "stops_fechamento": [
+      {
+        "ticker": "EMBJ3.SA",
+        "emissor": "BR_EMBRAER",
+        "preco_medio_entrada": 101.93000030517578,
+        "preco_atual": 115.47000122070312,
+        "perda_desde_entrada": 0.132836268762768,
+        "perda_usd": 1560.2277984224816,
+        "perda_pct_nav": 0.0015532847301582022,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "ASR",
+        "emissor": "MX_ASUR",
+        "preco_medio_entrada": 233.70529354319854,
+        "preco_atual": 252.38999938964844,
+        "perda_desde_entrada": 0.07994986148226113,
+        "perda_usd": 952.919998168945,
+        "perda_pct_nav": 0.0009486794708533994,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "ARCO",
+        "emissor": "LA_ARCOS",
+        "preco_medio_entrada": 7.628486615017148,
+        "preco_atual": 6.590000152587891,
+        "perda_desde_entrada": -0.13613269772079462,
+        "perda_usd": -2031.2795205116274,
+        "perda_pct_nav": -0.0020222402556113322,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BRAV3.SA",
+        "emissor": "BR_BRAVA",
+        "preco_medio_entrada": 16.496508887823445,
+        "preco_atual": 10.75,
+        "perda_desde_entrada": -0.3483469700710501,
+        "perda_usd": -6935.582105838441,
+        "perda_pct_nav": -0.0069047185229295606,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "AGRO",
+        "emissor": "AR_ADECOAGRO",
+        "preco_medio_entrada": 9.948841098164522,
+        "preco_atual": 8.640000343322754,
+        "perda_desde_entrada": -0.13155710719746427,
+        "perda_usd": -1954.0992469787593,
+        "perda_pct_nav": -0.0019454034369946862,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "TIMS3.SA",
+        "emissor": "BR_TIM",
+        "preco_medio_entrada": 19.09000015258789,
+        "preco_atual": 21.829999923706055,
+        "perda_desde_entrada": 0.1435306311795248,
+        "perda_usd": 1603.3614194379707,
+        "perda_pct_nav": 0.0015962264050517858,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "CX",
+        "emissor": "MX_CEMEX",
+        "preco_medio_entrada": 10.720000267028809,
+        "preco_atual": 9.149999618530273,
+        "perda_desde_entrada": -0.14645528072674963,
+        "perda_usd": -2208.990912437439,
+        "perda_pct_nav": -0.0021991608256284913,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "PAX",
+        "emissor": "BR_PATRIA",
+        "preco_medio_entrada": 9.5,
+        "preco_atual": 9.270000457763672,
+        "perda_desde_entrada": -0.024210478130139768,
+        "perda_usd": -317.85936737060547,
+        "perda_pct_nav": -0.00031644488207023704,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "AURE3.SA",
+        "emissor": "BR_AUREN",
+        "preco_medio_entrada": 13.040767858970518,
+        "preco_atual": 11.979999542236328,
+        "perda_desde_entrada": -0.081342473710588,
+        "perda_usd": -1134.2208754855305,
+        "perda_pct_nav": -0.001129173552925819,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "INTR",
+        "emissor": "BR_INTER",
+        "preco_medio_entrada": 4.242775345428653,
+        "preco_atual": 4.070000171661377,
+        "perda_desde_entrada": -0.04072220650415326,
+        "perda_usd": -539.7496428489696,
+        "perda_pct_nav": -0.0005373477380632006,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BRAP4.SA",
+        "emissor": "BR_BRADESPAR",
+        "preco_medio_entrada": 17.780632951807743,
+        "preco_atual": 14.960000038146973,
+        "perda_desde_entrada": -0.15863512403105984,
+        "perda_usd": -2387.3336982944284,
+        "perda_pct_nav": -0.0023767099798517547,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "MGLU3.SA",
+        "emissor": "BR_MAGALU",
+        "preco_medio_entrada": 8.949999809265137,
+        "preco_atual": 8.960000038146973,
+        "perda_desde_entrada": 0.0011173440329554918,
+        "perda_usd": 14.087841966677356,
+        "perda_pct_nav": 1.4025150577272604e-05,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "FLRY3.SA",
+        "emissor": "BR_FLEURY",
+        "preco_medio_entrada": 22.882648037504534,
+        "preco_atual": 21.8700008392334,
+        "perda_desde_entrada": -0.044253934099384495,
+        "perda_usd": -581.4730605060511,
+        "perda_pct_nav": -0.0005788854850526365,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "VLRS",
+        "emissor": "MX_VOLARIS",
+        "preco_medio_entrada": 8.109999656677246,
+        "preco_atual": 8.369999885559082,
+        "perda_desde_entrada": 0.03205921576923476,
+        "perda_usd": 388.7003421783447,
+        "perda_pct_nav": 0.0003869706120627669,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "CSAN3.SA",
+        "emissor": "BR_COSAN",
+        "preco_medio_entrada": 3.2100000381469727,
+        "preco_atual": 3.109999895095825,
+        "perda_desde_entrada": -0.031152692169086116,
+        "perda_usd": -401.0291844290944,
+        "perda_pct_nav": -0.0003992445905343601,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "AUGO",
+        "emissor": "BR_AURA",
+        "preco_medio_entrada": 77.81999969482422,
+        "preco_atual": 66.48999786376953,
+        "perda_desde_entrada": -0.1455924168014131,
+        "perda_usd": -2118.7103424072266,
+        "perda_pct_nav": -0.0021092820072920325,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BBAS3.SA",
+        "emissor": "BR_BB",
+        "preco_medio_entrada": 15.100000381469727,
+        "preco_atual": 14.4399995803833,
+        "perda_desde_entrada": -0.04370866121939698,
+        "perda_usd": -550.7977625345469,
+        "perda_pct_nav": -0.0005483466932298234,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "NU",
+        "emissor": "BR_NU",
+        "preco_medio_entrada": 14.5600004196167,
+        "preco_atual": 13.40999984741211,
+        "perda_desde_entrada": -0.07898355350698982,
+        "perda_usd": -975.2004852294922,
+        "perda_pct_nav": -0.0009708608089673766,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "LAR",
+        "emissor": "AR_LAR",
+        "preco_medio_entrada": 5.000926222211787,
+        "preco_atual": 3.7300000190734863,
+        "perda_desde_entrada": -0.2541381629453836,
+        "perda_usd": -3773.3798971176157,
+        "perda_pct_nav": -0.0037565882246200248,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BMA",
+        "emissor": "AR_MACRO",
+        "preco_medio_entrada": 59.55026915266707,
+        "preco_atual": 59.650001525878906,
+        "perda_desde_entrada": 0.001674759402953363,
+        "perda_usd": 18.450489044189666,
+        "perda_pct_nav": 1.8368383722727842e-05,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BPAC11.SA",
+        "emissor": "BR_BTG",
+        "preco_medio_entrada": 60.27000045776367,
+        "preco_atual": 54.88999938964844,
+        "perda_desde_entrada": -0.08926499132657983,
+        "perda_usd": -1006.9317707874657,
+        "perda_pct_nav": -0.0010024508891949713,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "UGPA3.SA",
+        "emissor": "BR_ULTRAPAR",
+        "preco_medio_entrada": 39.09000015258789,
+        "preco_atual": 31.719999313354492,
+        "perda_desde_entrada": -0.18853928908837514,
+        "perda_usd": -2136.1566984280016,
+        "perda_pct_nav": -0.002126650726418415,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "SAPR11.SA",
+        "emissor": "BR_SANEPAR",
+        "preco_medio_entrada": 44.00597779159351,
+        "preco_atual": 34.04999923706055,
+        "perda_desde_entrada": -0.22624150295405687,
+        "perda_usd": -2751.9619393221283,
+        "perda_pct_nav": -0.0027397156124558007,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "MELI",
+        "emissor": "LA_MELI",
+        "preco_medio_entrada": 1862.5071323939733,
+        "preco_atual": 1529.800048828125,
+        "perda_desde_entrada": -0.17863399166595584,
+        "perda_usd": -1996.2425013950897,
+        "perda_pct_nav": -0.0019873591524551108,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "ENGI11.SA",
+        "emissor": "BR_ENERGISA",
+        "preco_medio_entrada": 65.29000091552734,
+        "preco_atual": 49.939998626708984,
+        "perda_desde_entrada": -0.23510494828569994,
+        "perda_usd": -2655.906967956208,
+        "perda_pct_nav": -0.0026440880890715095,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BBDC4.SA",
+        "emissor": "BR_BRADESCO",
+        "preco_medio_entrada": 14.199999809265137,
+        "preco_atual": 14.220000267028809,
+        "perda_desde_entrada": 0.0014084829600224946,
+        "perda_usd": 11.548106813482605,
+        "perda_pct_nav": 1.1496717334324325e-05,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "VALE",
+        "emissor": "BR_VALE",
+        "preco_medio_entrada": 11.220000267028809,
+        "preco_atual": 9.710000038146973,
+        "perda_desde_entrada": -0.13458112236584663,
+        "perda_usd": -1217.0601844787598,
+        "perda_pct_nav": -0.0012116442240971306,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "EQTL3.SA",
+        "emissor": "BR_EQUATORIAL",
+        "preco_medio_entrada": 50.75,
+        "preco_atual": 34.97999954223633,
+        "perda_desde_entrada": -0.31073892527613145,
+        "perda_usd": -3433.7141307952356,
+        "perda_pct_nav": -0.00341843398283592,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "RDOR3.SA",
+        "emissor": "BR_REDEDOR",
+        "preco_medio_entrada": 44.445610985932525,
+        "preco_atual": 36.63999938964844,
+        "perda_desde_entrada": -0.17562165134268581,
+        "perda_usd": -1489.883857255603,
+        "perda_pct_nav": -0.0014832538219894497,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BAP",
+        "emissor": "PE_CREDICORP",
+        "preco_medio_entrada": 369.7929962158203,
+        "preco_atual": 349.0799865722656,
+        "perda_desde_entrada": -0.05601244440948272,
+        "perda_usd": -414.260192871094,
+        "perda_pct_nav": -0.0004124167205261033,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "PASS3.SA",
+        "emissor": "BR_COMPASS",
+        "preco_medio_entrada": 23.700000762939453,
+        "preco_atual": 21.600000381469727,
+        "perda_desde_entrada": -0.08860760818006275,
+        "perda_usd": -671.7685542138722,
+        "perda_pct_nav": -0.0006687791606558168,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BCH",
+        "emissor": "CL_BCHILE",
+        "preco_medio_entrada": 39.189998626708984,
+        "preco_atual": 37.400001525878906,
+        "perda_desde_entrada": -0.04567484469392524,
+        "perda_usd": -323.98947525024414,
+        "perda_pct_nav": -0.0003225477107554409,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "ALPA4.SA",
+        "emissor": "BR_ALPARGATAS",
+        "preco_medio_entrada": 16.940000534057617,
+        "preco_atual": 9.789999961853027,
+        "perda_desde_entrada": -0.42207794254962516,
+        "perda_usd": -4847.3725260310775,
+        "perda_pct_nav": -0.004825801548777208,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "PAC",
+        "emissor": "MX_GAP",
+        "preco_medio_entrada": 222.4199981689453,
+        "preco_atual": 223.64999389648438,
+        "perda_desde_entrada": 0.005530059066922499,
+        "perda_usd": 34.43988037109375,
+        "perda_pct_nav": 3.4286621699076826e-05,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "ENEV3.SA",
+        "emissor": "BR_ENEVA",
+        "preco_medio_entrada": 29.3799991607666,
+        "preco_atual": 27.059999465942383,
+        "perda_desde_entrada": -0.07896527437353695,
+        "perda_usd": -560.5032876415639,
+        "perda_pct_nav": -0.0005580090284107111,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "MOTV3.SA",
+        "emissor": "BR_MOTIVA",
+        "preco_medio_entrada": 17.790000915527344,
+        "preco_atual": 15.859999656677246,
+        "perda_desde_entrada": -0.10848797973728985,
+        "perda_usd": -721.4225046887753,
+        "perda_pct_nav": -0.0007182121493147037,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "VIVT3.SA",
+        "emissor": "BR_VIVO",
+        "preco_medio_entrada": 32.43000030517578,
+        "preco_atual": 36.099998474121094,
+        "perda_desde_entrada": 0.1131667633182103,
+        "perda_usd": 589.5918244444997,
+        "perda_pct_nav": 0.0005869681202076452,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "PAAS",
+        "emissor": "LA_PAAS",
+        "preco_medio_entrada": 33.84000015258789,
+        "preco_atual": 33.91999816894531,
+        "perda_desde_entrada": 0.0023640075649142833,
+        "perda_usd": 12.39969253540039,
+        "perda_pct_nav": 1.2344513469999552e-05,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "VBBR3.SA",
+        "emissor": "BR_VIBRA",
+        "preco_medio_entrada": 36.7804827180595,
+        "preco_atual": 32.099998474121094,
+        "perda_desde_entrada": -0.12725456269338886,
+        "perda_usd": -724.6305100447094,
+        "perda_pct_nav": -0.0007214058789346196,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "BRSR6.SA",
+        "emissor": "BR_BANRISUL",
+        "preco_medio_entrada": 16.389292336498517,
+        "preco_atual": 12.09000015258789,
+        "perda_desde_entrada": -0.2623232349291993,
+        "perda_usd": -1759.7753830764182,
+        "perda_pct_nav": -0.0017519443210822325,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "DLO",
+        "emissor": "LA_DLOCAL",
+        "preco_medio_entrada": 13.6899995803833,
+        "preco_atual": 12.9399995803833,
+        "perda_desde_entrada": -0.054784515923192,
+        "perda_usd": -275.25,
+        "perda_pct_nav": -0.00027402512787448396,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "GLOB",
+        "emissor": "AR_GLOBANT",
+        "preco_medio_entrada": 39.9900016784668,
+        "preco_atual": 40.900001525878906,
+        "perda_desde_entrada": 0.022755684151473998,
+        "perda_usd": 101.91998291015625,
+        "perda_pct_nav": 0.00010146643542205554,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "NEXA",
+        "emissor": "PE_NEXA",
+        "preco_medio_entrada": 10.960000038146973,
+        "preco_atual": 10.34000015258789,
+        "perda_desde_entrada": -0.05656933242711071,
+        "perda_usd": -262.8799514770508,
+        "perda_pct_nav": -0.0002617101265000435,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "SMFT3.SA",
+        "emissor": "BR_SMARTFIT",
+        "preco_medio_entrada": 19.100000381469727,
+        "preco_atual": 19.8700008392334,
+        "perda_desde_entrada": 0.04031415928717497,
+        "perda_usd": 152.41605901852378,
+        "perda_pct_nav": 0.00015173780222588873,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "DIRR3.SA",
+        "emissor": "BR_DIRECIONAL",
+        "preco_medio_entrada": 10.34000015258789,
+        "preco_atual": 9.380000114440918,
+        "perda_desde_entrada": -0.09284332920504879,
+        "perda_usd": -360.7083803826108,
+        "perda_pct_nav": -0.0003591032154759053,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "CMIG4.SA",
+        "emissor": "BR_CEMIG",
+        "preco_medio_entrada": 12.130000114440918,
+        "preco_atual": 10.869999885559082,
+        "perda_desde_entrada": -0.10387470873819615,
+        "perda_usd": -384.57821871625106,
+        "perda_pct_nav": -0.00038286683219423056,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "FMX",
+        "emissor": "MX_FEMSA",
+        "preco_medio_entrada": 127.41000366210938,
+        "preco_atual": 121.66000366210938,
+        "perda_desde_entrada": -0.04512989431543357,
+        "perda_usd": -155.25,
+        "perda_pct_nav": -0.00015455913207089423,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "PAM",
+        "emissor": "AR_PAMPA",
+        "preco_medio_entrada": 79.5,
+        "preco_atual": 72.55000305175781,
+        "perda_desde_entrada": -0.08742134526090806,
+        "perda_usd": -264.0998840332031,
+        "perda_pct_nav": -0.0002629246303136599,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "RAIL3.SA",
+        "emissor": "BR_RUMO",
+        "preco_medio_entrada": 18.579999923706055,
+        "preco_atual": 15.829999923706055,
+        "perda_desde_entrada": -0.1480086120178773,
+        "perda_usd": -467.0655154324018,
+        "perda_pct_nav": -0.0004649870575554066,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "TGS",
+        "emissor": "AR_TGS",
+        "preco_medio_entrada": 21.530000686645508,
+        "preco_atual": 24.200000762939453,
+        "perda_desde_entrada": 0.1240130046976764,
+        "perda_usd": 272.3400077819824,
+        "perda_pct_nav": 0.00027112808522359927,
+        "stop_posicao": false,
+        "stop_nav": false
+      },
+      {
+        "ticker": "LREN3.SA",
+        "emissor": "BR_RENNER",
+        "preco_medio_entrada": 9.930000305175781,
+        "preco_atual": 8.619999885559082,
+        "perda_desde_entrada": -0.1319235024528541,
+        "perda_usd": -352.8402521299112,
+        "perda_pct_nav": -0.00035127010066907934,
+        "stop_posicao": false,
+        "stop_nav": false
+      }
+    ],
+    "stops_intradiario": [],
+    "regra": "por nome",
+    "vetos_compra": [],
+    "escalada": {
+      "emissores_em_stop": [],
+      "entradas": {},
+      "pregoes_na_janela": 5,
+      "limite": 2,
+      "janela_pregoes": 5,
+      "escalada": false
+    }
+  },
+  "alertas_do_registro": [
+    "Preço ausente no pregão (linha não negociou; posição não reprecificada, valor mantido): ALPA4.SA, ALUP11.SA, ABEV3.SA, AURE3.SA, AXIA3.SA, BRSR6.SA, BBAS3.SA, BBSE3.SA (+43).",
+    "Retornos fatoriais do dia estimados por regressão cross-section com as exposições da sessão anterior. Macro observado descontado antes da regressão estrutural.",
+    "Exposição líquida +1,47% fora do limite ±1,00% (net neutral).",
+    "Short DIRR3.SA (BR_DIRECIONAL) com risco de squeeze HIGH (era MEDIUM na decisão): reavaliar/reduzir.",
+    "Limitação de dados: Viés de sobrevivência: o universo foi definido na data de criação (não é point-in-time); emissores deslistados antes dessa data não aparecem no histórico.",
+    "Limitação de dados: Fundamentos (Yahoo Ticker.info) são retrato atual, NÃO point-in-time; múltiplos podem misturar moedas/classes — ver coluna fundamentals_quality.",
+    "Limitação de dados: Adj Close do Yahoo é ajustado retroativamente por proventos/desdobramentos e muda a cada novo evento; o hash é por snapshot.",
+    "Limitação de dados: Câmbio do Yahoo (=X) usa barras diárias carimbadas em Europe/London, normalizadas para a data do pregão; não é fixing oficial (PTAX/FIX/TRM).",
+    "Limitação de dados: Short interest de ADRs refere-se ao float do ADS (não ao float total da companhia) e é publicado pela FINRA com defasagem (liquidação + 7 dias úteis).",
+    "Limitação de dados: Saldo de aluguel B3 (BTC) inclui arbitragem/ETF/hedge (limite superior do short); taxas sem contratos no dia são a última taxa calculada (rate_stale).",
+    "Limitação de dados: Notícias (Google News RSS) são conteúdo NÃO confiável: usadas apenas como dado citado.",
+    "Limitação de dados: Notícias indisponíveis para 10 emissores.",
+    "Limitação de dados: Volume zero com preço válido tratado como AUSENTE (NaN + volume_suspeito): 4547 observações em 108 linhas; maiores: EISA.SN (635), AMXB.MX (625), SGML (362), PCAR3.SA (252), GRUPOSURA.CL (186), GRUPOARGOS.CL (165), CIBEST.CL (159), ERO (156).",
+    "Limitação de dados: Retornos diários > 35% em módulo (revisar eventos corporativos): BBAR (2), BMA (2), BMA.BA (1), CAAP (2), CEPU (2), CIBEST.CL (2), COLBUN.SN (1), CRESY (1), DLO (1), GGAL (2), GGAL.BA (1), GRUPOARGOS.CL (1), GRUPOSURA.CL (1), GTE (3), HAPV3.SA (1), IRS (1), JBSS32.SA (1), LOMA (1), LTM.SN (15), NAT…",
+    "Limitação de dados: QA paridade ADR: SID vs CSNA3.SA desvio mediano -3.7% (último -1.8%; referência +0.0%; tolerância 3%).",
+    "Limitação de dados: Argentina: CCL implícito nas paridades ADR ≈ +5.9% vs câmbio oficial (ARS=X); preços locais em ARS embutem o CCL.",
+    "Limitação de dados: Revisões de fechamento do Yahoo em datas anteriores NÃO aplicadas (182): ANDINA-B.SN@2026-12-14 (1.0460), BCI.SN@2026-12-14 (1.0203), BSANTANDER.SN@2026-12-14 (1.0121), CENCOMALLS.SN@2026-12-14 (1.0023), CENCOSUD.SN@2026-12-14 (1.0226), CHILE.SN@2026-12-14 (1.0079), CMPC.SN@2026-12-14 (1.0058), COL…",
+    "Limitação de dados: Revisões de volume em datas anteriores NÃO aplicadas: 681.",
+    "Limitação de dados: Benchmarks sem barra no pregão: BOVA11.SA, ^BVSP, ^MERV.",
+    "Limitação de dados: Aluguel B3 sem publicação nova entre 2026-12-24 e 2026-12-24 (BDI publica em D+1).",
+    "Limitação de dados: EMBJ em 17/11/2026: predecessor selado reconciliado com Nasdaq e eventos Yahoo consultados retrospectivamente."
+  ],
+  "gatilhos": [
+    {
+      "nivel": "SOFT",
+      "codigo": "registro_defasado",
+      "motivo": "Último registro diário é de 2026-12-24; o pregão de 2026-12-30 não foi fechado",
+      "acao": "rodar o fechamento diário pendente (skill diario)"
+    },
+    {
+      "nivel": "SOFT",
+      "codigo": "net_fora_do_limite",
+      "motivo": "Exposição líquida +1,47% fora do limite ±1,00% (net neutral)",
+      "acao": "reequilibrar no próximo rebalanceamento"
+    },
+    {
+      "nivel": "SOFT",
+      "codigo": "squeeze_high",
+      "motivo": "Shorts com risco de squeeze HIGH: 1 no último fechamento",
+      "acao": "reavaliar/reduzir no próximo rebalanceamento"
+    }
+  ],
+  "acoes_recomendadas": [
+    "revisar: Último registro diário é de 2026-12-24; o pregão de 2026-12-30 não foi fechado",
+    "revisar: Exposição líquida +1,47% fora do limite ±1,00% (net neutral)",
+    "revisar: Shorts com risco de squeeze HIGH: 1 no último fechamento"
+  ],
+  "motivo_kill_switch": null,
+  "limitacoes": []
+}
